@@ -495,7 +495,7 @@
             },
             {
               "points": 15,
-              "reason": "The pool is under an hour old, so liquidity is being set up right now.",
+              "reason": "The pool is under an hour old, still early, so liquidity is likely still being set up.",
               "say": "The pool went live under an hour ago, so I guess liquidity is still being set up."
             },
             {
@@ -569,7 +569,7 @@
             },
             {
               "points": 15,
-              "reason": "The pool is 25 hours old, so liquidity is being set up right now.",
+              "reason": "The pool is 25 hours old, still early, so liquidity is likely still being set up.",
               "say": "The pool went live 25 hours ago, so I guess liquidity is still being set up."
             },
             {
@@ -643,7 +643,7 @@
             },
             {
               "points": 15,
-              "reason": "The pool is 6 hours old, so liquidity is being set up right now.",
+              "reason": "The pool is 6 hours old, still early, so liquidity is likely still being set up.",
               "say": "The pool went live 6 hours ago, so I guess liquidity is still being set up."
             },
             {
@@ -717,7 +717,7 @@
             },
             {
               "points": 15,
-              "reason": "The pool is 3 hours old, so liquidity is being set up right now.",
+              "reason": "The pool is 3 hours old, still early, so liquidity is likely still being set up.",
               "say": "The pool went live 3 hours ago, so I guess liquidity is still being set up."
             },
             {
@@ -791,7 +791,7 @@
             },
             {
               "points": 15,
-              "reason": "The pool is 5 hours old, so liquidity is being set up right now.",
+              "reason": "The pool is 5 hours old, still early, so liquidity is likely still being set up.",
               "say": "The pool went live 5 hours ago, so I guess liquidity is still being set up."
             },
             {

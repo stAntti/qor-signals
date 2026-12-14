@@ -33,7 +33,7 @@ points:
     say: "{symbol} traded {volume_h24:usd} in the last 24 hours against a {reserve_usd:usd} pool."
   - when: [{field: age_hours, op: lte, value: 72}]
     points: 15
-    reason: "The pool is {age_hours:hours} old, so liquidity is being set up right now."
+    reason: "The pool is {age_hours:hours} old, still early, so liquidity is likely still being set up."
     say: "The pool went live {age_hours:hours} ago, so I guess liquidity is still being set up."
   - when: [{field: buyers_h24, op: gte, value: 300}]
     points: 15

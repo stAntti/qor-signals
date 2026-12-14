@@ -114,7 +114,7 @@ def _hero_moment(result: dict) -> str:
         extra = "<p class='muted center'>Also today: " + ", ".join(
             f"{escape(str(p[1]['signals'].get('symbol')))}" for p in pairs[1:]) + "</p>"
     return f"""
-<section class="moment" id="moment">
+<section class="moment" id="moment"><div class="wrap">
   <p class="eyebrow">The idea in one token</p>
   <h2>Same token, different answer</h2>
   <p class="sub">Both sellers look at the same on-chain data. Their rules are different, so the agent answers differently.</p>
@@ -138,7 +138,7 @@ def _hero_moment(result: dict) -> str:
     </div>
   </div>
   {extra}
-</section>"""
+</div></section>"""
 
 
 def _both(result: dict) -> str:
