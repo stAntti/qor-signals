@@ -1,0 +1,43 @@
+id: audit
+title: Security audit
+seller: A smart-contract and token security auditor
+pitch: >-
+  We review Solana tokens and programs: authorities, supply, holder
+  distribution and the program itself, with a public report holders can check.
+cta: Want me to send a short checklist of what we'd look at?
+
+min_score: 25
+
+stops:
+  - when: [{field: has_contact, op: eq, value: false}]
+    reason: "No website, X or Telegram listed, so there is nobody to write to."
+  - when: [{field: volume_h24, op: lt, value: 20000}]
+    reason: "Only {volume_h24:usd} traded in 24h, too little to pay for an audit."
+
+points:
+  - when: [{field: mint_open, op: eq, value: true}]
+    points: 35
+    reason: "Mint authority is still open, so holders will ask whether supply can change. A review and a renounce plan is the obvious ask."
+    say: "Mint authority on {symbol} is still open, and holders tend to ask whether supply can change."
+  - when: [{field: freeze_open, op: eq, value: true}]
+    points: 20
+    reason: "Freeze authority is still open, so the team can freeze wallets, a red flag for buyers."
+    say: "Freeze authority is still open too, which buyers read as a risk."
+  - when: [{field: volume_h24, op: gte, value: 200000}]
+    points: 15
+    reason: "{volume_h24:usd} traded in 24h, so they have users and money to protect."
+    say: "With {volume_h24:usd} traded in the last 24 hours, there is real money in the token now."
+  - when: [{field: top10_pct, op: gte, value: 50}]
+    points: 10
+    reason: "Top 10 holders own {top10_pct:pct} of supply, worth a distribution review."
+    say: "The top 10 holders own {top10_pct:pct} of supply, which buyers notice."
+  - when: [{field: age_hours, op: lte, value: 72}]
+    points: 10
+    reason: "Launched {age_hours:hours} ago, early enough that an audit still changes how buyers see it."
+    say: "You launched {age_hours:hours} ago, early enough for an audit to shape how people see the token."
+  - when: [{field: gt_score, op: lt, value: 40}]
+    points: 5
+    reason: "GeckoTerminal trust score is {gt_score}/100, so they need credibility."
+  - when: [{field: website, op: present}]
+    points: 5
+    reason: "Has a website where an audit badge would sit."

@@ -1,0 +1,56 @@
+id: market_maker
+title: Market making
+seller: A market maker for new Solana tokens
+pitch: >-
+  We run market making for new Solana tokens: tighter spreads and deeper
+  liquidity, so larger buys stop moving the price this much.
+cta: Open to a 15-minute call this week?
+
+# Projects below this score are left off the list.
+min_score: 25
+
+# A stop removes the project from today's list, with the reason shown.
+stops:
+  - when: [{field: mint_open, op: eq, value: true}]
+    reason: "Mint authority is still open, so the team can add supply. Too risky to quote."
+  - when: [{field: freeze_open, op: eq, value: true}]
+    reason: "Freeze authority is still open, so the team can freeze holders' wallets."
+  - when: [{field: has_contact, op: eq, value: false}]
+    reason: "No website, X or Telegram listed, so there is nobody to write to."
+  - when: [{field: top10_pct, op: gte, value: 80}]
+    reason: "Top 10 holders own {top10_pct:pct} of supply."
+
+# Points add up to a score from 0 to 100. `reason` is shown to the seller,
+# `say` is how the same fact reads in a message to the project.
+points:
+  - when: [{field: vol_to_liq, op: gte, value: 8}]
+    points: 30
+    reason: "{volume_h24:usd} traded in 24h against a {reserve_usd:usd} pool, {vol_to_liq}x its liquidity: larger orders move the price."
+    say: "{symbol} traded {volume_h24:usd} in the last 24 hours against a {reserve_usd:usd} pool, so bigger orders move the price a lot."
+  - when: [{field: vol_to_liq, op: gte, value: 3}, {field: vol_to_liq, op: lt, value: 8}]
+    points: 20
+    reason: "{volume_h24:usd} traded in 24h against a {reserve_usd:usd} pool, {vol_to_liq}x its liquidity."
+    say: "{symbol} traded {volume_h24:usd} in the last 24 hours against a {reserve_usd:usd} pool."
+  - when: [{field: age_hours, op: lte, value: 72}]
+    points: 15
+    reason: "The pool is {age_hours:hours} old, so liquidity is being set up right now."
+    say: "The pool is only {age_hours:hours} old, so I guess liquidity is still being set up."
+  - when: [{field: buyers_h24, op: gte, value: 300}]
+    points: 15
+    reason: "{buyers_h24} different wallets bought in 24h, so demand is not one whale."
+    say: "{buyers_h24} different wallets bought in the last day, so there is real demand."
+  - when: [{field: volume_pace, op: gte, value: 1.5}]
+    points: 10
+    reason: "The last hour traded at {volume_pace}x the 24h average pace."
+    say: "Trading picked up in the last hour."
+  - when: [{field: price_change_h24, op: abs_gte, value: 50}]
+    points: 10
+    reason: "Price moved {price_change_h24:chg} in 24h."
+    say: "Price moved {price_change_h24:chg} in a day."
+  - when: [{field: listed_on_coingecko, op: eq, value: true}]
+    points: 10
+    reason: "Already listed on CoinGecko; exchange listings, where a market maker is required, usually come next."
+    say: "You're already on CoinGecko, and exchange listings usually ask for a market maker next."
+  - when: [{field: twitter, op: present}, {field: telegram, op: present}]
+    points: 5
+    reason: "Reachable on both X and Telegram."

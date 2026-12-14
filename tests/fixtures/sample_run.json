@@ -1,0 +1,1608 @@
+{
+ "note": "Synthetic sample for tests and offline demo. Not real tokens, not live data.",
+ "as_of": "2026-12-14T12:00:00Z",
+ "candidates": [
+  {
+   "pool": {
+    "pool": "SamplePoolLUMN1111111111111111111111111",
+    "pool_name": "LUMN / SOL",
+    "dex": "raydium",
+    "mint": "SampleMintLUMN1111111111111111111111111",
+    "symbol": "LUMN",
+    "name": "Lumen Swap",
+    "coingecko_coin_id": null,
+    "pool_created_at": "2026-12-13T16:00:00Z",
+    "reserve_usd": 90000,
+    "fdv_usd": 1080000,
+    "market_cap_usd": null,
+    "volume_usd": {
+     "h1": 80000,
+     "h24": 1200000
+    },
+    "price_change": {
+     "h1": 4,
+     "h24": 62
+    },
+    "transactions": {
+     "h24": {
+      "buys": 5200,
+      "sells": 3900,
+      "buyers": 1800,
+      "sellers": 1200
+     }
+    }
+   },
+   "info": {
+    "data": {
+     "attributes": {
+      "websites": [
+       "https://lumen.example"
+      ],
+      "twitter_handle": "lumenswap",
+      "telegram_handle": "lumenswap",
+      "discord_url": null,
+      "gt_score": 62,
+      "mint_authority": "no",
+      "freeze_authority": "no",
+      "holders": {
+       "count": 4100,
+       "distribution_percentage": {
+        "top_10": "35"
+       }
+      }
+     }
+    }
+   },
+   "trades": [
+    {
+     "attributes": {
+      "kind": "buy",
+      "volume_in_usd": "9000",
+      "tx_from_address": "wallet0"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "buy",
+      "volume_in_usd": "900.0",
+      "tx_from_address": "wallet1"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "buy",
+      "volume_in_usd": "900.0",
+      "tx_from_address": "wallet2"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "buy",
+      "volume_in_usd": "900.0",
+      "tx_from_address": "wallet3"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "buy",
+      "volume_in_usd": "900.0",
+      "tx_from_address": "wallet4"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "buy",
+      "volume_in_usd": "900.0",
+      "tx_from_address": "wallet5"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "buy",
+      "volume_in_usd": "900.0",
+      "tx_from_address": "wallet6"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "buy",
+      "volume_in_usd": "900.0",
+      "tx_from_address": "wallet7"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "buy",
+      "volume_in_usd": "900.0",
+      "tx_from_address": "wallet8"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "buy",
+      "volume_in_usd": "900.0",
+      "tx_from_address": "wallet9"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "buy",
+      "volume_in_usd": "900.0",
+      "tx_from_address": "wallet0"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "buy",
+      "volume_in_usd": "900.0",
+      "tx_from_address": "wallet1"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "sell",
+      "volume_in_usd": "900.0",
+      "tx_from_address": "wallet2"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "sell",
+      "volume_in_usd": "900.0",
+      "tx_from_address": "wallet3"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "sell",
+      "volume_in_usd": "900.0",
+      "tx_from_address": "wallet4"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "sell",
+      "volume_in_usd": "900.0",
+      "tx_from_address": "wallet5"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "sell",
+      "volume_in_usd": "900.0",
+      "tx_from_address": "wallet6"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "sell",
+      "volume_in_usd": "900.0",
+      "tx_from_address": "wallet7"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "sell",
+      "volume_in_usd": "900.0",
+      "tx_from_address": "wallet8"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "sell",
+      "volume_in_usd": "900.0",
+      "tx_from_address": "wallet9"
+     }
+    }
+   ],
+   "mint": {
+    "program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+    "mint_authority": null,
+    "freeze_authority": null,
+    "decimals": 6,
+    "supply": 1000000000
+   }
+  },
+  {
+   "pool": {
+    "pool": "SamplePoolGRVY1111111111111111111111111",
+    "pool_name": "GRVY / SOL",
+    "dex": "raydium",
+    "mint": "SampleMintGRVY1111111111111111111111111",
+    "symbol": "GRVY",
+    "name": "Gravity Labs",
+    "coingecko_coin_id": null,
+    "pool_created_at": "2026-12-12T20:00:00Z",
+    "reserve_usd": 70000,
+    "fdv_usd": 840000,
+    "market_cap_usd": null,
+    "volume_usd": {
+     "h1": 30000,
+     "h24": 640000
+    },
+    "price_change": {
+     "h1": -3,
+     "h24": 28
+    },
+    "transactions": {
+     "h24": {
+      "buys": 2600,
+      "sells": 2100,
+      "buyers": 900,
+      "sellers": 700
+     }
+    }
+   },
+   "info": {
+    "data": {
+     "attributes": {
+      "websites": [
+       "https://gravity.example"
+      ],
+      "twitter_handle": "gravitylabs",
+      "telegram_handle": "gravitylabs",
+      "discord_url": null,
+      "gt_score": 48,
+      "mint_authority": "no",
+      "freeze_authority": "no",
+      "holders": {
+       "count": 2300,
+       "distribution_percentage": {
+        "top_10": "55"
+       }
+      }
+     }
+    }
+   },
+   "trades": [
+    {
+     "attributes": {
+      "kind": "buy",
+      "volume_in_usd": "6000",
+      "tx_from_address": "wallet0"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "buy",
+      "volume_in_usd": "600.0",
+      "tx_from_address": "wallet1"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "buy",
+      "volume_in_usd": "600.0",
+      "tx_from_address": "wallet2"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "buy",
+      "volume_in_usd": "600.0",
+      "tx_from_address": "wallet3"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "buy",
+      "volume_in_usd": "600.0",
+      "tx_from_address": "wallet4"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "buy",
+      "volume_in_usd": "600.0",
+      "tx_from_address": "wallet5"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "buy",
+      "volume_in_usd": "600.0",
+      "tx_from_address": "wallet6"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "buy",
+      "volume_in_usd": "600.0",
+      "tx_from_address": "wallet7"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "buy",
+      "volume_in_usd": "600.0",
+      "tx_from_address": "wallet8"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "buy",
+      "volume_in_usd": "600.0",
+      "tx_from_address": "wallet9"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "buy",
+      "volume_in_usd": "600.0",
+      "tx_from_address": "wallet0"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "sell",
+      "volume_in_usd": "600.0",
+      "tx_from_address": "wallet1"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "sell",
+      "volume_in_usd": "600.0",
+      "tx_from_address": "wallet2"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "sell",
+      "volume_in_usd": "600.0",
+      "tx_from_address": "wallet3"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "sell",
+      "volume_in_usd": "600.0",
+      "tx_from_address": "wallet4"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "sell",
+      "volume_in_usd": "600.0",
+      "tx_from_address": "wallet5"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "sell",
+      "volume_in_usd": "600.0",
+      "tx_from_address": "wallet6"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "sell",
+      "volume_in_usd": "600.0",
+      "tx_from_address": "wallet7"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "sell",
+      "volume_in_usd": "600.0",
+      "tx_from_address": "wallet8"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "sell",
+      "volume_in_usd": "600.0",
+      "tx_from_address": "wallet9"
+     }
+    }
+   ],
+   "mint": {
+    "program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+    "mint_authority": "SampleAuthority1111111111111111111111",
+    "freeze_authority": null,
+    "decimals": 6,
+    "supply": 1000000000
+   }
+  },
+  {
+   "pool": {
+    "pool": "SamplePoolKITE1111111111111111111111111",
+    "pool_name": "KITE / SOL",
+    "dex": "raydium",
+    "mint": "SampleMintKITE1111111111111111111111111",
+    "symbol": "KITE",
+    "name": "Kite Finance",
+    "coingecko_coin_id": null,
+    "pool_created_at": "2026-12-13T06:00:00Z",
+    "reserve_usd": 120000,
+    "fdv_usd": 1440000,
+    "market_cap_usd": null,
+    "volume_usd": {
+     "h1": 9000,
+     "h24": 300000
+    },
+    "price_change": {
+     "h1": 1,
+     "h24": 12
+    },
+    "transactions": {
+     "h24": {
+      "buys": 1400,
+      "sells": 1300,
+      "buyers": 500,
+      "sellers": 480
+     }
+    }
+   },
+   "info": {
+    "data": {
+     "attributes": {
+      "websites": [
+       "https://kite.example"
+      ],
+      "twitter_handle": "kitefi",
+      "telegram_handle": null,
+      "discord_url": null,
+      "gt_score": 55,
+      "mint_authority": "no",
+      "freeze_authority": "no",
+      "holders": {
+       "count": 1600,
+       "distribution_percentage": {
+        "top_10": "41"
+       }
+      }
+     }
+    }
+   },
+   "trades": [
+    {
+     "attributes": {
+      "kind": "buy",
+      "volume_in_usd": "3000",
+      "tx_from_address": "wallet0"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "buy",
+      "volume_in_usd": "300.0",
+      "tx_from_address": "wallet1"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "buy",
+      "volume_in_usd": "300.0",
+      "tx_from_address": "wallet2"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "buy",
+      "volume_in_usd": "300.0",
+      "tx_from_address": "wallet3"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "buy",
+      "volume_in_usd": "300.0",
+      "tx_from_address": "wallet4"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "buy",
+      "volume_in_usd": "300.0",
+      "tx_from_address": "wallet5"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "buy",
+      "volume_in_usd": "300.0",
+      "tx_from_address": "wallet6"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "buy",
+      "volume_in_usd": "300.0",
+      "tx_from_address": "wallet7"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "buy",
+      "volume_in_usd": "300.0",
+      "tx_from_address": "wallet8"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "buy",
+      "volume_in_usd": "300.0",
+      "tx_from_address": "wallet9"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "sell",
+      "volume_in_usd": "300.0",
+      "tx_from_address": "wallet0"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "sell",
+      "volume_in_usd": "300.0",
+      "tx_from_address": "wallet1"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "sell",
+      "volume_in_usd": "300.0",
+      "tx_from_address": "wallet2"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "sell",
+      "volume_in_usd": "300.0",
+      "tx_from_address": "wallet3"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "sell",
+      "volume_in_usd": "300.0",
+      "tx_from_address": "wallet4"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "sell",
+      "volume_in_usd": "300.0",
+      "tx_from_address": "wallet5"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "sell",
+      "volume_in_usd": "300.0",
+      "tx_from_address": "wallet6"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "sell",
+      "volume_in_usd": "300.0",
+      "tx_from_address": "wallet7"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "sell",
+      "volume_in_usd": "300.0",
+      "tx_from_address": "wallet8"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "sell",
+      "volume_in_usd": "300.0",
+      "tx_from_address": "wallet9"
+     }
+    }
+   ],
+   "mint": {
+    "program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+    "mint_authority": null,
+    "freeze_authority": "SampleAuthority1111111111111111111111",
+    "decimals": 6,
+    "supply": 1000000000
+   }
+  },
+  {
+   "pool": {
+    "pool": "SamplePoolORBT1111111111111111111111111",
+    "pool_name": "ORBT / SOL",
+    "dex": "raydium",
+    "mint": "SampleMintORBT1111111111111111111111111",
+    "symbol": "ORBT",
+    "name": "Orbit Cat",
+    "coingecko_coin_id": null,
+    "pool_created_at": "2026-12-14T04:00:00Z",
+    "reserve_usd": 150000,
+    "fdv_usd": 1800000,
+    "market_cap_usd": null,
+    "volume_usd": {
+     "h1": 140000,
+     "h24": 2000000
+    },
+    "price_change": {
+     "h1": 9,
+     "h24": 140
+    },
+    "transactions": {
+     "h24": {
+      "buys": 9000,
+      "sells": 7000,
+      "buyers": 3000,
+      "sellers": 2500
+     }
+    }
+   },
+   "info": {
+    "data": {
+     "attributes": {
+      "websites": [],
+      "twitter_handle": null,
+      "telegram_handle": null,
+      "discord_url": null,
+      "gt_score": 20,
+      "mint_authority": "no",
+      "freeze_authority": "no",
+      "holders": {
+       "count": 5200,
+       "distribution_percentage": {
+        "top_10": "60"
+       }
+      }
+     }
+    }
+   },
+   "trades": [
+    {
+     "attributes": {
+      "kind": "buy",
+      "volume_in_usd": "20000",
+      "tx_from_address": "wallet0"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "buy",
+      "volume_in_usd": "2000.0",
+      "tx_from_address": "wallet1"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "buy",
+      "volume_in_usd": "2000.0",
+      "tx_from_address": "wallet2"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "buy",
+      "volume_in_usd": "2000.0",
+      "tx_from_address": "wallet3"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "buy",
+      "volume_in_usd": "2000.0",
+      "tx_from_address": "wallet4"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "buy",
+      "volume_in_usd": "2000.0",
+      "tx_from_address": "wallet5"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "buy",
+      "volume_in_usd": "2000.0",
+      "tx_from_address": "wallet6"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "buy",
+      "volume_in_usd": "2000.0",
+      "tx_from_address": "wallet7"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "buy",
+      "volume_in_usd": "2000.0",
+      "tx_from_address": "wallet8"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "buy",
+      "volume_in_usd": "2000.0",
+      "tx_from_address": "wallet9"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "buy",
+      "volume_in_usd": "2000.0",
+      "tx_from_address": "wallet0"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "buy",
+      "volume_in_usd": "2000.0",
+      "tx_from_address": "wallet1"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "buy",
+      "volume_in_usd": "2000.0",
+      "tx_from_address": "wallet2"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "buy",
+      "volume_in_usd": "2000.0",
+      "tx_from_address": "wallet3"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "sell",
+      "volume_in_usd": "2000.0",
+      "tx_from_address": "wallet4"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "sell",
+      "volume_in_usd": "2000.0",
+      "tx_from_address": "wallet5"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "sell",
+      "volume_in_usd": "2000.0",
+      "tx_from_address": "wallet6"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "sell",
+      "volume_in_usd": "2000.0",
+      "tx_from_address": "wallet7"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "sell",
+      "volume_in_usd": "2000.0",
+      "tx_from_address": "wallet8"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "sell",
+      "volume_in_usd": "2000.0",
+      "tx_from_address": "wallet9"
+     }
+    }
+   ],
+   "mint": {
+    "program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+    "mint_authority": null,
+    "freeze_authority": null,
+    "decimals": 6,
+    "supply": 1000000000
+   }
+  },
+  {
+   "pool": {
+    "pool": "SamplePoolFERN1111111111111111111111111",
+    "pool_name": "FERN / SOL",
+    "dex": "raydium",
+    "mint": "SampleMintFERN1111111111111111111111111",
+    "symbol": "FERN",
+    "name": "Fern Protocol",
+    "coingecko_coin_id": "fern-protocol",
+    "pool_created_at": "2026-12-10T08:00:00Z",
+    "reserve_usd": 25000,
+    "fdv_usd": 300000,
+    "market_cap_usd": null,
+    "volume_usd": {
+     "h1": 3000,
+     "h24": 85000
+    },
+    "price_change": {
+     "h1": 0,
+     "h24": -8
+    },
+    "transactions": {
+     "h24": {
+      "buys": 600,
+      "sells": 550,
+      "buyers": 210,
+      "sellers": 190
+     }
+    }
+   },
+   "info": {
+    "data": {
+     "attributes": {
+      "websites": [],
+      "twitter_handle": null,
+      "telegram_handle": "fernprotocol",
+      "discord_url": null,
+      "gt_score": 66,
+      "mint_authority": "no",
+      "freeze_authority": "no",
+      "holders": {
+       "count": 900,
+       "distribution_percentage": {
+        "top_10": "30"
+       }
+      }
+     }
+    }
+   },
+   "trades": [
+    {
+     "attributes": {
+      "kind": "buy",
+      "volume_in_usd": "1500",
+      "tx_from_address": "wallet0"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "buy",
+      "volume_in_usd": "150.0",
+      "tx_from_address": "wallet1"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "buy",
+      "volume_in_usd": "150.0",
+      "tx_from_address": "wallet2"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "buy",
+      "volume_in_usd": "150.0",
+      "tx_from_address": "wallet3"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "buy",
+      "volume_in_usd": "150.0",
+      "tx_from_address": "wallet4"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "buy",
+      "volume_in_usd": "150.0",
+      "tx_from_address": "wallet5"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "buy",
+      "volume_in_usd": "150.0",
+      "tx_from_address": "wallet6"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "buy",
+      "volume_in_usd": "150.0",
+      "tx_from_address": "wallet7"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "buy",
+      "volume_in_usd": "150.0",
+      "tx_from_address": "wallet8"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "buy",
+      "volume_in_usd": "150.0",
+      "tx_from_address": "wallet9"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "sell",
+      "volume_in_usd": "150.0",
+      "tx_from_address": "wallet0"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "sell",
+      "volume_in_usd": "150.0",
+      "tx_from_address": "wallet1"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "sell",
+      "volume_in_usd": "150.0",
+      "tx_from_address": "wallet2"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "sell",
+      "volume_in_usd": "150.0",
+      "tx_from_address": "wallet3"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "sell",
+      "volume_in_usd": "150.0",
+      "tx_from_address": "wallet4"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "sell",
+      "volume_in_usd": "150.0",
+      "tx_from_address": "wallet5"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "sell",
+      "volume_in_usd": "150.0",
+      "tx_from_address": "wallet6"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "sell",
+      "volume_in_usd": "150.0",
+      "tx_from_address": "wallet7"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "sell",
+      "volume_in_usd": "150.0",
+      "tx_from_address": "wallet8"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "sell",
+      "volume_in_usd": "150.0",
+      "tx_from_address": "wallet9"
+     }
+    }
+   ],
+   "mint": {
+    "program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+    "mint_authority": null,
+    "freeze_authority": null,
+    "decimals": 6,
+    "supply": 1000000000
+   }
+  },
+  {
+   "pool": {
+    "pool": "SamplePoolPIXL1111111111111111111111111",
+    "pool_name": "PIXL / SOL",
+    "dex": "raydium",
+    "mint": "SampleMintPIXL1111111111111111111111111",
+    "symbol": "PIXL",
+    "name": "Pixel Arena",
+    "coingecko_coin_id": null,
+    "pool_created_at": "2026-12-14T02:00:00Z",
+    "reserve_usd": 12000,
+    "fdv_usd": 144000,
+    "market_cap_usd": null,
+    "volume_usd": {
+     "h1": 700,
+     "h24": 15000
+    },
+    "price_change": {
+     "h1": -2,
+     "h24": -15
+    },
+    "transactions": {
+     "h24": {
+      "buys": 120,
+      "sells": 140,
+      "buyers": 60,
+      "sellers": 70
+     }
+    }
+   },
+   "info": {
+    "data": {
+     "attributes": {
+      "websites": [
+       "https://pixel.example"
+      ],
+      "twitter_handle": "pixelarena",
+      "telegram_handle": null,
+      "discord_url": null,
+      "gt_score": 50,
+      "mint_authority": "no",
+      "freeze_authority": "no",
+      "holders": {
+       "count": 300,
+       "distribution_percentage": {
+        "top_10": "45"
+       }
+      }
+     }
+    }
+   },
+   "trades": [
+    {
+     "attributes": {
+      "kind": "buy",
+      "volume_in_usd": "400",
+      "tx_from_address": "wallet0"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "buy",
+      "volume_in_usd": "40.0",
+      "tx_from_address": "wallet1"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "buy",
+      "volume_in_usd": "40.0",
+      "tx_from_address": "wallet2"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "buy",
+      "volume_in_usd": "40.0",
+      "tx_from_address": "wallet3"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "buy",
+      "volume_in_usd": "40.0",
+      "tx_from_address": "wallet4"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "buy",
+      "volume_in_usd": "40.0",
+      "tx_from_address": "wallet5"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "buy",
+      "volume_in_usd": "40.0",
+      "tx_from_address": "wallet6"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "buy",
+      "volume_in_usd": "40.0",
+      "tx_from_address": "wallet7"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "sell",
+      "volume_in_usd": "40.0",
+      "tx_from_address": "wallet8"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "sell",
+      "volume_in_usd": "40.0",
+      "tx_from_address": "wallet9"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "sell",
+      "volume_in_usd": "40.0",
+      "tx_from_address": "wallet0"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "sell",
+      "volume_in_usd": "40.0",
+      "tx_from_address": "wallet1"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "sell",
+      "volume_in_usd": "40.0",
+      "tx_from_address": "wallet2"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "sell",
+      "volume_in_usd": "40.0",
+      "tx_from_address": "wallet3"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "sell",
+      "volume_in_usd": "40.0",
+      "tx_from_address": "wallet4"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "sell",
+      "volume_in_usd": "40.0",
+      "tx_from_address": "wallet5"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "sell",
+      "volume_in_usd": "40.0",
+      "tx_from_address": "wallet6"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "sell",
+      "volume_in_usd": "40.0",
+      "tx_from_address": "wallet7"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "sell",
+      "volume_in_usd": "40.0",
+      "tx_from_address": "wallet8"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "sell",
+      "volume_in_usd": "40.0",
+      "tx_from_address": "wallet9"
+     }
+    }
+   ],
+   "mint": {
+    "program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+    "mint_authority": null,
+    "freeze_authority": null,
+    "decimals": 6,
+    "supply": 1000000000
+   }
+  },
+  {
+   "pool": {
+    "pool": "SamplePoolDUNE1111111111111111111111111",
+    "pool_name": "DUNE / SOL",
+    "dex": "raydium",
+    "mint": "SampleMintDUNE1111111111111111111111111",
+    "symbol": "DUNE",
+    "name": "Dune Runner",
+    "coingecko_coin_id": null,
+    "pool_created_at": "2026-12-12T10:00:00Z",
+    "reserve_usd": 200000,
+    "fdv_usd": 2400000,
+    "market_cap_usd": null,
+    "volume_usd": {
+     "h1": 90000,
+     "h24": 2400000
+    },
+    "price_change": {
+     "h1": -6,
+     "h24": 35
+    },
+    "transactions": {
+     "h24": {
+      "buys": 8000,
+      "sells": 7400,
+      "buyers": 2600,
+      "sellers": 2400
+     }
+    }
+   },
+   "info": {
+    "data": {
+     "attributes": {
+      "websites": [
+       "https://dune.example"
+      ],
+      "twitter_handle": "dunerunner",
+      "telegram_handle": "dunerunner",
+      "discord_url": null,
+      "gt_score": 30,
+      "mint_authority": "no",
+      "freeze_authority": "no",
+      "holders": {
+       "count": 6100,
+       "distribution_percentage": {
+        "top_10": "82"
+       }
+      }
+     }
+    }
+   },
+   "trades": [
+    {
+     "attributes": {
+      "kind": "buy",
+      "volume_in_usd": "25000",
+      "tx_from_address": "wallet0"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "buy",
+      "volume_in_usd": "2500.0",
+      "tx_from_address": "wallet1"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "buy",
+      "volume_in_usd": "2500.0",
+      "tx_from_address": "wallet2"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "buy",
+      "volume_in_usd": "2500.0",
+      "tx_from_address": "wallet3"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "buy",
+      "volume_in_usd": "2500.0",
+      "tx_from_address": "wallet4"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "buy",
+      "volume_in_usd": "2500.0",
+      "tx_from_address": "wallet5"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "buy",
+      "volume_in_usd": "2500.0",
+      "tx_from_address": "wallet6"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "buy",
+      "volume_in_usd": "2500.0",
+      "tx_from_address": "wallet7"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "buy",
+      "volume_in_usd": "2500.0",
+      "tx_from_address": "wallet8"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "buy",
+      "volume_in_usd": "2500.0",
+      "tx_from_address": "wallet9"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "sell",
+      "volume_in_usd": "2500.0",
+      "tx_from_address": "wallet0"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "sell",
+      "volume_in_usd": "2500.0",
+      "tx_from_address": "wallet1"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "sell",
+      "volume_in_usd": "2500.0",
+      "tx_from_address": "wallet2"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "sell",
+      "volume_in_usd": "2500.0",
+      "tx_from_address": "wallet3"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "sell",
+      "volume_in_usd": "2500.0",
+      "tx_from_address": "wallet4"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "sell",
+      "volume_in_usd": "2500.0",
+      "tx_from_address": "wallet5"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "sell",
+      "volume_in_usd": "2500.0",
+      "tx_from_address": "wallet6"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "sell",
+      "volume_in_usd": "2500.0",
+      "tx_from_address": "wallet7"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "sell",
+      "volume_in_usd": "2500.0",
+      "tx_from_address": "wallet8"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "sell",
+      "volume_in_usd": "2500.0",
+      "tx_from_address": "wallet9"
+     }
+    }
+   ],
+   "mint": {
+    "program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+    "mint_authority": "SampleAuthority1111111111111111111111",
+    "freeze_authority": "SampleAuthority1111111111111111111111",
+    "decimals": 6,
+    "supply": 1000000000
+   }
+  },
+  {
+   "pool": {
+    "pool": "SamplePoolMOSS1111111111111111111111111",
+    "pool_name": "MOSS / SOL",
+    "dex": "raydium",
+    "mint": "SampleMintMOSS1111111111111111111111111",
+    "symbol": "MOSS",
+    "name": "Moss",
+    "coingecko_coin_id": null,
+    "pool_created_at": "2026-12-12T00:00:00Z",
+    "reserve_usd": 60000,
+    "fdv_usd": 720000,
+    "market_cap_usd": null,
+    "volume_usd": {
+     "h1": 39000,
+     "h24": 450000
+    },
+    "price_change": {
+     "h1": 12,
+     "h24": 85
+    },
+    "transactions": {
+     "h24": {
+      "buys": 3100,
+      "sells": 2000,
+      "buyers": 1200,
+      "sellers": 800
+     }
+    }
+   },
+   "info": {
+    "data": {
+     "attributes": {
+      "websites": [],
+      "twitter_handle": "mossonsol",
+      "telegram_handle": "mossonsol",
+      "discord_url": null,
+      "gt_score": 58,
+      "mint_authority": "no",
+      "freeze_authority": "no",
+      "holders": {
+       "count": 2800,
+       "distribution_percentage": {
+        "top_10": "40"
+       }
+      }
+     }
+    }
+   },
+   "trades": [
+    {
+     "attributes": {
+      "kind": "buy",
+      "volume_in_usd": "5000",
+      "tx_from_address": "wallet0"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "buy",
+      "volume_in_usd": "500.0",
+      "tx_from_address": "wallet1"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "buy",
+      "volume_in_usd": "500.0",
+      "tx_from_address": "wallet2"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "buy",
+      "volume_in_usd": "500.0",
+      "tx_from_address": "wallet3"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "buy",
+      "volume_in_usd": "500.0",
+      "tx_from_address": "wallet4"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "buy",
+      "volume_in_usd": "500.0",
+      "tx_from_address": "wallet5"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "buy",
+      "volume_in_usd": "500.0",
+      "tx_from_address": "wallet6"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "buy",
+      "volume_in_usd": "500.0",
+      "tx_from_address": "wallet7"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "buy",
+      "volume_in_usd": "500.0",
+      "tx_from_address": "wallet8"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "buy",
+      "volume_in_usd": "500.0",
+      "tx_from_address": "wallet9"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "buy",
+      "volume_in_usd": "500.0",
+      "tx_from_address": "wallet0"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "buy",
+      "volume_in_usd": "500.0",
+      "tx_from_address": "wallet1"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "buy",
+      "volume_in_usd": "500.0",
+      "tx_from_address": "wallet2"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "sell",
+      "volume_in_usd": "500.0",
+      "tx_from_address": "wallet3"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "sell",
+      "volume_in_usd": "500.0",
+      "tx_from_address": "wallet4"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "sell",
+      "volume_in_usd": "500.0",
+      "tx_from_address": "wallet5"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "sell",
+      "volume_in_usd": "500.0",
+      "tx_from_address": "wallet6"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "sell",
+      "volume_in_usd": "500.0",
+      "tx_from_address": "wallet7"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "sell",
+      "volume_in_usd": "500.0",
+      "tx_from_address": "wallet8"
+     }
+    },
+    {
+     "attributes": {
+      "kind": "sell",
+      "volume_in_usd": "500.0",
+      "tx_from_address": "wallet9"
+     }
+    }
+   ],
+   "mint": {
+    "program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+    "mint_authority": null,
+    "freeze_authority": null,
+    "decimals": 6,
+    "supply": 1000000000
+   }
+  }
+ ]
+}

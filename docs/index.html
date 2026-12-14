@@ -1,0 +1,181 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>QOR Signals: who to write to today</title><style>
+:root{--fg:#1b1d21;--muted:#62666d;--line:#e3e5e8;--bg:#fafafa;--card:#fff;--accent:#0f6f5c}
+@media (prefers-color-scheme:dark){:root{--fg:#e8e9eb;--muted:#9a9ea5;--line:#2c2f34;--bg:#141518;--card:#1b1d21;--accent:#4cc2a5}}
+*{box-sizing:border-box}body{margin:0;font:15px/1.5 -apple-system,Segoe UI,Roboto,sans-serif;color:var(--fg);background:var(--bg)}
+main{max-width:1180px;margin:0 auto;padding:32px 20px 60px}
+h1{font-size:28px;margin:0 0 6px}h2{font-size:19px;margin:28px 0 10px}
+.lead{color:var(--muted);margin:0 0 24px;max-width:760px}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:24px}
+.col h2{margin-top:0}.col .who{color:var(--muted);margin:-6px 0 12px;font-size:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin-bottom:12px}
+.card header{display:flex;align-items:center;gap:10px}.card h3{margin:0;font-size:16px;flex:1}
+.card small{color:var(--muted);font-weight:400}.rank{color:var(--muted);font-size:13px;width:14px}
+.score{font-weight:600;color:var(--accent);font-size:18px}
+.facts{color:var(--muted);font-size:13px;margin:6px 0}.reasons{margin:6px 0 8px;padding-left:18px}
+.contacts{font-size:13px;margin:4px 0}a{color:var(--accent)}
+details summary{cursor:pointer;color:var(--muted);font-size:13px}
+pre{white-space:pre-wrap;font:13px/1.45 ui-monospace,Menlo,Consolas,monospace;background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.overlap{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:4px 18px 10px;margin:8px 0 24px}
+.rejected{margin:6px 0 0}.rejected ul{font-size:13px;color:var(--muted)}
+.sample{background:#fff4d6;color:#6b4e00;border-radius:8px;padding:8px 12px;margin-bottom:18px}
+footer{margin-top:36px;color:var(--muted);font-size:13px;border-top:1px solid var(--line);padding-top:14px}
+</style></head><body><main>
+<p class='sample'>Sample data from the test fixture, not a live run.</p>
+<h1>Who to write to today, and why</h1>
+<p class="lead">8 fresh Solana tokens checked on 2026-12-14 17:54:54 UTC. Each seller gets its own
+short list: a score, the reasons behind it, where to reach the team and a first message. A person decides
+whether to send it.</p>
+<section class='overlap'><h2>Same token, different answer</h2><p>The data is the same for both sellers. The rules are not.</p><ul><li><b>GRVY</b>: picked for <b>Security audit</b> (Mint authority is still open, so holders will ask whether supply can change. A review and a renounce plan is the obvious ask.) but stopped for <b>Market making</b> (Mint authority is still open, so the team can add supply. Too risky to quote.)</li><li><b>KITE</b>: picked for <b>Security audit</b> (Freeze authority is still open, so the team can freeze wallets, a red flag for buyers.) but stopped for <b>Market making</b> (Freeze authority is still open, so the team can freeze holders&#x27; wallets.)</li><li><b>DUNE</b>: picked for <b>Security audit</b> (Mint authority is still open, so holders will ask whether supply can change. A review and a renounce plan is the obvious ask.) but stopped for <b>Market making</b> (Mint authority is still open, so the team can add supply. Too risky to quote.)</li></ul></section>
+<div class="cols"><section class='col'><h2>Security audit</h2><p class='who'>Seller: A smart-contract and token security auditor</p>
+    <article class="card">
+      <header>
+        <span class="rank">1</span>
+        <h3>Dune Runner <small>DUNE</small></h3>
+        <span class="score" title="score out of 100">100</span>
+      </header>
+      <p class="facts">24h volume $2.4M · liquidity $200k · pool age 50h · mint open · freeze open · <a href="https://www.geckoterminal.com/solana/pools/SamplePoolDUNE1111111111111111111111111" rel="nofollow noopener">chart</a></p>
+      <ul class="reasons"><li>Mint authority is still open, so holders will ask whether supply can change. A review and a renounce plan is the obvious ask.</li><li>Freeze authority is still open, so the team can freeze wallets, a red flag for buyers.</li><li>$2.4M traded in 24h, so they have users and money to protect.</li><li>Top 10 holders own 82% of supply, worth a distribution review.</li><li>Launched 50 hours ago, early enough that an audit still changes how buyers see it.</li><li>GeckoTerminal trust score is 30/100, so they need credibility.</li><li>Has a website where an audit badge would sit.</li></ul>
+      <p class="contacts"><a href="https://x.com/dunerunner" rel="nofollow noopener">X @dunerunner</a> · <a href="https://t.me/dunerunner" rel="nofollow noopener">Telegram</a> · <a href="https://dune.example" rel="nofollow noopener">Website</a></p>
+      <details><summary>Draft message (template)</summary>
+        <pre>Hi Dune Runner team,
+
+Mint authority on DUNE is still open, and holders tend to ask whether supply can change. Freeze authority is still open too, which buyers read as a risk.
+
+We review Solana tokens and programs: authorities, supply, holder distribution and the program itself, with a public report holders can check.
+
+Want me to send a short checklist of what we&#x27;d look at?</pre></details>
+    </article>
+    <article class="card">
+      <header>
+        <span class="rank">2</span>
+        <h3>Gravity Labs <small>GRVY</small></h3>
+        <span class="score" title="score out of 100">75</span>
+      </header>
+      <p class="facts">24h volume $640k · liquidity $70k · pool age 40h · mint open · freeze closed · <a href="https://www.geckoterminal.com/solana/pools/SamplePoolGRVY1111111111111111111111111" rel="nofollow noopener">chart</a></p>
+      <ul class="reasons"><li>Mint authority is still open, so holders will ask whether supply can change. A review and a renounce plan is the obvious ask.</li><li>$640k traded in 24h, so they have users and money to protect.</li><li>Top 10 holders own 55% of supply, worth a distribution review.</li><li>Launched 40 hours ago, early enough that an audit still changes how buyers see it.</li><li>Has a website where an audit badge would sit.</li></ul>
+      <p class="contacts"><a href="https://x.com/gravitylabs" rel="nofollow noopener">X @gravitylabs</a> · <a href="https://t.me/gravitylabs" rel="nofollow noopener">Telegram</a> · <a href="https://gravity.example" rel="nofollow noopener">Website</a></p>
+      <details><summary>Draft message (template)</summary>
+        <pre>Hi Gravity Labs team,
+
+Mint authority on GRVY is still open, and holders tend to ask whether supply can change. With $640k traded in the last 24 hours, there is real money in the token now.
+
+We review Solana tokens and programs: authorities, supply, holder distribution and the program itself, with a public report holders can check.
+
+Want me to send a short checklist of what we&#x27;d look at?</pre></details>
+    </article>
+    <article class="card">
+      <header>
+        <span class="rank">3</span>
+        <h3>Kite Finance <small>KITE</small></h3>
+        <span class="score" title="score out of 100">50</span>
+      </header>
+      <p class="facts">24h volume $300k · liquidity $120k · pool age 30h · mint closed · freeze open · <a href="https://www.geckoterminal.com/solana/pools/SamplePoolKITE1111111111111111111111111" rel="nofollow noopener">chart</a></p>
+      <ul class="reasons"><li>Freeze authority is still open, so the team can freeze wallets, a red flag for buyers.</li><li>$300k traded in 24h, so they have users and money to protect.</li><li>Launched 30 hours ago, early enough that an audit still changes how buyers see it.</li><li>Has a website where an audit badge would sit.</li></ul>
+      <p class="contacts"><a href="https://x.com/kitefi" rel="nofollow noopener">X @kitefi</a> · <a href="https://kite.example" rel="nofollow noopener">Website</a></p>
+      <details><summary>Draft message (template)</summary>
+        <pre>Hi Kite Finance team,
+
+Freeze authority is still open too, which buyers read as a risk. With $300k traded in the last 24 hours, there is real money in the token now.
+
+We review Solana tokens and programs: authorities, supply, holder distribution and the program itself, with a public report holders can check.
+
+Want me to send a short checklist of what we&#x27;d look at?</pre></details>
+    </article>
+    <article class="card">
+      <header>
+        <span class="rank">4</span>
+        <h3>Lumen Swap <small>LUMN</small></h3>
+        <span class="score" title="score out of 100">30</span>
+      </header>
+      <p class="facts">24h volume $1.2M · liquidity $90k · pool age 20h · mint closed · freeze closed · <a href="https://www.geckoterminal.com/solana/pools/SamplePoolLUMN1111111111111111111111111" rel="nofollow noopener">chart</a></p>
+      <ul class="reasons"><li>$1.2M traded in 24h, so they have users and money to protect.</li><li>Launched 20 hours ago, early enough that an audit still changes how buyers see it.</li><li>Has a website where an audit badge would sit.</li></ul>
+      <p class="contacts"><a href="https://x.com/lumenswap" rel="nofollow noopener">X @lumenswap</a> · <a href="https://t.me/lumenswap" rel="nofollow noopener">Telegram</a> · <a href="https://lumen.example" rel="nofollow noopener">Website</a></p>
+      <details><summary>Draft message (template)</summary>
+        <pre>Hi Lumen Swap team,
+
+With $1.2M traded in the last 24 hours, there is real money in the token now. You launched 20 hours ago, early enough for an audit to shape how people see the token.
+
+We review Solana tokens and programs: authorities, supply, holder distribution and the program itself, with a public report holders can check.
+
+Want me to send a short checklist of what we&#x27;d look at?</pre></details>
+    </article>
+    <article class="card">
+      <header>
+        <span class="rank">5</span>
+        <h3>Moss <small>MOSS</small></h3>
+        <span class="score" title="score out of 100">25</span>
+      </header>
+      <p class="facts">24h volume $450k · liquidity $60k · pool age 60h · mint closed · freeze closed · <a href="https://www.geckoterminal.com/solana/pools/SamplePoolMOSS1111111111111111111111111" rel="nofollow noopener">chart</a></p>
+      <ul class="reasons"><li>$450k traded in 24h, so they have users and money to protect.</li><li>Launched 60 hours ago, early enough that an audit still changes how buyers see it.</li></ul>
+      <p class="contacts"><a href="https://x.com/mossonsol" rel="nofollow noopener">X @mossonsol</a> · <a href="https://t.me/mossonsol" rel="nofollow noopener">Telegram</a></p>
+      <details><summary>Draft message (template)</summary>
+        <pre>Hi Moss team,
+
+With $450k traded in the last 24 hours, there is real money in the token now. You launched 60 hours ago, early enough for an audit to shape how people see the token.
+
+We review Solana tokens and programs: authorities, supply, holder distribution and the program itself, with a public report holders can check.
+
+Want me to send a short checklist of what we&#x27;d look at?</pre></details>
+    </article><details class='rejected'><summary>Not today: 2 tokens stopped for security audit</summary><ul><li><b>ORBT</b>: No website, X or Telegram listed, so there is nobody to write to.</li><li><b>PIXL</b>: Only $15k traded in 24h, too little to pay for an audit.</li></ul></details></section><section class='col'><h2>Market making</h2><p class='who'>Seller: A market maker for new Solana tokens</p>
+    <article class="card">
+      <header>
+        <span class="rank">1</span>
+        <h3>Lumen Swap <small>LUMN</small></h3>
+        <span class="score" title="score out of 100">85</span>
+      </header>
+      <p class="facts">24h volume $1.2M · liquidity $90k · pool age 20h · mint closed · freeze closed · <a href="https://www.geckoterminal.com/solana/pools/SamplePoolLUMN1111111111111111111111111" rel="nofollow noopener">chart</a></p>
+      <ul class="reasons"><li>$1.2M traded in 24h against a $90k pool, 13.3x its liquidity: larger orders move the price.</li><li>The pool is 20 hours old, so liquidity is being set up right now.</li><li>1800 different wallets bought in 24h, so demand is not one whale.</li><li>The last hour traded at 1.6x the 24h average pace.</li><li>Price moved +62% in 24h.</li><li>Reachable on both X and Telegram.</li></ul>
+      <p class="contacts"><a href="https://x.com/lumenswap" rel="nofollow noopener">X @lumenswap</a> · <a href="https://t.me/lumenswap" rel="nofollow noopener">Telegram</a> · <a href="https://lumen.example" rel="nofollow noopener">Website</a></p>
+      <details><summary>Draft message (template)</summary>
+        <pre>Hi Lumen Swap team,
+
+LUMN traded $1.2M in the last 24 hours against a $90k pool, so bigger orders move the price a lot. The pool is only 20 hours old, so I guess liquidity is still being set up.
+
+We run market making for new Solana tokens: tighter spreads and deeper liquidity, so larger buys stop moving the price this much.
+
+Open to a 15-minute call this week?</pre></details>
+    </article>
+    <article class="card">
+      <header>
+        <span class="rank">2</span>
+        <h3>Moss <small>MOSS</small></h3>
+        <span class="score" title="score out of 100">75</span>
+      </header>
+      <p class="facts">24h volume $450k · liquidity $60k · pool age 60h · mint closed · freeze closed · <a href="https://www.geckoterminal.com/solana/pools/SamplePoolMOSS1111111111111111111111111" rel="nofollow noopener">chart</a></p>
+      <ul class="reasons"><li>$450k traded in 24h against a $60k pool, 7.5x its liquidity.</li><li>The pool is 60 hours old, so liquidity is being set up right now.</li><li>1200 different wallets bought in 24h, so demand is not one whale.</li><li>The last hour traded at 2.08x the 24h average pace.</li><li>Price moved +85% in 24h.</li><li>Reachable on both X and Telegram.</li></ul>
+      <p class="contacts"><a href="https://x.com/mossonsol" rel="nofollow noopener">X @mossonsol</a> · <a href="https://t.me/mossonsol" rel="nofollow noopener">Telegram</a></p>
+      <details><summary>Draft message (template)</summary>
+        <pre>Hi Moss team,
+
+MOSS traded $450k in the last 24 hours against a $60k pool. The pool is only 60 hours old, so I guess liquidity is still being set up.
+
+We run market making for new Solana tokens: tighter spreads and deeper liquidity, so larger buys stop moving the price this much.
+
+Open to a 15-minute call this week?</pre></details>
+    </article>
+    <article class="card">
+      <header>
+        <span class="rank">3</span>
+        <h3>Fern Protocol <small>FERN</small></h3>
+        <span class="score" title="score out of 100">30</span>
+      </header>
+      <p class="facts">24h volume $85k · liquidity $25k · pool age 100h · mint closed · freeze closed · <a href="https://www.geckoterminal.com/solana/pools/SamplePoolFERN1111111111111111111111111" rel="nofollow noopener">chart</a></p>
+      <ul class="reasons"><li>$85k traded in 24h against a $25k pool, 3.4x its liquidity.</li><li>Already listed on CoinGecko; exchange listings, where a market maker is required, usually come next.</li></ul>
+      <p class="contacts"><a href="https://t.me/fernprotocol" rel="nofollow noopener">Telegram</a></p>
+      <details><summary>Draft message (template)</summary>
+        <pre>Hi Fern Protocol team,
+
+FERN traded $85k in the last 24 hours against a $25k pool. You&#x27;re already on CoinGecko, and exchange listings usually ask for a market maker next.
+
+We run market making for new Solana tokens: tighter spreads and deeper liquidity, so larger buys stop moving the price this much.
+
+Open to a 15-minute call this week?</pre></details>
+    </article><details class='rejected'><summary>Not today: 4 tokens stopped for market making</summary><ul><li><b>GRVY</b>: Mint authority is still open, so the team can add supply. Too risky to quote.</li><li><b>KITE</b>: Freeze authority is still open, so the team can freeze holders&#x27; wallets.</li><li><b>ORBT</b>: No website, X or Telegram listed, so there is nobody to write to.</li><li><b>DUNE</b>: Mint authority is still open, so the team can add supply. Too risky to quote.</li></ul></details></section></div>
+<footer>
+<p>Data provided by <a href="https://www.coingecko.com/en/api">CoinGecko</a>. Mint and freeze authority
+read from Solana mainnet RPC. Contacts are the ones listed on CoinGecko and are not verified.</p>
+<p>Source: sample fixture (not live data) · <a href="https://github.com/stAntti/qor-signals">code on GitHub</a> ·
+<a href="data/latest.json">today's data as JSON</a></p>
+</footer></main></body></html>
