@@ -3,102 +3,106 @@
 <title>QOR Signals: who to write to today, and why</title>
 <meta name="description" content="An agent that reads fresh Solana tokens from CoinGecko and tells each seller who to write to today, why, and what to say.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#07080c;--bg2:#0d0f16;--card:#11141c;--line:#222737;--fg:#eef0f6;--muted:#8a90a3;
---p:#9945FF;--g:#14F195;--warn:#ff7a59;--ok:#14F195}
+:root{--bg:#0B0F14;--bg2:#0E141B;--card:#141B23;--line:#24303C;--fg:#F2F5F7;--muted:#96A3AF;
+--c:#47D7E8;--g:#B7F36B;--warn:#FF6B6B;--ok:#B7F36B;--mono:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
-body{margin:0;font:15px/1.55 Inter,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--fg);background:var(--bg)}
-a{color:var(--g)}.muted{color:var(--muted)}.center{text-align:center}
-.wrap{max-width:1180px;margin:0 auto;padding:0 22px}
-.hero{position:relative;overflow:hidden;padding:84px 0 56px;border-bottom:1px solid var(--line)}
-.hero:before{content:"";position:absolute;inset:-40% -10% auto;height:620px;
-background:radial-gradient(closest-side,rgba(153,69,255,.38),transparent 70%) 18% 40%/60% 100% no-repeat,
-radial-gradient(closest-side,rgba(20,241,149,.25),transparent 70%) 85% 30%/55% 90% no-repeat;filter:blur(10px);z-index:0}
+body{margin:0;font:16px/1.55 Inter,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--fg);background:var(--bg);overflow-wrap:break-word}
+a{color:var(--c)}.muted{color:var(--muted)}.center{text-align:center}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.hero{position:relative;overflow:hidden;padding:28px 0 56px;border-bottom:1px solid var(--line)}
+.hero:before{content:"";position:absolute;right:-180px;top:-220px;width:720px;height:720px;
+background:radial-gradient(closest-side,rgba(71,215,232,.16),transparent 70%);z-index:0}
 .hero>*{position:relative;z-index:1}
+.topbar{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
 .brand{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:.02em}
-.logo{width:28px;height:28px;border-radius:8px;background:linear-gradient(135deg,var(--p),var(--g))}
+.logo{width:26px;height:26px;border-radius:7px;border:2px solid var(--c);box-shadow:inset 0 0 0 5px var(--bg),inset 0 0 0 12px var(--c)}
+.attr{font:600 13px var(--mono);text-decoration:none;color:var(--fg);border:1px solid var(--line);background:var(--card);border-radius:8px;padding:6px 12px}
+.attr:before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--g);margin-right:8px}
 .badges{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 0}
-.badge{border:1px solid var(--line);background:rgba(255,255,255,.04);border-radius:999px;padding:5px 12px;font-size:13px;color:#c9cdda}
+.badge{border:1px solid var(--line);background:var(--card);border-radius:8px;padding:5px 11px;font:13px var(--mono);color:var(--muted)}
 .badge .dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--g);margin-right:7px;box-shadow:0 0 10px var(--g)}
-h1{font-size:clamp(34px,5.4vw,64px);line-height:1.05;margin:26px 0 18px;letter-spacing:-.02em;max-width:900px}
-h1 em{font-style:normal;background:linear-gradient(90deg,var(--p),var(--g));-webkit-background-clip:text;background-clip:text;color:transparent}
-.lead{font-size:19px;color:#c3c7d4;max-width:760px;margin:0}
+h1{font-size:clamp(34px,5.4vw,64px);line-height:1.05;margin:56px 0 18px;letter-spacing:-.025em;max-width:900px;font-weight:800}
+h1 em{font-style:normal;color:var(--c)}
+.lead{font-size:19px;color:#C9D2DA;max-width:760px;margin:0}
 .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
-.btn{display:inline-block;padding:11px 18px;border-radius:10px;font-weight:600;text-decoration:none;color:#06110c;background:linear-gradient(90deg,var(--g),#7df5c4)}
+.btn{display:inline-block;padding:11px 18px;border-radius:10px;font-weight:700;text-decoration:none;color:#0B0F14;background:var(--c)}
 .btn.alt{background:transparent;color:var(--fg);border:1px solid var(--line)}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin-top:44px}
-.stats div{background:rgba(17,20,28,.75);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
-.stats b{display:block;font-size:34px;line-height:1.1;background:linear-gradient(90deg,#fff,#b9c0d6);-webkit-background-clip:text;background-clip:text;color:transparent}
+.stats div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+.stats b{display:block;font:600 36px/1.1 var(--mono);color:var(--c)}
 .stats span{color:var(--muted);font-size:13px}
 section{padding:64px 0}
-.eyebrow{color:var(--g);text-transform:uppercase;letter-spacing:.14em;font-size:12px;font-weight:700;margin:0 0 8px;text-align:center}
-h2{font-size:clamp(26px,3.4vw,38px);margin:0 0 10px;text-align:center;letter-spacing:-.01em}
+.eyebrow{color:var(--c);text-transform:uppercase;letter-spacing:.14em;font:600 12px var(--mono);margin:0 0 8px;text-align:center}
+h2{font-size:clamp(26px,3.4vw,38px);margin:0 0 10px;text-align:center;letter-spacing:-.015em}
 .sub{color:var(--muted);text-align:center;max-width:680px;margin:0 auto 34px}
-.moment{background:linear-gradient(180deg,var(--bg),var(--bg2));border-bottom:1px solid var(--line)}
-.vs{display:grid;grid-template-columns:1fr 300px 1fr;gap:18px;align-items:stretch}
-.side{border-radius:18px;padding:24px;border:1px solid var(--line);background:var(--card);text-align:center}
-.side h4{margin:4px 0 14px;font-size:20px}.side p{color:#c3c7d4;margin:14px 0 0}
-.side.yes{border-color:rgba(20,241,149,.45);box-shadow:0 0 40px rgba(20,241,149,.08) inset}
-.side.no{border-color:rgba(255,122,89,.45);box-shadow:0 0 40px rgba(255,122,89,.08) inset}
-.verdict{font-weight:700;text-transform:uppercase;letter-spacing:.12em;font-size:12px;margin:0!important}
+.moment{background:var(--bg2);border-bottom:1px solid var(--line)}
+.token{display:flex;flex-direction:column;align-items:center;gap:4px;margin:0 auto 20px}
+.vs{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:stretch}
+.side{border-radius:16px;padding:26px;border:1px solid var(--line);background:var(--card);text-align:center}
+.side h4{margin:4px 0 16px;font-size:20px}.side p{color:#C9D2DA;margin:16px 0 0}
+.side.yes{border-color:rgba(183,243,107,.55);background:linear-gradient(180deg,rgba(183,243,107,.10),var(--card) 60%)}
+.side.no{border-color:rgba(255,107,107,.55);background:linear-gradient(180deg,rgba(255,107,107,.10),var(--card) 60%)}
+.verdict{font:600 13px var(--mono);text-transform:uppercase;letter-spacing:.12em;margin:0!important}
 .yes .verdict{color:var(--g)}.no .verdict{color:var(--warn)}
-.stop{width:112px;height:112px;margin:0 auto;border-radius:50%;display:grid;place-items:center;font-weight:800;font-size:22px;
-letter-spacing:.08em;color:var(--warn);border:3px solid var(--warn);box-shadow:0 0 30px rgba(255,122,89,.25)}
-.token{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;padding:10px}
-.sym{font-family:ui-monospace,Menlo,Consolas,monospace;color:var(--muted);font-size:13px}
-.sym.big{font-size:30px;font-weight:700;color:var(--fg)}
-.ring{--p:0;width:58px;height:58px;border-radius:50%;flex:none;display:grid;place-content:center;text-align:center;line-height:1;
-background:radial-gradient(closest-side,var(--card) 76%,transparent 78% 100%),conic-gradient(var(--g) calc(var(--p)*1%),#252a3a 0)}
-.ring b{font-size:18px}.ring span{font-size:9px;color:var(--muted)}
-.ring.big{width:112px;height:112px;margin:0 auto}.ring.big b{font-size:34px}.ring.big span{font-size:12px}
-.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;counter-reset:s}
-.step{position:relative;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px}
-.step .n{width:34px;height:34px;border-radius:10px;display:grid;place-items:center;font-weight:700;background:linear-gradient(135deg,var(--p),var(--g));color:#06110c}
-.step h3{margin:14px 0 2px;font-size:18px}.step .src{color:var(--g);font-size:13px;margin:0 0 8px}
-.step p{margin:0;color:#b8bdcc;font-size:14px}
+.stop{width:112px;height:112px;margin:0 auto;border-radius:50%;display:grid;place-items:center;font:600 22px var(--mono);
+letter-spacing:.08em;color:var(--warn);border:3px solid var(--warn)}
+.sym{font-family:var(--mono);color:var(--muted);font-size:13px}
+.sym.big{font-size:30px;font-weight:600;color:var(--fg)}
+.ring{--p:0;width:60px;height:60px;border-radius:50%;flex:none;display:grid;place-content:center;text-align:center;line-height:1;
+background:radial-gradient(closest-side,var(--card) 76%,transparent 78% 100%),conic-gradient(var(--g) calc(var(--p)*1%),#26313C 0)}
+.ring b{font:600 18px var(--mono)}.ring span{font:9px var(--mono);color:var(--muted)}
+.ring.big{width:116px;height:116px;margin:0 auto}.ring.big b{font-size:34px}.ring.big span{font-size:12px}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.step{position:relative;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+.step .n{width:34px;height:34px;border-radius:9px;display:grid;place-items:center;font:600 15px var(--mono);border:1px solid var(--c);color:var(--c)}
+.step h3{margin:14px 0 2px;font-size:18px}.step .src{color:var(--c);font:13px var(--mono);margin:0 0 8px}
+.step p{margin:0;color:#BCC7D1;font-size:14px}
 .step:not(:last-child):after{content:"→";position:absolute;right:-13px;top:44%;color:var(--muted);font-size:18px}
 .sellers{display:grid;grid-template-columns:1fr 1fr;gap:26px}
-.seller-head{display:flex;align-items:baseline;justify-content:space-between;gap:10px;border-bottom:1px solid var(--line);padding-bottom:10px;margin-bottom:16px}
+.sellers>div{min-width:0}
+.seller-head{display:flex;align-items:baseline;justify-content:space-between;gap:10px;flex-wrap:wrap;border-bottom:1px solid var(--line);padding-bottom:10px;margin-bottom:16px}
 .seller-head h3{margin:0;font-size:22px}.seller-head p{margin:0;color:var(--muted);font-size:13px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;margin-bottom:14px;transition:border-color .2s}
-.card:hover{border-color:#39405a}
-.card-top{display:flex;align-items:center;gap:12px}.rank{color:var(--muted);font-weight:700;font-size:14px;width:26px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin-bottom:14px}
+.card-top{display:flex;align-items:center;gap:12px}.rank{color:var(--muted);font:600 14px var(--mono);width:26px}
 .name{flex:1;min-width:0}.name h3{margin:0;font-size:17px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.bar{display:flex;height:8px;border-radius:99px;background:#1c2030;overflow:hidden;margin:14px 0 12px}
+.bar{display:flex;height:8px;border-radius:99px;background:#1E2731;overflow:hidden;margin:14px 0 12px}
 .bar i{display:block;height:100%}
 .chips{display:flex;flex-wrap:wrap;gap:6px}.chips.col{justify-content:center;margin-top:10px}
-.chip{border:1px solid var(--line);border-radius:8px;padding:4px 8px;font-size:12px;background:#0b0d13}
+.chip{border:1px solid var(--line);border-radius:7px;padding:4px 8px;font:12px var(--mono);background:var(--bg)}
 .chip span{color:var(--muted);margin-right:6px}.chip.warn b{color:var(--warn)}.chip.ok b{color:var(--ok)}
 .reasons{list-style:none;padding:0;margin:14px 0 12px}
-.reasons li{display:flex;gap:10px;align-items:flex-start;margin:7px 0;font-size:14px;color:#d3d6e0}
-.pts{flex:none;font-size:11px;font-weight:700;color:#06110c;border-radius:6px;padding:2px 6px;margin-top:2px}
-.contacts{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px}
-.pill{font-size:12px;text-decoration:none;border:1px solid rgba(20,241,149,.35);border-radius:999px;padding:3px 10px}
+.reasons li{display:flex;gap:10px;align-items:flex-start;margin:7px 0;font-size:14px;color:#D5DDE3}
+.pts{flex:none;font:600 12px var(--mono);color:#0B0F14;border-radius:6px;padding:2px 7px;margin-top:1px;min-width:38px;text-align:center}
+.contacts{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
+.pill{font-size:12px;text-decoration:none;border:1px solid rgba(71,215,232,.4);border-radius:999px;padding:3px 10px}
 .pill.ghost{border-color:var(--line);color:var(--muted)}
+.draft{border-top:1px solid var(--line);padding-top:12px}
+.draft-label{margin:0 0 8px;color:var(--muted);font:12px var(--mono)}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;margin:0;font:14px/1.55 Inter,sans-serif;background:var(--bg);border-left:3px solid var(--g);border-radius:0 10px 10px 0;padding:12px 14px;color:#E3E9EE}
 details summary{cursor:pointer;color:var(--muted);font-size:13px}
-pre{white-space:pre-wrap;font:13px/1.5 ui-monospace,Menlo,Consolas,monospace;background:#0a0c12;border:1px solid var(--line);border-radius:10px;padding:12px;color:#d3d6e0}
-.rejected{margin-top:6px}.rejected ul{font-size:13px;color:var(--muted);padding-left:18px}.rejected b{color:var(--warn);margin-right:4px}
+.rejected{margin-top:6px}.rejected ul{font-size:13px;color:var(--muted);padding-left:18px}.rejected b{color:var(--warn);margin-right:4px;font-family:var(--mono)}
 .uses{display:grid;grid-template-columns:1fr 1fr;gap:18px}
-.use{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}
-.use h3{margin:0 0 10px}.use ul{margin:0;padding-left:18px;color:#c3c7d4}
-.use code{font-size:12.5px;color:#c9b6ff}
+.use{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
+.use h3{margin:0 0 10px}.use ul{margin:0;padding-left:18px;color:#C9D2DA}
+.use code{font:12.5px var(--mono);color:var(--c);overflow-wrap:anywhere}
 .sample{background:#3a2a00;color:#ffd77a;border-radius:8px;padding:8px 12px;margin-bottom:18px}
 footer{border-top:1px solid var(--line);padding:30px 0 50px;color:var(--muted);font-size:13px}
-@media (max-width:980px){.vs{grid-template-columns:1fr}.steps{grid-template-columns:1fr 1fr}.step:after{display:none}
-.sellers,.uses{grid-template-columns:1fr}}
-@media (max-width:560px){.steps{grid-template-columns:1fr}.hero{padding-top:56px}}
+@media (max-width:980px){.steps{grid-template-columns:1fr 1fr}.step:after{display:none}.sellers,.uses{grid-template-columns:1fr}}
+@media (max-width:640px){.vs,.steps{grid-template-columns:1fr}h1{margin-top:40px}.lead{font-size:17px}section{padding:48px 0}
+.stats{grid-template-columns:1fr 1fr}.stats b{font-size:30px}.card{padding:15px}}
 </style></head><body>
 <header class="hero"><div class="wrap">
 
-<div class="brand"><span class="logo"></span>QOR Signals</div>
+<div class="topbar"><div class="brand"><span class="logo"></span>QOR Signals</div>
+<a class="attr" href="https://www.coingecko.com/en/api" rel="noopener">Data provided by CoinGecko</a></div>
 <h1>Who to write to today, <em>and why.</em></h1>
 <p class="lead">An agent for people who sell to new Solana projects. Every day it reads fresh tokens from CoinGecko,
 checks them on Solana, and gives each seller a short list: a score, the reasons, the contacts and a first message.
 A person decides whether to send it.</p>
 <div class="badges">
 <span class="badge"><span class="dot"></span>Live run · 2026-12-14 18:04:34 UTC</span>
-<span class="badge">Data provided by CoinGecko</span>
 <span class="badge">Solana mainnet</span>
 <span class="badge">Runs daily on GitHub Actions</span>
 </div>
@@ -110,17 +114,17 @@ A person decides whether to send it.</p>
   <p class="eyebrow">The idea in one token</p>
   <h2>Same token, different answer</h2>
   <p class="sub">Both sellers look at the same on-chain data. Their rules are different, so the agent answers differently.</p>
+  <div class="token">
+    <span class="sym big">$STEVE</span>
+    <span class="muted">steve coin</span>
+    <div class="chips col"><div class="chip "><span>24h volume</span><b>$6.2M</b></div><div class="chip "><span>Liquidity</span><b>$169k</b></div><div class="chip "><span>Pool age</span><b>2h</b></div><div class="chip "><span>Buyers 24h</span><b>1,958</b></div><div class="chip warn"><span>Top 10 hold</span><b>96%</b></div><div class="chip ok"><span>Mint</span><b>closed</b></div><div class="chip ok"><span>Freeze</span><b>closed</b></div></div>
+  </div>
   <div class="vs">
     <div class="side yes">
       <p class="verdict">Write to them</p>
       <h4>Security audit</h4>
       <div class="ring big" style="--p:40"><b>40</b><span>/100</span></div>
       <p>$6.2M traded in 24h, so they have users and money to protect.</p>
-    </div>
-    <div class="token">
-      <span class="sym big">$STEVE</span>
-      <span class="muted">steve coin</span>
-      <div class="chips col"><div class="chip "><span>24h volume</span><b>$6.2M</b></div><div class="chip "><span>Liquidity</span><b>$169k</b></div><div class="chip "><span>Pool age</span><b>2h</b></div><div class="chip "><span>Buyers 24h</span><b>1,958</b></div><div class="chip warn"><span>Top 10 hold</span><b>96%</b></div><div class="chip ok"><span>Mint</span><b>closed</b></div><div class="chip ok"><span>Freeze</span><b>closed</b></div></div>
     </div>
     <div class="side no">
       <p class="verdict">Skip it</p>
@@ -148,18 +152,18 @@ A person decides whether to send it.</p>
           <span class="sym">$STEVE</span></div>
         <div class="ring " style="--p:40"><b>40</b><span>/100</span></div>
       </div>
-      <div class="bar"><i style="width:15%;background:#9945FF" title="+15: $6.2M traded in 24h, so they have users and money to protect."></i><i style="width:10%;background:#7B61FF" title="+10: Top 10 holders own 96% of supply, worth a distribution review."></i><i style="width:10%;background:#4F8BFF" title="+10: Launched 2 hours ago, early enough that an audit still changes how buyers see it."></i><i style="width:5%;background:#19C3C8" title="+5: Has a website where an audit badge would sit."></i></div>
+      <div class="bar"><i style="width:15%;background:#47D7E8" title="+15: $6.2M traded in 24h, so they have users and money to protect."></i><i style="width:10%;background:#B7F36B" title="+10: Top 10 holders own 96% of supply, worth a distribution review."></i><i style="width:10%;background:#2FA9B8" title="+10: Launched 2 hours ago, early enough that an audit still changes how buyers see it."></i><i style="width:5%;background:#8FD14F" title="+5: Has a website where an audit badge would sit."></i></div>
       <div class="chips"><div class="chip "><span>24h volume</span><b>$6.2M</b></div><div class="chip "><span>Liquidity</span><b>$169k</b></div><div class="chip "><span>Pool age</span><b>2h</b></div><div class="chip "><span>Buyers 24h</span><b>1,958</b></div><div class="chip warn"><span>Top 10 hold</span><b>96%</b></div><div class="chip ok"><span>Mint</span><b>closed</b></div><div class="chip ok"><span>Freeze</span><b>closed</b></div></div>
-      <ul class="reasons"><li><span class="pts" style="background:#9945FF">+15</span>$6.2M traded in 24h, so they have users and money to protect.</li><li><span class="pts" style="background:#7B61FF">+10</span>Top 10 holders own 96% of supply, worth a distribution review.</li><li><span class="pts" style="background:#4F8BFF">+10</span>Launched 2 hours ago, early enough that an audit still changes how buyers see it.</li><li><span class="pts" style="background:#19C3C8">+5</span>Has a website where an audit badge would sit.</li></ul>
+      <ul class="reasons"><li><span class="pts" style="background:#47D7E8">+15</span>$6.2M traded in 24h, so they have users and money to protect.</li><li><span class="pts" style="background:#B7F36B">+10</span>Top 10 holders own 96% of supply, worth a distribution review.</li><li><span class="pts" style="background:#2FA9B8">+10</span>Launched 2 hours ago, early enough that an audit still changes how buyers see it.</li><li><span class="pts" style="background:#8FD14F">+5</span>Has a website where an audit badge would sit.</li></ul>
       <div class="contacts"><a class="pill" href="https://x.com/thedevrrrrrrr" rel="nofollow noopener">X @thedevrrrrrrr</a><a class="pill" href="https://usepaid.app/token/5HscbYF5mqnjzNC5v3usNRHCrrYFczWZqx67TpNVpump" rel="nofollow noopener">Website</a><a class="pill ghost" href="https://www.geckoterminal.com/solana/pools/6CxEtiLbKQYc4p8CGBAbnK7apyh1daMCSjUg1AnFWrMx" rel="nofollow noopener">Chart</a></div>
-      <details><summary>First message, ready for a person to send (template)</summary>
+      <div class="draft"><p class="draft-label">First message · a person reads it and decides whether to send</p>
         <pre>Hi steve coin team,
 
 With $6.2M traded in the last 24 hours, there is real money in the token now. The top 10 holders own 96% of supply, which buyers notice.
 
 We review Solana tokens and programs: authorities, supply, holder distribution and the program itself, with a public report holders can check.
 
-Want me to send a short checklist of what we&#x27;d look at?</pre></details>
+Want me to send a short checklist of what we&#x27;d look at?</pre></div>
     </article>
     <article class="card">
       <div class="card-top">
@@ -168,18 +172,18 @@ Want me to send a short checklist of what we&#x27;d look at?</pre></details>
           <span class="sym">$q-proof</span></div>
         <div class="ring " style="--p:40"><b>40</b><span>/100</span></div>
       </div>
-      <div class="bar"><i style="width:15%;background:#9945FF" title="+15: $600k traded in 24h, so they have users and money to protect."></i><i style="width:10%;background:#7B61FF" title="+10: Top 10 holders own 77% of supply, worth a distribution review."></i><i style="width:10%;background:#4F8BFF" title="+10: Launched 2 hours ago, early enough that an audit still changes how buyers see it."></i><i style="width:5%;background:#19C3C8" title="+5: GeckoTerminal trust score is 29.9/100, so they need credibility."></i></div>
+      <div class="bar"><i style="width:15%;background:#47D7E8" title="+15: $600k traded in 24h, so they have users and money to protect."></i><i style="width:10%;background:#B7F36B" title="+10: Top 10 holders own 77% of supply, worth a distribution review."></i><i style="width:10%;background:#2FA9B8" title="+10: Launched 2 hours ago, early enough that an audit still changes how buyers see it."></i><i style="width:5%;background:#8FD14F" title="+5: GeckoTerminal trust score is 29.9/100, so they need credibility."></i></div>
       <div class="chips"><div class="chip "><span>24h volume</span><b>$600k</b></div><div class="chip "><span>Liquidity</span><b>$32k</b></div><div class="chip "><span>Pool age</span><b>2h</b></div><div class="chip "><span>Buyers 24h</span><b>1,829</b></div><div class="chip "><span>Top 10 hold</span><b>77%</b></div><div class="chip ok"><span>Mint</span><b>closed</b></div><div class="chip ok"><span>Freeze</span><b>closed</b></div></div>
-      <ul class="reasons"><li><span class="pts" style="background:#9945FF">+15</span>$600k traded in 24h, so they have users and money to protect.</li><li><span class="pts" style="background:#7B61FF">+10</span>Top 10 holders own 77% of supply, worth a distribution review.</li><li><span class="pts" style="background:#4F8BFF">+10</span>Launched 2 hours ago, early enough that an audit still changes how buyers see it.</li><li><span class="pts" style="background:#19C3C8">+5</span>GeckoTerminal trust score is 29.9/100, so they need credibility.</li></ul>
+      <ul class="reasons"><li><span class="pts" style="background:#47D7E8">+15</span>$600k traded in 24h, so they have users and money to protect.</li><li><span class="pts" style="background:#B7F36B">+10</span>Top 10 holders own 77% of supply, worth a distribution review.</li><li><span class="pts" style="background:#2FA9B8">+10</span>Launched 2 hours ago, early enough that an audit still changes how buyers see it.</li><li><span class="pts" style="background:#8FD14F">+5</span>GeckoTerminal trust score is 29.9/100, so they need credibility.</li></ul>
       <div class="contacts"><a class="pill" href="https://x.com/OWrappedCat" rel="nofollow noopener">X @OWrappedCat</a><a class="pill ghost" href="https://www.geckoterminal.com/solana/pools/esxCRa2hHLTnpd5dGqJu8kKwWuK7M7QP4gDD4buXjpA" rel="nofollow noopener">Chart</a></div>
-      <details><summary>First message, ready for a person to send (template)</summary>
+      <div class="draft"><p class="draft-label">First message · a person reads it and decides whether to send</p>
         <pre>Hi q-proof team,
 
 With $600k traded in the last 24 hours, there is real money in the token now. The top 10 holders own 77% of supply, which buyers notice.
 
 We review Solana tokens and programs: authorities, supply, holder distribution and the program itself, with a public report holders can check.
 
-Want me to send a short checklist of what we&#x27;d look at?</pre></details>
+Want me to send a short checklist of what we&#x27;d look at?</pre></div>
     </article>
     <article class="card">
       <div class="card-top">
@@ -188,18 +192,18 @@ Want me to send a short checklist of what we&#x27;d look at?</pre></details>
           <span class="sym">$GLOOSH</span></div>
         <div class="ring " style="--p:35"><b>35</b><span>/100</span></div>
       </div>
-      <div class="bar"><i style="width:15%;background:#9945FF" title="+15: $2.9M traded in 24h, so they have users and money to protect."></i><i style="width:10%;background:#7B61FF" title="+10: Launched 14 hours ago, early enough that an audit still changes how buyers see it."></i><i style="width:5%;background:#4F8BFF" title="+5: GeckoTerminal trust score is 35.5/100, so they need credibility."></i><i style="width:5%;background:#19C3C8" title="+5: Has a website where an audit badge would sit."></i></div>
+      <div class="bar"><i style="width:15%;background:#47D7E8" title="+15: $2.9M traded in 24h, so they have users and money to protect."></i><i style="width:10%;background:#B7F36B" title="+10: Launched 14 hours ago, early enough that an audit still changes how buyers see it."></i><i style="width:5%;background:#2FA9B8" title="+5: GeckoTerminal trust score is 35.5/100, so they need credibility."></i><i style="width:5%;background:#8FD14F" title="+5: Has a website where an audit badge would sit."></i></div>
       <div class="chips"><div class="chip "><span>24h volume</span><b>$2.9M</b></div><div class="chip "><span>Liquidity</span><b>$54k</b></div><div class="chip "><span>Pool age</span><b>14h</b></div><div class="chip "><span>Buyers 24h</span><b>3,519</b></div><div class="chip "><span>Top 10 hold</span><b>14%</b></div><div class="chip ok"><span>Mint</span><b>closed</b></div><div class="chip ok"><span>Freeze</span><b>closed</b></div></div>
-      <ul class="reasons"><li><span class="pts" style="background:#9945FF">+15</span>$2.9M traded in 24h, so they have users and money to protect.</li><li><span class="pts" style="background:#7B61FF">+10</span>Launched 14 hours ago, early enough that an audit still changes how buyers see it.</li><li><span class="pts" style="background:#4F8BFF">+5</span>GeckoTerminal trust score is 35.5/100, so they need credibility.</li><li><span class="pts" style="background:#19C3C8">+5</span>Has a website where an audit badge would sit.</li></ul>
+      <ul class="reasons"><li><span class="pts" style="background:#47D7E8">+15</span>$2.9M traded in 24h, so they have users and money to protect.</li><li><span class="pts" style="background:#B7F36B">+10</span>Launched 14 hours ago, early enough that an audit still changes how buyers see it.</li><li><span class="pts" style="background:#2FA9B8">+5</span>GeckoTerminal trust score is 35.5/100, so they need credibility.</li><li><span class="pts" style="background:#8FD14F">+5</span>Has a website where an audit badge would sit.</li></ul>
       <div class="contacts"><a class="pill" href="https://x.com/gloosh_belly" rel="nofollow noopener">X @gloosh_belly</a><a class="pill" href="https://gloosh.top" rel="nofollow noopener">Website</a><a class="pill ghost" href="https://www.geckoterminal.com/solana/pools/J8vs3pjU2GaZyXJJcEcL2rLJAR4vcjeAoht3t1ASwJUp" rel="nofollow noopener">Chart</a></div>
-      <details><summary>First message, ready for a person to send (template)</summary>
+      <div class="draft"><p class="draft-label">First message · a person reads it and decides whether to send</p>
         <pre>Hi GLOOSH team,
 
 With $2.9M traded in the last 24 hours, there is real money in the token now. You launched 14 hours ago, early enough for an audit to shape how people see the token.
 
 We review Solana tokens and programs: authorities, supply, holder distribution and the program itself, with a public report holders can check.
 
-Want me to send a short checklist of what we&#x27;d look at?</pre></details>
+Want me to send a short checklist of what we&#x27;d look at?</pre></div>
     </article>
     <article class="card">
       <div class="card-top">
@@ -208,18 +212,18 @@ Want me to send a short checklist of what we&#x27;d look at?</pre></details>
           <span class="sym">$TENEO</span></div>
         <div class="ring " style="--p:35"><b>35</b><span>/100</span></div>
       </div>
-      <div class="bar"><i style="width:15%;background:#9945FF" title="+15: $1.3M traded in 24h, so they have users and money to protect."></i><i style="width:10%;background:#7B61FF" title="+10: Top 10 holders own 65% of supply, worth a distribution review."></i><i style="width:10%;background:#4F8BFF" title="+10: Launched 6 hours ago, early enough that an audit still changes how buyers see it."></i></div>
+      <div class="bar"><i style="width:15%;background:#47D7E8" title="+15: $1.3M traded in 24h, so they have users and money to protect."></i><i style="width:10%;background:#B7F36B" title="+10: Top 10 holders own 65% of supply, worth a distribution review."></i><i style="width:10%;background:#2FA9B8" title="+10: Launched 6 hours ago, early enough that an audit still changes how buyers see it."></i></div>
       <div class="chips"><div class="chip "><span>24h volume</span><b>$1.3M</b></div><div class="chip "><span>Liquidity</span><b>$47k</b></div><div class="chip "><span>Pool age</span><b>6h</b></div><div class="chip "><span>Buyers 24h</span><b>584</b></div><div class="chip "><span>Top 10 hold</span><b>65%</b></div><div class="chip ok"><span>Mint</span><b>closed</b></div><div class="chip ok"><span>Freeze</span><b>closed</b></div></div>
-      <ul class="reasons"><li><span class="pts" style="background:#9945FF">+15</span>$1.3M traded in 24h, so they have users and money to protect.</li><li><span class="pts" style="background:#7B61FF">+10</span>Top 10 holders own 65% of supply, worth a distribution review.</li><li><span class="pts" style="background:#4F8BFF">+10</span>Launched 6 hours ago, early enough that an audit still changes how buyers see it.</li></ul>
+      <ul class="reasons"><li><span class="pts" style="background:#47D7E8">+15</span>$1.3M traded in 24h, so they have users and money to protect.</li><li><span class="pts" style="background:#B7F36B">+10</span>Top 10 holders own 65% of supply, worth a distribution review.</li><li><span class="pts" style="background:#2FA9B8">+10</span>Launched 6 hours ago, early enough that an audit still changes how buyers see it.</li></ul>
       <div class="contacts"><a class="pill" href="https://x.com/teneo_protocol" rel="nofollow noopener">X @teneo_protocol</a><a class="pill ghost" href="https://www.geckoterminal.com/solana/pools/rWVPKxH97K1wwreJz1fXUPiUgNsUC6qnUBCmhy6G37A" rel="nofollow noopener">Chart</a></div>
-      <details><summary>First message, ready for a person to send (template)</summary>
+      <div class="draft"><p class="draft-label">First message · a person reads it and decides whether to send</p>
         <pre>Hi Teneo Protocol team,
 
 With $1.3M traded in the last 24 hours, there is real money in the token now. The top 10 holders own 65% of supply, which buyers notice.
 
 We review Solana tokens and programs: authorities, supply, holder distribution and the program itself, with a public report holders can check.
 
-Want me to send a short checklist of what we&#x27;d look at?</pre></details>
+Want me to send a short checklist of what we&#x27;d look at?</pre></div>
     </article>
     <article class="card">
       <div class="card-top">
@@ -228,18 +232,18 @@ Want me to send a short checklist of what we&#x27;d look at?</pre></details>
           <span class="sym">$XPAY</span></div>
         <div class="ring " style="--p:35"><b>35</b><span>/100</span></div>
       </div>
-      <div class="bar"><i style="width:15%;background:#9945FF" title="+15: $988k traded in 24h, so they have users and money to protect."></i><i style="width:10%;background:#7B61FF" title="+10: Top 10 holders own 65% of supply, worth a distribution review."></i><i style="width:10%;background:#4F8BFF" title="+10: Launched 5 hours ago, early enough that an audit still changes how buyers see it."></i></div>
+      <div class="bar"><i style="width:15%;background:#47D7E8" title="+15: $988k traded in 24h, so they have users and money to protect."></i><i style="width:10%;background:#B7F36B" title="+10: Top 10 holders own 65% of supply, worth a distribution review."></i><i style="width:10%;background:#2FA9B8" title="+10: Launched 5 hours ago, early enough that an audit still changes how buyers see it."></i></div>
       <div class="chips"><div class="chip "><span>24h volume</span><b>$988k</b></div><div class="chip "><span>Liquidity</span><b>$42k</b></div><div class="chip "><span>Pool age</span><b>5h</b></div><div class="chip "><span>Buyers 24h</span><b>583</b></div><div class="chip "><span>Top 10 hold</span><b>65%</b></div><div class="chip ok"><span>Mint</span><b>closed</b></div><div class="chip ok"><span>Freeze</span><b>closed</b></div></div>
-      <ul class="reasons"><li><span class="pts" style="background:#9945FF">+15</span>$988k traded in 24h, so they have users and money to protect.</li><li><span class="pts" style="background:#7B61FF">+10</span>Top 10 holders own 65% of supply, worth a distribution review.</li><li><span class="pts" style="background:#4F8BFF">+10</span>Launched 5 hours ago, early enough that an audit still changes how buyers see it.</li></ul>
+      <ul class="reasons"><li><span class="pts" style="background:#47D7E8">+15</span>$988k traded in 24h, so they have users and money to protect.</li><li><span class="pts" style="background:#B7F36B">+10</span>Top 10 holders own 65% of supply, worth a distribution review.</li><li><span class="pts" style="background:#2FA9B8">+10</span>Launched 5 hours ago, early enough that an audit still changes how buyers see it.</li></ul>
       <div class="contacts"><a class="pill" href="https://x.com/xpayllc" rel="nofollow noopener">X @xpayllc</a><a class="pill ghost" href="https://www.geckoterminal.com/solana/pools/F9khzZQFoAUSW511BrFyKTC2p7dHeunBPT1W5FVxVHfw" rel="nofollow noopener">Chart</a></div>
-      <details><summary>First message, ready for a person to send (template)</summary>
+      <div class="draft"><p class="draft-label">First message · a person reads it and decides whether to send</p>
         <pre>Hi xpayllc team,
 
 With $988k traded in the last 24 hours, there is real money in the token now. The top 10 holders own 65% of supply, which buyers notice.
 
 We review Solana tokens and programs: authorities, supply, holder distribution and the program itself, with a public report holders can check.
 
-Want me to send a short checklist of what we&#x27;d look at?</pre></details>
+Want me to send a short checklist of what we&#x27;d look at?</pre></div>
     </article><details class='rejected'><summary>Stopped by the rules: 2 tokens</summary><ul><li><b>GTFS</b> No website, X or Telegram listed, so there is nobody to write to.</li><li><b>OCAT</b> No website, X or Telegram listed, so there is nobody to write to.</li></ul></details></div><div><div class='seller-head'><h3>Market making</h3><p>A market maker for new Solana tokens</p></div>
     <article class="card">
       <div class="card-top">
@@ -248,18 +252,18 @@ Want me to send a short checklist of what we&#x27;d look at?</pre></details>
           <span class="sym">$SafeSats</span></div>
         <div class="ring " style="--p:80"><b>80</b><span>/100</span></div>
       </div>
-      <div class="bar"><i style="width:30%;background:#9945FF" title="+30: $1.9M traded in 24h against a $42k pool, 45.6x its liquidity: larger orders move the price."></i><i style="width:15%;background:#7B61FF" title="+15: The pool is under an hour old, still early, so liquidity is likely still being set up."></i><i style="width:15%;background:#4F8BFF" title="+15: 2259 different wallets bought in 24h, so demand is not one whale."></i><i style="width:10%;background:#19C3C8" title="+10: The last hour traded at 24x the 24h average pace."></i><i style="width:10%;background:#14F195" title="+10: Price moved -87% in 24h."></i></div>
+      <div class="bar"><i style="width:30%;background:#47D7E8" title="+30: $1.9M traded in 24h against a $42k pool, 45.6x its liquidity: larger orders move the price."></i><i style="width:15%;background:#B7F36B" title="+15: The pool is under an hour old, still early, so liquidity is likely still being set up."></i><i style="width:15%;background:#2FA9B8" title="+15: 2259 different wallets bought in 24h, so demand is not one whale."></i><i style="width:10%;background:#8FD14F" title="+10: The last hour traded at 24x the 24h average pace."></i><i style="width:10%;background:#9BE9F2" title="+10: Price moved -87% in 24h."></i></div>
       <div class="chips"><div class="chip "><span>24h volume</span><b>$1.9M</b></div><div class="chip "><span>Liquidity</span><b>$42k</b></div><div class="chip "><span>Pool age</span><b>48m</b></div><div class="chip "><span>Buyers 24h</span><b>2,259</b></div><div class="chip ok"><span>Mint</span><b>closed</b></div><div class="chip ok"><span>Freeze</span><b>closed</b></div></div>
-      <ul class="reasons"><li><span class="pts" style="background:#9945FF">+30</span>$1.9M traded in 24h against a $42k pool, 45.6x its liquidity: larger orders move the price.</li><li><span class="pts" style="background:#7B61FF">+15</span>The pool is under an hour old, still early, so liquidity is likely still being set up.</li><li><span class="pts" style="background:#4F8BFF">+15</span>2259 different wallets bought in 24h, so demand is not one whale.</li><li><span class="pts" style="background:#19C3C8">+10</span>The last hour traded at 24x the 24h average pace.</li><li><span class="pts" style="background:#14F195">+10</span>Price moved -87% in 24h.</li></ul>
+      <ul class="reasons"><li><span class="pts" style="background:#47D7E8">+30</span>$1.9M traded in 24h against a $42k pool, 45.6x its liquidity: larger orders move the price.</li><li><span class="pts" style="background:#B7F36B">+15</span>The pool is under an hour old, still early, so liquidity is likely still being set up.</li><li><span class="pts" style="background:#2FA9B8">+15</span>2259 different wallets bought in 24h, so demand is not one whale.</li><li><span class="pts" style="background:#8FD14F">+10</span>The last hour traded at 24x the 24h average pace.</li><li><span class="pts" style="background:#9BE9F2">+10</span>Price moved -87% in 24h.</li></ul>
       <div class="contacts"><a class="pill" href="https://x.com/SafeSats_" rel="nofollow noopener">X @SafeSats_</a><a class="pill" href="https://safe-sats.com" rel="nofollow noopener">Website</a><a class="pill ghost" href="https://www.geckoterminal.com/solana/pools/3pK8MNJoZFVjvqgqdRGG7wDmrnpYW81EnvX9aGVQYZnj" rel="nofollow noopener">Chart</a></div>
-      <details><summary>First message, ready for a person to send (template)</summary>
+      <div class="draft"><p class="draft-label">First message · a person reads it and decides whether to send</p>
         <pre>Hi SafeSats team,
 
 SafeSats traded $1.9M in the last 24 hours against a $42k pool, so bigger orders move the price a lot. The pool went live under an hour ago, so I guess liquidity is still being set up.
 
 We run market making for new Solana tokens: tighter spreads and deeper liquidity, so larger buys stop moving the price this much.
 
-Open to a 15-minute call this week?</pre></details>
+Open to a 15-minute call this week?</pre></div>
     </article>
     <article class="card">
       <div class="card-top">
@@ -268,18 +272,18 @@ Open to a 15-minute call this week?</pre></details>
           <span class="sym">$ORDILINK</span></div>
         <div class="ring " style="--p:80"><b>80</b><span>/100</span></div>
       </div>
-      <div class="bar"><i style="width:30%;background:#9945FF" title="+30: $1.5M traded in 24h against a $36k pool, 42.7x its liquidity: larger orders move the price."></i><i style="width:15%;background:#7B61FF" title="+15: The pool is 25 hours old, still early, so liquidity is likely still being set up."></i><i style="width:15%;background:#4F8BFF" title="+15: 3998 different wallets bought in 24h, so demand is not one whale."></i><i style="width:10%;background:#19C3C8" title="+10: Price moved -60% in 24h."></i><i style="width:10%;background:#14F195" title="+10: Already listed on CoinGecko; exchange listings, where a market maker is required, usually come next."></i></div>
+      <div class="bar"><i style="width:30%;background:#47D7E8" title="+30: $1.5M traded in 24h against a $36k pool, 42.7x its liquidity: larger orders move the price."></i><i style="width:15%;background:#B7F36B" title="+15: The pool is 25 hours old, still early, so liquidity is likely still being set up."></i><i style="width:15%;background:#2FA9B8" title="+15: 3998 different wallets bought in 24h, so demand is not one whale."></i><i style="width:10%;background:#8FD14F" title="+10: Price moved -60% in 24h."></i><i style="width:10%;background:#9BE9F2" title="+10: Already listed on CoinGecko; exchange listings, where a market maker is required, usually come next."></i></div>
       <div class="chips"><div class="chip "><span>24h volume</span><b>$1.5M</b></div><div class="chip "><span>Liquidity</span><b>$36k</b></div><div class="chip "><span>Pool age</span><b>25h</b></div><div class="chip "><span>Buyers 24h</span><b>3,998</b></div><div class="chip "><span>Top 10 hold</span><b>29%</b></div><div class="chip ok"><span>Mint</span><b>closed</b></div><div class="chip ok"><span>Freeze</span><b>closed</b></div></div>
-      <ul class="reasons"><li><span class="pts" style="background:#9945FF">+30</span>$1.5M traded in 24h against a $36k pool, 42.7x its liquidity: larger orders move the price.</li><li><span class="pts" style="background:#7B61FF">+15</span>The pool is 25 hours old, still early, so liquidity is likely still being set up.</li><li><span class="pts" style="background:#4F8BFF">+15</span>3998 different wallets bought in 24h, so demand is not one whale.</li><li><span class="pts" style="background:#19C3C8">+10</span>Price moved -60% in 24h.</li><li><span class="pts" style="background:#14F195">+10</span>Already listed on CoinGecko; exchange listings, where a market maker is required, usually come next.</li></ul>
+      <ul class="reasons"><li><span class="pts" style="background:#47D7E8">+30</span>$1.5M traded in 24h against a $36k pool, 42.7x its liquidity: larger orders move the price.</li><li><span class="pts" style="background:#B7F36B">+15</span>The pool is 25 hours old, still early, so liquidity is likely still being set up.</li><li><span class="pts" style="background:#2FA9B8">+15</span>3998 different wallets bought in 24h, so demand is not one whale.</li><li><span class="pts" style="background:#8FD14F">+10</span>Price moved -60% in 24h.</li><li><span class="pts" style="background:#9BE9F2">+10</span>Already listed on CoinGecko; exchange listings, where a market maker is required, usually come next.</li></ul>
       <div class="contacts"><a class="pill" href="https://x.com/OrdiLinkTrade" rel="nofollow noopener">X @OrdiLinkTrade</a><a class="pill" href="https://ordilink.trade" rel="nofollow noopener">Website</a><a class="pill ghost" href="https://www.geckoterminal.com/solana/pools/52Kh39tk2Y6vSEg4L74vM67gBuh1ox2jp4MnPhrzcvPW" rel="nofollow noopener">Chart</a></div>
-      <details><summary>First message, ready for a person to send (template)</summary>
+      <div class="draft"><p class="draft-label">First message · a person reads it and decides whether to send</p>
         <pre>Hi OrdiLink team,
 
 ORDILINK traded $1.5M in the last 24 hours against a $36k pool, so bigger orders move the price a lot. The pool went live 25 hours ago, so I guess liquidity is still being set up.
 
 We run market making for new Solana tokens: tighter spreads and deeper liquidity, so larger buys stop moving the price this much.
 
-Open to a 15-minute call this week?</pre></details>
+Open to a 15-minute call this week?</pre></div>
     </article>
     <article class="card">
       <div class="card-top">
@@ -288,18 +292,18 @@ Open to a 15-minute call this week?</pre></details>
           <span class="sym">$TENEO</span></div>
         <div class="ring " style="--p:80"><b>80</b><span>/100</span></div>
       </div>
-      <div class="bar"><i style="width:30%;background:#9945FF" title="+30: $1.3M traded in 24h against a $47k pool, 27.7x its liquidity: larger orders move the price."></i><i style="width:15%;background:#7B61FF" title="+15: The pool is 6 hours old, still early, so liquidity is likely still being set up."></i><i style="width:15%;background:#4F8BFF" title="+15: 584 different wallets bought in 24h, so demand is not one whale."></i><i style="width:10%;background:#19C3C8" title="+10: The last hour traded at 4.74x the 24h average pace."></i><i style="width:10%;background:#14F195" title="+10: Price moved +95% in 24h."></i></div>
+      <div class="bar"><i style="width:30%;background:#47D7E8" title="+30: $1.3M traded in 24h against a $47k pool, 27.7x its liquidity: larger orders move the price."></i><i style="width:15%;background:#B7F36B" title="+15: The pool is 6 hours old, still early, so liquidity is likely still being set up."></i><i style="width:15%;background:#2FA9B8" title="+15: 584 different wallets bought in 24h, so demand is not one whale."></i><i style="width:10%;background:#8FD14F" title="+10: The last hour traded at 4.74x the 24h average pace."></i><i style="width:10%;background:#9BE9F2" title="+10: Price moved +95% in 24h."></i></div>
       <div class="chips"><div class="chip "><span>24h volume</span><b>$1.3M</b></div><div class="chip "><span>Liquidity</span><b>$47k</b></div><div class="chip "><span>Pool age</span><b>6h</b></div><div class="chip "><span>Buyers 24h</span><b>584</b></div><div class="chip "><span>Top 10 hold</span><b>65%</b></div><div class="chip ok"><span>Mint</span><b>closed</b></div><div class="chip ok"><span>Freeze</span><b>closed</b></div></div>
-      <ul class="reasons"><li><span class="pts" style="background:#9945FF">+30</span>$1.3M traded in 24h against a $47k pool, 27.7x its liquidity: larger orders move the price.</li><li><span class="pts" style="background:#7B61FF">+15</span>The pool is 6 hours old, still early, so liquidity is likely still being set up.</li><li><span class="pts" style="background:#4F8BFF">+15</span>584 different wallets bought in 24h, so demand is not one whale.</li><li><span class="pts" style="background:#19C3C8">+10</span>The last hour traded at 4.74x the 24h average pace.</li><li><span class="pts" style="background:#14F195">+10</span>Price moved +95% in 24h.</li></ul>
+      <ul class="reasons"><li><span class="pts" style="background:#47D7E8">+30</span>$1.3M traded in 24h against a $47k pool, 27.7x its liquidity: larger orders move the price.</li><li><span class="pts" style="background:#B7F36B">+15</span>The pool is 6 hours old, still early, so liquidity is likely still being set up.</li><li><span class="pts" style="background:#2FA9B8">+15</span>584 different wallets bought in 24h, so demand is not one whale.</li><li><span class="pts" style="background:#8FD14F">+10</span>The last hour traded at 4.74x the 24h average pace.</li><li><span class="pts" style="background:#9BE9F2">+10</span>Price moved +95% in 24h.</li></ul>
       <div class="contacts"><a class="pill" href="https://x.com/teneo_protocol" rel="nofollow noopener">X @teneo_protocol</a><a class="pill ghost" href="https://www.geckoterminal.com/solana/pools/rWVPKxH97K1wwreJz1fXUPiUgNsUC6qnUBCmhy6G37A" rel="nofollow noopener">Chart</a></div>
-      <details><summary>First message, ready for a person to send (template)</summary>
+      <div class="draft"><p class="draft-label">First message · a person reads it and decides whether to send</p>
         <pre>Hi Teneo Protocol team,
 
 TENEO traded $1.3M in the last 24 hours against a $47k pool, so bigger orders move the price a lot. The pool went live 6 hours ago, so I guess liquidity is still being set up.
 
 We run market making for new Solana tokens: tighter spreads and deeper liquidity, so larger buys stop moving the price this much.
 
-Open to a 15-minute call this week?</pre></details>
+Open to a 15-minute call this week?</pre></div>
     </article>
     <article class="card">
       <div class="card-top">
@@ -308,18 +312,18 @@ Open to a 15-minute call this week?</pre></details>
           <span class="sym">$BDOG</span></div>
         <div class="ring " style="--p:80"><b>80</b><span>/100</span></div>
       </div>
-      <div class="bar"><i style="width:30%;background:#9945FF" title="+30: $1.0M traded in 24h against a $42k pool, 24.5x its liquidity: larger orders move the price."></i><i style="width:15%;background:#7B61FF" title="+15: The pool is 3 hours old, still early, so liquidity is likely still being set up."></i><i style="width:15%;background:#4F8BFF" title="+15: 3421 different wallets bought in 24h, so demand is not one whale."></i><i style="width:10%;background:#19C3C8" title="+10: The last hour traded at 2.64x the 24h average pace."></i><i style="width:10%;background:#14F195" title="+10: Price moved +334% in 24h."></i></div>
+      <div class="bar"><i style="width:30%;background:#47D7E8" title="+30: $1.0M traded in 24h against a $42k pool, 24.5x its liquidity: larger orders move the price."></i><i style="width:15%;background:#B7F36B" title="+15: The pool is 3 hours old, still early, so liquidity is likely still being set up."></i><i style="width:15%;background:#2FA9B8" title="+15: 3421 different wallets bought in 24h, so demand is not one whale."></i><i style="width:10%;background:#8FD14F" title="+10: The last hour traded at 2.64x the 24h average pace."></i><i style="width:10%;background:#9BE9F2" title="+10: Price moved +334% in 24h."></i></div>
       <div class="chips"><div class="chip "><span>24h volume</span><b>$1.0M</b></div><div class="chip "><span>Liquidity</span><b>$42k</b></div><div class="chip "><span>Pool age</span><b>3h</b></div><div class="chip "><span>Buyers 24h</span><b>3,421</b></div><div class="chip "><span>Top 10 hold</span><b>31%</b></div><div class="chip ok"><span>Mint</span><b>closed</b></div><div class="chip ok"><span>Freeze</span><b>closed</b></div></div>
-      <ul class="reasons"><li><span class="pts" style="background:#9945FF">+30</span>$1.0M traded in 24h against a $42k pool, 24.5x its liquidity: larger orders move the price.</li><li><span class="pts" style="background:#7B61FF">+15</span>The pool is 3 hours old, still early, so liquidity is likely still being set up.</li><li><span class="pts" style="background:#4F8BFF">+15</span>3421 different wallets bought in 24h, so demand is not one whale.</li><li><span class="pts" style="background:#19C3C8">+10</span>The last hour traded at 2.64x the 24h average pace.</li><li><span class="pts" style="background:#14F195">+10</span>Price moved +334% in 24h.</li></ul>
+      <ul class="reasons"><li><span class="pts" style="background:#47D7E8">+30</span>$1.0M traded in 24h against a $42k pool, 24.5x its liquidity: larger orders move the price.</li><li><span class="pts" style="background:#B7F36B">+15</span>The pool is 3 hours old, still early, so liquidity is likely still being set up.</li><li><span class="pts" style="background:#2FA9B8">+15</span>3421 different wallets bought in 24h, so demand is not one whale.</li><li><span class="pts" style="background:#8FD14F">+10</span>The last hour traded at 2.64x the 24h average pace.</li><li><span class="pts" style="background:#9BE9F2">+10</span>Price moved +334% in 24h.</li></ul>
       <div class="contacts"><a class="pill" href="https://x.com/Bitcoindog08" rel="nofollow noopener">X @Bitcoindog08</a><a class="pill" href="https://etchy.fun/rune/Ft6GmRyPbmxEY5hmsGzXdrm4iB2AQXTmEMDoDD7QETCH" rel="nofollow noopener">Website</a><a class="pill ghost" href="https://www.geckoterminal.com/solana/pools/37s7buoxFucBkXhBUVAkmQsHbeFWr89prKguytrRnb1B" rel="nofollow noopener">Chart</a></div>
-      <details><summary>First message, ready for a person to send (template)</summary>
+      <div class="draft"><p class="draft-label">First message · a person reads it and decides whether to send</p>
         <pre>Hi ANONYMOUS DOG team,
 
 BDOG traded $1.0M in the last 24 hours against a $42k pool, so bigger orders move the price a lot. The pool went live 3 hours ago, so I guess liquidity is still being set up.
 
 We run market making for new Solana tokens: tighter spreads and deeper liquidity, so larger buys stop moving the price this much.
 
-Open to a 15-minute call this week?</pre></details>
+Open to a 15-minute call this week?</pre></div>
     </article>
     <article class="card">
       <div class="card-top">
@@ -328,18 +332,18 @@ Open to a 15-minute call this week?</pre></details>
           <span class="sym">$XPAY</span></div>
         <div class="ring " style="--p:80"><b>80</b><span>/100</span></div>
       </div>
-      <div class="bar"><i style="width:30%;background:#9945FF" title="+30: $988k traded in 24h against a $42k pool, 23.5x its liquidity: larger orders move the price."></i><i style="width:15%;background:#7B61FF" title="+15: The pool is 5 hours old, still early, so liquidity is likely still being set up."></i><i style="width:15%;background:#4F8BFF" title="+15: 583 different wallets bought in 24h, so demand is not one whale."></i><i style="width:10%;background:#19C3C8" title="+10: The last hour traded at 5.85x the 24h average pace."></i><i style="width:10%;background:#14F195" title="+10: Price moved +81% in 24h."></i></div>
+      <div class="bar"><i style="width:30%;background:#47D7E8" title="+30: $988k traded in 24h against a $42k pool, 23.5x its liquidity: larger orders move the price."></i><i style="width:15%;background:#B7F36B" title="+15: The pool is 5 hours old, still early, so liquidity is likely still being set up."></i><i style="width:15%;background:#2FA9B8" title="+15: 583 different wallets bought in 24h, so demand is not one whale."></i><i style="width:10%;background:#8FD14F" title="+10: The last hour traded at 5.85x the 24h average pace."></i><i style="width:10%;background:#9BE9F2" title="+10: Price moved +81% in 24h."></i></div>
       <div class="chips"><div class="chip "><span>24h volume</span><b>$988k</b></div><div class="chip "><span>Liquidity</span><b>$42k</b></div><div class="chip "><span>Pool age</span><b>5h</b></div><div class="chip "><span>Buyers 24h</span><b>583</b></div><div class="chip "><span>Top 10 hold</span><b>65%</b></div><div class="chip ok"><span>Mint</span><b>closed</b></div><div class="chip ok"><span>Freeze</span><b>closed</b></div></div>
-      <ul class="reasons"><li><span class="pts" style="background:#9945FF">+30</span>$988k traded in 24h against a $42k pool, 23.5x its liquidity: larger orders move the price.</li><li><span class="pts" style="background:#7B61FF">+15</span>The pool is 5 hours old, still early, so liquidity is likely still being set up.</li><li><span class="pts" style="background:#4F8BFF">+15</span>583 different wallets bought in 24h, so demand is not one whale.</li><li><span class="pts" style="background:#19C3C8">+10</span>The last hour traded at 5.85x the 24h average pace.</li><li><span class="pts" style="background:#14F195">+10</span>Price moved +81% in 24h.</li></ul>
+      <ul class="reasons"><li><span class="pts" style="background:#47D7E8">+30</span>$988k traded in 24h against a $42k pool, 23.5x its liquidity: larger orders move the price.</li><li><span class="pts" style="background:#B7F36B">+15</span>The pool is 5 hours old, still early, so liquidity is likely still being set up.</li><li><span class="pts" style="background:#2FA9B8">+15</span>583 different wallets bought in 24h, so demand is not one whale.</li><li><span class="pts" style="background:#8FD14F">+10</span>The last hour traded at 5.85x the 24h average pace.</li><li><span class="pts" style="background:#9BE9F2">+10</span>Price moved +81% in 24h.</li></ul>
       <div class="contacts"><a class="pill" href="https://x.com/xpayllc" rel="nofollow noopener">X @xpayllc</a><a class="pill ghost" href="https://www.geckoterminal.com/solana/pools/F9khzZQFoAUSW511BrFyKTC2p7dHeunBPT1W5FVxVHfw" rel="nofollow noopener">Chart</a></div>
-      <details><summary>First message, ready for a person to send (template)</summary>
+      <div class="draft"><p class="draft-label">First message · a person reads it and decides whether to send</p>
         <pre>Hi xpayllc team,
 
 XPAY traded $988k in the last 24 hours against a $42k pool, so bigger orders move the price a lot. The pool went live 5 hours ago, so I guess liquidity is still being set up.
 
 We run market making for new Solana tokens: tighter spreads and deeper liquidity, so larger buys stop moving the price this much.
 
-Open to a 15-minute call this week?</pre></details>
+Open to a 15-minute call this week?</pre></div>
     </article><details class='rejected'><summary>Stopped by the rules: 3 tokens</summary><ul><li><b>STEVE</b> Top 10 holders own 96% of supply.</li><li><b>GTFS</b> No website, X or Telegram listed, so there is nobody to write to.</li><li><b>OCAT</b> No website, X or Telegram listed, so there is nobody to write to.</li></ul></details></div></div>
 </div></section>
 <section id="stack"><div class="wrap">
