@@ -15,6 +15,16 @@ The same token stream is scored for two sellers with different rules:
 
 So a token with an open mint authority drops off the market maker's list and goes near the top of the auditor's. The page shows these cases under "Same token, different answer".
 
+## Screenshots
+
+From the live page, run of 14 Dec 2026.
+
+![Hero: who to write to today, with the run's numbers](docs/screenshots/1-hero.jpg)
+
+![Same token, different answer: the auditor picks $STEVE, the market maker stops it](docs/screenshots/2-same-token.jpg)
+
+![Two sellers, two short lists, each lead with its reasons and points](docs/screenshots/3-leads.jpg)
+
 ## How it works
 
 ```
