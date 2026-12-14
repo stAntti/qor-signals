@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T18:03:29Z",
+  "generated_at": "2026-12-14T18:04:34Z",
   "meta": {
     "source": "CoinGecko megafilter",
     "coingecko_calls": 63,
@@ -24,18 +24,18 @@
             "coingecko_coin_id": null,
             "listed_on_coingecko": false,
             "age_hours": 1.5,
-            "reserve_usd": 168466,
-            "volume_h24": 6138821,
-            "volume_h1": 4463315,
-            "vol_to_liq": 36.4,
-            "volume_pace": 17.45,
-            "price_change_h1": 19.15,
-            "price_change_h24": 40.26,
-            "buys_h24": 10170,
-            "sells_h24": 6922,
+            "reserve_usd": 169305,
+            "volume_h24": 6193715,
+            "volume_h1": 4518208,
+            "vol_to_liq": 36.6,
+            "volume_pace": 17.51,
+            "price_change_h1": 19.87,
+            "price_change_h24": 41.1,
+            "buys_h24": 10252,
+            "sells_h24": 6989,
             "buyers_h24": 1958,
             "sellers_h24": 23,
-            "fdv_usd": 93047,
+            "fdv_usd": 93605,
             "holders_count": 1976,
             "top10_pct": 95.6658,
             "gt_score": 82.9,
@@ -51,16 +51,16 @@
             "token_program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
             "same_ticker_tokens": 1,
             "recent_trades": 300,
-            "recent_buy_share": 54,
+            "recent_buy_share": 55,
             "largest_trade_usd": 551,
-            "recent_traders": 20
+            "recent_traders": 19
           },
           "score": 40,
           "hits": [
             {
               "points": 15,
-              "reason": "$6.1M traded in 24h, so they have users and money to protect.",
-              "say": "With $6.1M traded in the last 24 hours, there is real money in the token now."
+              "reason": "$6.2M traded in 24h, so they have users and money to protect.",
+              "say": "With $6.2M traded in the last 24 hours, there is real money in the token now."
             },
             {
               "points": 10,
@@ -79,7 +79,7 @@
           ],
           "stops": [],
           "stopped": false,
-          "draft": "Hi steve coin team,\n\nWith $6.1M traded in the last 24 hours, there is real money in the token now. The top 10 holders own 96% of supply, which buyers notice.\n\nWe review Solana tokens and programs: authorities, supply, holder distribution and the program itself, with a public report holders can check.\n\nWant me to send a short checklist of what we'd look at?",
+          "draft": "Hi steve coin team,\n\nWith $6.2M traded in the last 24 hours, there is real money in the token now. The top 10 holders own 96% of supply, which buyers notice.\n\nWe review Solana tokens and programs: authorities, supply, holder distribution and the program itself, with a public report holders can check.\n\nWant me to send a short checklist of what we'd look at?",
           "draft_source": "template"
         },
         {
@@ -92,18 +92,18 @@
             "coingecko_coin_id": null,
             "listed_on_coingecko": false,
             "age_hours": 1.5,
-            "reserve_usd": 31081,
-            "volume_h24": 595219,
-            "volume_h1": 389896,
-            "vol_to_liq": 19.2,
-            "volume_pace": 15.72,
-            "price_change_h1": 285.66,
-            "price_change_h24": 1240.38,
-            "buys_h24": 5453,
-            "sells_h24": 2828,
+            "reserve_usd": 31692,
+            "volume_h24": 599859,
+            "volume_h1": 394536,
+            "vol_to_liq": 18.9,
+            "volume_pace": 15.79,
+            "price_change_h1": 307.44,
+            "price_change_h24": 1316.06,
+            "buys_h24": 5495,
+            "sells_h24": 2858,
             "buyers_h24": 1829,
             "sellers_h24": 114,
-            "fdv_usd": 232882,
+            "fdv_usd": 246031,
             "holders_count": 1831,
             "top10_pct": 76.8935,
             "gt_score": 29.9,
@@ -119,16 +119,16 @@
             "token_program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
             "same_ticker_tokens": 0,
             "recent_trades": 300,
-            "recent_buy_share": 57,
-            "largest_trade_usd": 502,
-            "recent_traders": 95
+            "recent_buy_share": 58,
+            "largest_trade_usd": 456,
+            "recent_traders": 94
           },
           "score": 40,
           "hits": [
             {
               "points": 15,
-              "reason": "$595k traded in 24h, so they have users and money to protect.",
-              "say": "With $595k traded in the last 24 hours, there is real money in the token now."
+              "reason": "$600k traded in 24h, so they have users and money to protect.",
+              "say": "With $600k traded in the last 24 hours, there is real money in the token now."
             },
             {
               "points": 10,
@@ -147,7 +147,7 @@
           ],
           "stops": [],
           "stopped": false,
-          "draft": "Hi q-proof team,\n\nWith $595k traded in the last 24 hours, there is real money in the token now. The top 10 holders own 77% of supply, which buyers notice.\n\nWe review Solana tokens and programs: authorities, supply, holder distribution and the program itself, with a public report holders can check.\n\nWant me to send a short checklist of what we'd look at?",
+          "draft": "Hi q-proof team,\n\nWith $600k traded in the last 24 hours, there is real money in the token now. The top 10 holders own 77% of supply, which buyers notice.\n\nWe review Solana tokens and programs: authorities, supply, holder distribution and the program itself, with a public report holders can check.\n\nWant me to send a short checklist of what we'd look at?",
           "draft_source": "template"
         },
         {
@@ -159,19 +159,19 @@
             "dex": "pumpswap",
             "coingecko_coin_id": null,
             "listed_on_coingecko": false,
-            "age_hours": 13.5,
-            "reserve_usd": 53417,
-            "volume_h24": 2889350,
-            "volume_h1": 11822,
-            "vol_to_liq": 54.1,
+            "age_hours": 13.6,
+            "reserve_usd": 53521,
+            "volume_h24": 2889394,
+            "volume_h1": 11867,
+            "vol_to_liq": 54.0,
             "volume_pace": 0.1,
-            "price_change_h1": -3.35,
-            "price_change_h24": 2284.01,
-            "buys_h24": 26673,
+            "price_change_h1": -3.04,
+            "price_change_h24": 2291.82,
+            "buys_h24": 26683,
             "sells_h24": 13758,
             "buyers_h24": 3519,
             "sellers_h24": 2765,
-            "fdv_usd": 551637,
+            "fdv_usd": 553443,
             "holders_count": 2271,
             "top10_pct": 13.5197,
             "gt_score": 35.5,
@@ -189,7 +189,7 @@
             "recent_trades": 300,
             "recent_buy_share": 82,
             "largest_trade_usd": 662,
-            "recent_traders": 77
+            "recent_traders": 78
           },
           "score": 35,
           "hits": [
@@ -226,19 +226,19 @@
             "dex": "pumpswap",
             "coingecko_coin_id": null,
             "listed_on_coingecko": false,
-            "age_hours": 6.0,
-            "reserve_usd": 46825,
-            "volume_h24": 1286750,
-            "volume_h1": 251407,
-            "vol_to_liq": 27.5,
-            "volume_pace": 4.69,
-            "price_change_h1": 12.38,
-            "price_change_h24": 96.92,
-            "buys_h24": 25673,
-            "sells_h24": 29475,
+            "age_hours": 6.1,
+            "reserve_usd": 46710,
+            "volume_h24": 1291667,
+            "volume_h1": 255278,
+            "vol_to_liq": 27.7,
+            "volume_pace": 4.74,
+            "price_change_h1": 11.43,
+            "price_change_h24": 95.27,
+            "buys_h24": 25739,
+            "sells_h24": 29575,
             "buyers_h24": 584,
             "sellers_h24": 543,
-            "fdv_usd": 59336,
+            "fdv_usd": 58837,
             "holders_count": 4346,
             "top10_pct": 65.3988,
             "gt_score": 62.4,
@@ -254,9 +254,9 @@
             "token_program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
             "same_ticker_tokens": 1,
             "recent_trades": 300,
-            "recent_buy_share": 45,
-            "largest_trade_usd": 48,
-            "recent_traders": 44
+            "recent_buy_share": 41,
+            "largest_trade_usd": 710,
+            "recent_traders": 61
           },
           "score": 35,
           "hits": [
@@ -291,18 +291,18 @@
             "coingecko_coin_id": null,
             "listed_on_coingecko": false,
             "age_hours": 4.7,
-            "reserve_usd": 42231,
-            "volume_h24": 983822,
-            "volume_h1": 236989,
-            "vol_to_liq": 23.3,
-            "volume_pace": 5.78,
-            "price_change_h1": 4.39,
-            "price_change_h24": 81.57,
-            "buys_h24": 20242,
-            "sells_h24": 23775,
-            "buyers_h24": 581,
-            "sellers_h24": 529,
-            "fdv_usd": 49881,
+            "reserve_usd": 42041,
+            "volume_h24": 987552,
+            "volume_h1": 240720,
+            "vol_to_liq": 23.5,
+            "volume_pace": 5.85,
+            "price_change_h1": 3.94,
+            "price_change_h24": 80.79,
+            "buys_h24": 20302,
+            "sells_h24": 23866,
+            "buyers_h24": 583,
+            "sellers_h24": 530,
+            "fdv_usd": 49666,
             "holders_count": 4523,
             "top10_pct": 65.0935,
             "gt_score": 67.5,
@@ -318,16 +318,16 @@
             "token_program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
             "same_ticker_tokens": 0,
             "recent_trades": 300,
-            "recent_buy_share": 47,
+            "recent_buy_share": 39,
             "largest_trade_usd": 44,
-            "recent_traders": 67
+            "recent_traders": 74
           },
           "score": 35,
           "hits": [
             {
               "points": 15,
-              "reason": "$984k traded in 24h, so they have users and money to protect.",
-              "say": "With $984k traded in the last 24 hours, there is real money in the token now."
+              "reason": "$988k traded in 24h, so they have users and money to protect.",
+              "say": "With $988k traded in the last 24 hours, there is real money in the token now."
             },
             {
               "points": 10,
@@ -342,7 +342,7 @@
           ],
           "stops": [],
           "stopped": false,
-          "draft": "Hi xpayllc team,\n\nWith $984k traded in the last 24 hours, there is real money in the token now. The top 10 holders own 65% of supply, which buyers notice.\n\nWe review Solana tokens and programs: authorities, supply, holder distribution and the program itself, with a public report holders can check.\n\nWant me to send a short checklist of what we'd look at?",
+          "draft": "Hi xpayllc team,\n\nWith $988k traded in the last 24 hours, there is real money in the token now. The top 10 holders own 65% of supply, which buyers notice.\n\nWe review Solana tokens and programs: authorities, supply, holder distribution and the program itself, with a public report holders can check.\n\nWant me to send a short checklist of what we'd look at?",
           "draft_source": "template"
         }
       ],
@@ -356,19 +356,19 @@
             "dex": "pumpswap",
             "coingecko_coin_id": null,
             "listed_on_coingecko": false,
-            "age_hours": 18.3,
-            "reserve_usd": 1260050,
-            "volume_h24": 775464,
-            "volume_h1": 25722,
+            "age_hours": 18.4,
+            "reserve_usd": 1264630,
+            "volume_h24": 775889,
+            "volume_h1": 26148,
             "vol_to_liq": 0.6,
-            "volume_pace": 0.8,
-            "price_change_h1": 1.99,
-            "price_change_h24": 22.52,
-            "buys_h24": 15853,
-            "sells_h24": 6345,
+            "volume_pace": 0.81,
+            "price_change_h1": 1.61,
+            "price_change_h24": 22.06,
+            "buys_h24": 15880,
+            "sells_h24": 6357,
             "buyers_h24": 2028,
             "sellers_h24": 2017,
-            "fdv_usd": 399491877,
+            "fdv_usd": 398005633,
             "holders_count": 2026,
             "top10_pct": 0.6162,
             "gt_score": 85.5,
@@ -386,7 +386,7 @@
             "recent_trades": 300,
             "recent_buy_share": 70,
             "largest_trade_usd": 57,
-            "recent_traders": 208
+            "recent_traders": 212
           },
           "stops": [
             "No website, X or Telegram listed, so there is nobody to write to."
@@ -402,18 +402,18 @@
             "coingecko_coin_id": null,
             "listed_on_coingecko": false,
             "age_hours": 0.9,
-            "reserve_usd": 18422,
-            "volume_h24": 418476,
-            "volume_h1": 418476,
-            "vol_to_liq": 22.7,
+            "reserve_usd": 19272,
+            "volume_h24": 423213,
+            "volume_h1": 423213,
+            "vol_to_liq": 22.0,
             "volume_pace": 24.0,
-            "price_change_h1": 328.87,
-            "price_change_h24": 328.87,
-            "buys_h24": 5155,
-            "sells_h24": 4490,
-            "buyers_h24": 1960,
-            "sellers_h24": 1314,
-            "fdv_usd": 103293,
+            "price_change_h1": 297.38,
+            "price_change_h24": 297.38,
+            "buys_h24": 5221,
+            "sells_h24": 4534,
+            "buyers_h24": 1971,
+            "sellers_h24": 1324,
+            "fdv_usd": 95707,
             "holders_count": 1257,
             "top10_pct": 27.768,
             "gt_score": 66.2,
@@ -431,7 +431,7 @@
             "recent_trades": 300,
             "recent_buy_share": 56,
             "largest_trade_usd": 494,
-            "recent_traders": 184
+            "recent_traders": 172
           },
           "stops": [
             "No website, X or Telegram listed, so there is nobody to write to."
@@ -455,18 +455,18 @@
             "coingecko_coin_id": null,
             "listed_on_coingecko": false,
             "age_hours": 0.8,
-            "reserve_usd": 40747,
-            "volume_h24": 1876679,
-            "volume_h1": 1876679,
-            "vol_to_liq": 46.1,
+            "reserve_usd": 42192,
+            "volume_h24": 1922736,
+            "volume_h1": 1922736,
+            "vol_to_liq": 45.6,
             "volume_pace": 24.0,
-            "price_change_h1": 456.73,
-            "price_change_h24": 456.73,
-            "buys_h24": 17026,
-            "sells_h24": 10498,
-            "buyers_h24": 2256,
-            "sellers_h24": 252,
-            "fdv_usd": 676071,
+            "price_change_h1": -87.05,
+            "price_change_h24": -87.05,
+            "buys_h24": 17309,
+            "sells_h24": 10695,
+            "buyers_h24": 2259,
+            "sellers_h24": 255,
+            "fdv_usd": 15723,
             "holders_count": null,
             "top10_pct": null,
             "gt_score": 65.2,
@@ -482,26 +482,26 @@
             "token_program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
             "same_ticker_tokens": 0,
             "recent_trades": 300,
-            "recent_buy_share": 60,
-            "largest_trade_usd": 315,
-            "recent_traders": 125
+            "recent_buy_share": 59,
+            "largest_trade_usd": 15446,
+            "recent_traders": 123
           },
           "score": 80,
           "hits": [
             {
               "points": 30,
-              "reason": "$1.9M traded in 24h against a $41k pool, 46.1x its liquidity: larger orders move the price.",
-              "say": "SafeSats traded $1.9M in the last 24 hours against a $41k pool, so bigger orders move the price a lot."
+              "reason": "$1.9M traded in 24h against a $42k pool, 45.6x its liquidity: larger orders move the price.",
+              "say": "SafeSats traded $1.9M in the last 24 hours against a $42k pool, so bigger orders move the price a lot."
             },
             {
               "points": 15,
               "reason": "The pool is under an hour old, so liquidity is being set up right now.",
-              "say": "The pool is only under an hour old, so I guess liquidity is still being set up."
+              "say": "The pool went live under an hour ago, so I guess liquidity is still being set up."
             },
             {
               "points": 15,
-              "reason": "2256 different wallets bought in 24h, so demand is not one whale.",
-              "say": "2256 different wallets bought in the last day, so there is real demand."
+              "reason": "2259 different wallets bought in 24h, so demand is not one whale.",
+              "say": "2259 different wallets bought in the last day, so there is real demand."
             },
             {
               "points": 10,
@@ -510,13 +510,13 @@
             },
             {
               "points": 10,
-              "reason": "Price moved +457% in 24h.",
-              "say": "Price moved +457% in a day."
+              "reason": "Price moved -87% in 24h.",
+              "say": "Price moved -87% in a day."
             }
           ],
           "stops": [],
           "stopped": false,
-          "draft": "Hi SafeSats team,\n\nSafeSats traded $1.9M in the last 24 hours against a $41k pool, so bigger orders move the price a lot. The pool is only under an hour old, so I guess liquidity is still being set up.\n\nWe run market making for new Solana tokens: tighter spreads and deeper liquidity, so larger buys stop moving the price this much.\n\nOpen to a 15-minute call this week?",
+          "draft": "Hi SafeSats team,\n\nSafeSats traded $1.9M in the last 24 hours against a $42k pool, so bigger orders move the price a lot. The pool went live under an hour ago, so I guess liquidity is still being set up.\n\nWe run market making for new Solana tokens: tighter spreads and deeper liquidity, so larger buys stop moving the price this much.\n\nOpen to a 15-minute call this week?",
           "draft_source": "template"
         },
         {
@@ -529,18 +529,18 @@
             "coingecko_coin_id": "ordilink",
             "listed_on_coingecko": true,
             "age_hours": 25.4,
-            "reserve_usd": 34987,
-            "volume_h24": 1516147,
-            "volume_h1": 17187,
-            "vol_to_liq": 43.3,
-            "volume_pace": 0.27,
-            "price_change_h1": -9.57,
-            "price_change_h24": -58.85,
+            "reserve_usd": 35513,
+            "volume_h24": 1516344,
+            "volume_h1": 17384,
+            "vol_to_liq": 42.7,
+            "volume_pace": 0.28,
+            "price_change_h1": -11.25,
+            "price_change_h24": -59.62,
             "buys_h24": 13058,
-            "sells_h24": 11030,
+            "sells_h24": 11034,
             "buyers_h24": 3998,
-            "sellers_h24": 4000,
-            "fdv_usd": 137777,
+            "sellers_h24": 4001,
+            "fdv_usd": 135216,
             "holders_count": 2351,
             "top10_pct": 29.4124,
             "gt_score": 64.2,
@@ -558,19 +558,19 @@
             "recent_trades": 300,
             "recent_buy_share": 45,
             "largest_trade_usd": 714,
-            "recent_traders": 171
+            "recent_traders": 169
           },
           "score": 80,
           "hits": [
             {
               "points": 30,
-              "reason": "$1.5M traded in 24h against a $35k pool, 43.3x its liquidity: larger orders move the price.",
-              "say": "ORDILINK traded $1.5M in the last 24 hours against a $35k pool, so bigger orders move the price a lot."
+              "reason": "$1.5M traded in 24h against a $36k pool, 42.7x its liquidity: larger orders move the price.",
+              "say": "ORDILINK traded $1.5M in the last 24 hours against a $36k pool, so bigger orders move the price a lot."
             },
             {
               "points": 15,
               "reason": "The pool is 25 hours old, so liquidity is being set up right now.",
-              "say": "The pool is only 25 hours old, so I guess liquidity is still being set up."
+              "say": "The pool went live 25 hours ago, so I guess liquidity is still being set up."
             },
             {
               "points": 15,
@@ -579,8 +579,8 @@
             },
             {
               "points": 10,
-              "reason": "Price moved -59% in 24h.",
-              "say": "Price moved -59% in a day."
+              "reason": "Price moved -60% in 24h.",
+              "say": "Price moved -60% in a day."
             },
             {
               "points": 10,
@@ -590,7 +590,7 @@
           ],
           "stops": [],
           "stopped": false,
-          "draft": "Hi OrdiLink team,\n\nORDILINK traded $1.5M in the last 24 hours against a $35k pool, so bigger orders move the price a lot. The pool is only 25 hours old, so I guess liquidity is still being set up.\n\nWe run market making for new Solana tokens: tighter spreads and deeper liquidity, so larger buys stop moving the price this much.\n\nOpen to a 15-minute call this week?",
+          "draft": "Hi OrdiLink team,\n\nORDILINK traded $1.5M in the last 24 hours against a $36k pool, so bigger orders move the price a lot. The pool went live 25 hours ago, so I guess liquidity is still being set up.\n\nWe run market making for new Solana tokens: tighter spreads and deeper liquidity, so larger buys stop moving the price this much.\n\nOpen to a 15-minute call this week?",
           "draft_source": "template"
         },
         {
@@ -602,19 +602,19 @@
             "dex": "pumpswap",
             "coingecko_coin_id": null,
             "listed_on_coingecko": false,
-            "age_hours": 6.0,
-            "reserve_usd": 46825,
-            "volume_h24": 1286750,
-            "volume_h1": 251407,
-            "vol_to_liq": 27.5,
-            "volume_pace": 4.69,
-            "price_change_h1": 12.38,
-            "price_change_h24": 96.92,
-            "buys_h24": 25673,
-            "sells_h24": 29475,
+            "age_hours": 6.1,
+            "reserve_usd": 46710,
+            "volume_h24": 1291667,
+            "volume_h1": 255278,
+            "vol_to_liq": 27.7,
+            "volume_pace": 4.74,
+            "price_change_h1": 11.43,
+            "price_change_h24": 95.27,
+            "buys_h24": 25739,
+            "sells_h24": 29575,
             "buyers_h24": 584,
             "sellers_h24": 543,
-            "fdv_usd": 59336,
+            "fdv_usd": 58837,
             "holders_count": 4346,
             "top10_pct": 65.3988,
             "gt_score": 62.4,
@@ -630,21 +630,21 @@
             "token_program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
             "same_ticker_tokens": 1,
             "recent_trades": 300,
-            "recent_buy_share": 45,
-            "largest_trade_usd": 48,
-            "recent_traders": 44
+            "recent_buy_share": 41,
+            "largest_trade_usd": 710,
+            "recent_traders": 61
           },
           "score": 80,
           "hits": [
             {
               "points": 30,
-              "reason": "$1.3M traded in 24h against a $47k pool, 27.5x its liquidity: larger orders move the price.",
+              "reason": "$1.3M traded in 24h against a $47k pool, 27.7x its liquidity: larger orders move the price.",
               "say": "TENEO traded $1.3M in the last 24 hours against a $47k pool, so bigger orders move the price a lot."
             },
             {
               "points": 15,
               "reason": "The pool is 6 hours old, so liquidity is being set up right now.",
-              "say": "The pool is only 6 hours old, so I guess liquidity is still being set up."
+              "say": "The pool went live 6 hours ago, so I guess liquidity is still being set up."
             },
             {
               "points": 15,
@@ -653,18 +653,18 @@
             },
             {
               "points": 10,
-              "reason": "The last hour traded at 4.69x the 24h average pace.",
+              "reason": "The last hour traded at 4.74x the 24h average pace.",
               "say": "Trading picked up in the last hour."
             },
             {
               "points": 10,
-              "reason": "Price moved +97% in 24h.",
-              "say": "Price moved +97% in a day."
+              "reason": "Price moved +95% in 24h.",
+              "say": "Price moved +95% in a day."
             }
           ],
           "stops": [],
           "stopped": false,
-          "draft": "Hi Teneo Protocol team,\n\nTENEO traded $1.3M in the last 24 hours against a $47k pool, so bigger orders move the price a lot. The pool is only 6 hours old, so I guess liquidity is still being set up.\n\nWe run market making for new Solana tokens: tighter spreads and deeper liquidity, so larger buys stop moving the price this much.\n\nOpen to a 15-minute call this week?",
+          "draft": "Hi Teneo Protocol team,\n\nTENEO traded $1.3M in the last 24 hours against a $47k pool, so bigger orders move the price a lot. The pool went live 6 hours ago, so I guess liquidity is still being set up.\n\nWe run market making for new Solana tokens: tighter spreads and deeper liquidity, so larger buys stop moving the price this much.\n\nOpen to a 15-minute call this week?",
           "draft_source": "template"
         },
         {
@@ -676,19 +676,19 @@
             "dex": "pumpswap",
             "coingecko_coin_id": null,
             "listed_on_coingecko": false,
-            "age_hours": 2.7,
-            "reserve_usd": 40858,
-            "volume_h24": 1037904,
-            "volume_h1": 113076,
-            "vol_to_liq": 25.4,
-            "volume_pace": 2.61,
-            "price_change_h1": -34.73,
-            "price_change_h24": 308.92,
-            "buys_h24": 11742,
-            "sells_h24": 9136,
-            "buyers_h24": 3416,
-            "sellers_h24": 2663,
-            "fdv_usd": 212959,
+            "age_hours": 2.8,
+            "reserve_usd": 42345,
+            "volume_h24": 1039325,
+            "volume_h1": 114497,
+            "vol_to_liq": 24.5,
+            "volume_pace": 2.64,
+            "price_change_h1": -30.72,
+            "price_change_h24": 334.04,
+            "buys_h24": 11767,
+            "sells_h24": 9148,
+            "buyers_h24": 3421,
+            "sellers_h24": 2668,
+            "fdv_usd": 226040,
             "holders_count": 1321,
             "top10_pct": 30.85,
             "gt_score": 61.6,
@@ -704,41 +704,41 @@
             "token_program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
             "same_ticker_tokens": 1,
             "recent_trades": 300,
-            "recent_buy_share": 61,
+            "recent_buy_share": 64,
             "largest_trade_usd": 1309,
-            "recent_traders": 170
+            "recent_traders": 167
           },
           "score": 80,
           "hits": [
             {
               "points": 30,
-              "reason": "$1.0M traded in 24h against a $41k pool, 25.4x its liquidity: larger orders move the price.",
-              "say": "BDOG traded $1.0M in the last 24 hours against a $41k pool, so bigger orders move the price a lot."
+              "reason": "$1.0M traded in 24h against a $42k pool, 24.5x its liquidity: larger orders move the price.",
+              "say": "BDOG traded $1.0M in the last 24 hours against a $42k pool, so bigger orders move the price a lot."
             },
             {
               "points": 15,
               "reason": "The pool is 3 hours old, so liquidity is being set up right now.",
-              "say": "The pool is only 3 hours old, so I guess liquidity is still being set up."
+              "say": "The pool went live 3 hours ago, so I guess liquidity is still being set up."
             },
             {
               "points": 15,
-              "reason": "3416 different wallets bought in 24h, so demand is not one whale.",
-              "say": "3416 different wallets bought in the last day, so there is real demand."
+              "reason": "3421 different wallets bought in 24h, so demand is not one whale.",
+              "say": "3421 different wallets bought in the last day, so there is real demand."
             },
             {
               "points": 10,
-              "reason": "The last hour traded at 2.61x the 24h average pace.",
+              "reason": "The last hour traded at 2.64x the 24h average pace.",
               "say": "Trading picked up in the last hour."
             },
             {
               "points": 10,
-              "reason": "Price moved +309% in 24h.",
-              "say": "Price moved +309% in a day."
+              "reason": "Price moved +334% in 24h.",
+              "say": "Price moved +334% in a day."
             }
           ],
           "stops": [],
           "stopped": false,
-          "draft": "Hi ANONYMOUS DOG team,\n\nBDOG traded $1.0M in the last 24 hours against a $41k pool, so bigger orders move the price a lot. The pool is only 3 hours old, so I guess liquidity is still being set up.\n\nWe run market making for new Solana tokens: tighter spreads and deeper liquidity, so larger buys stop moving the price this much.\n\nOpen to a 15-minute call this week?",
+          "draft": "Hi ANONYMOUS DOG team,\n\nBDOG traded $1.0M in the last 24 hours against a $42k pool, so bigger orders move the price a lot. The pool went live 3 hours ago, so I guess liquidity is still being set up.\n\nWe run market making for new Solana tokens: tighter spreads and deeper liquidity, so larger buys stop moving the price this much.\n\nOpen to a 15-minute call this week?",
           "draft_source": "template"
         },
         {
@@ -751,18 +751,18 @@
             "coingecko_coin_id": null,
             "listed_on_coingecko": false,
             "age_hours": 4.7,
-            "reserve_usd": 42231,
-            "volume_h24": 983822,
-            "volume_h1": 236989,
-            "vol_to_liq": 23.3,
-            "volume_pace": 5.78,
-            "price_change_h1": 4.39,
-            "price_change_h24": 81.57,
-            "buys_h24": 20242,
-            "sells_h24": 23775,
-            "buyers_h24": 581,
-            "sellers_h24": 529,
-            "fdv_usd": 49881,
+            "reserve_usd": 42041,
+            "volume_h24": 987552,
+            "volume_h1": 240720,
+            "vol_to_liq": 23.5,
+            "volume_pace": 5.85,
+            "price_change_h1": 3.94,
+            "price_change_h24": 80.79,
+            "buys_h24": 20302,
+            "sells_h24": 23866,
+            "buyers_h24": 583,
+            "sellers_h24": 530,
+            "fdv_usd": 49666,
             "holders_count": 4523,
             "top10_pct": 65.0935,
             "gt_score": 67.5,
@@ -778,41 +778,41 @@
             "token_program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
             "same_ticker_tokens": 0,
             "recent_trades": 300,
-            "recent_buy_share": 47,
+            "recent_buy_share": 39,
             "largest_trade_usd": 44,
-            "recent_traders": 67
+            "recent_traders": 74
           },
           "score": 80,
           "hits": [
             {
               "points": 30,
-              "reason": "$984k traded in 24h against a $42k pool, 23.3x its liquidity: larger orders move the price.",
-              "say": "XPAY traded $984k in the last 24 hours against a $42k pool, so bigger orders move the price a lot."
+              "reason": "$988k traded in 24h against a $42k pool, 23.5x its liquidity: larger orders move the price.",
+              "say": "XPAY traded $988k in the last 24 hours against a $42k pool, so bigger orders move the price a lot."
             },
             {
               "points": 15,
               "reason": "The pool is 5 hours old, so liquidity is being set up right now.",
-              "say": "The pool is only 5 hours old, so I guess liquidity is still being set up."
+              "say": "The pool went live 5 hours ago, so I guess liquidity is still being set up."
             },
             {
               "points": 15,
-              "reason": "581 different wallets bought in 24h, so demand is not one whale.",
-              "say": "581 different wallets bought in the last day, so there is real demand."
+              "reason": "583 different wallets bought in 24h, so demand is not one whale.",
+              "say": "583 different wallets bought in the last day, so there is real demand."
             },
             {
               "points": 10,
-              "reason": "The last hour traded at 5.78x the 24h average pace.",
+              "reason": "The last hour traded at 5.85x the 24h average pace.",
               "say": "Trading picked up in the last hour."
             },
             {
               "points": 10,
-              "reason": "Price moved +82% in 24h.",
-              "say": "Price moved +82% in a day."
+              "reason": "Price moved +81% in 24h.",
+              "say": "Price moved +81% in a day."
             }
           ],
           "stops": [],
           "stopped": false,
-          "draft": "Hi xpayllc team,\n\nXPAY traded $984k in the last 24 hours against a $42k pool, so bigger orders move the price a lot. The pool is only 5 hours old, so I guess liquidity is still being set up.\n\nWe run market making for new Solana tokens: tighter spreads and deeper liquidity, so larger buys stop moving the price this much.\n\nOpen to a 15-minute call this week?",
+          "draft": "Hi xpayllc team,\n\nXPAY traded $988k in the last 24 hours against a $42k pool, so bigger orders move the price a lot. The pool went live 5 hours ago, so I guess liquidity is still being set up.\n\nWe run market making for new Solana tokens: tighter spreads and deeper liquidity, so larger buys stop moving the price this much.\n\nOpen to a 15-minute call this week?",
           "draft_source": "template"
         }
       ],
@@ -827,18 +827,18 @@
             "coingecko_coin_id": null,
             "listed_on_coingecko": false,
             "age_hours": 1.5,
-            "reserve_usd": 168466,
-            "volume_h24": 6138821,
-            "volume_h1": 4463315,
-            "vol_to_liq": 36.4,
-            "volume_pace": 17.45,
-            "price_change_h1": 19.15,
-            "price_change_h24": 40.26,
-            "buys_h24": 10170,
-            "sells_h24": 6922,
+            "reserve_usd": 169305,
+            "volume_h24": 6193715,
+            "volume_h1": 4518208,
+            "vol_to_liq": 36.6,
+            "volume_pace": 17.51,
+            "price_change_h1": 19.87,
+            "price_change_h24": 41.1,
+            "buys_h24": 10252,
+            "sells_h24": 6989,
             "buyers_h24": 1958,
             "sellers_h24": 23,
-            "fdv_usd": 93047,
+            "fdv_usd": 93605,
             "holders_count": 1976,
             "top10_pct": 95.6658,
             "gt_score": 82.9,
@@ -854,9 +854,9 @@
             "token_program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
             "same_ticker_tokens": 1,
             "recent_trades": 300,
-            "recent_buy_share": 54,
+            "recent_buy_share": 55,
             "largest_trade_usd": 551,
-            "recent_traders": 20
+            "recent_traders": 19
           },
           "stops": [
             "Top 10 holders own 96% of supply."
@@ -871,19 +871,19 @@
             "dex": "pumpswap",
             "coingecko_coin_id": null,
             "listed_on_coingecko": false,
-            "age_hours": 18.3,
-            "reserve_usd": 1260050,
-            "volume_h24": 775464,
-            "volume_h1": 25722,
+            "age_hours": 18.4,
+            "reserve_usd": 1264630,
+            "volume_h24": 775889,
+            "volume_h1": 26148,
             "vol_to_liq": 0.6,
-            "volume_pace": 0.8,
-            "price_change_h1": 1.99,
-            "price_change_h24": 22.52,
-            "buys_h24": 15853,
-            "sells_h24": 6345,
+            "volume_pace": 0.81,
+            "price_change_h1": 1.61,
+            "price_change_h24": 22.06,
+            "buys_h24": 15880,
+            "sells_h24": 6357,
             "buyers_h24": 2028,
             "sellers_h24": 2017,
-            "fdv_usd": 399491877,
+            "fdv_usd": 398005633,
             "holders_count": 2026,
             "top10_pct": 0.6162,
             "gt_score": 85.5,
@@ -901,7 +901,7 @@
             "recent_trades": 300,
             "recent_buy_share": 70,
             "largest_trade_usd": 57,
-            "recent_traders": 208
+            "recent_traders": 212
           },
           "stops": [
             "No website, X or Telegram listed, so there is nobody to write to."
@@ -917,18 +917,18 @@
             "coingecko_coin_id": null,
             "listed_on_coingecko": false,
             "age_hours": 0.9,
-            "reserve_usd": 18422,
-            "volume_h24": 418476,
-            "volume_h1": 418476,
-            "vol_to_liq": 22.7,
+            "reserve_usd": 19272,
+            "volume_h24": 423213,
+            "volume_h1": 423213,
+            "vol_to_liq": 22.0,
             "volume_pace": 24.0,
-            "price_change_h1": 328.87,
-            "price_change_h24": 328.87,
-            "buys_h24": 5155,
-            "sells_h24": 4490,
-            "buyers_h24": 1960,
-            "sellers_h24": 1314,
-            "fdv_usd": 103293,
+            "price_change_h1": 297.38,
+            "price_change_h24": 297.38,
+            "buys_h24": 5221,
+            "sells_h24": 4534,
+            "buyers_h24": 1971,
+            "sellers_h24": 1324,
+            "fdv_usd": 95707,
             "holders_count": 1257,
             "top10_pct": 27.768,
             "gt_score": 66.2,
@@ -946,7 +946,7 @@
             "recent_trades": 300,
             "recent_buy_share": 56,
             "largest_trade_usd": 494,
-            "recent_traders": 184
+            "recent_traders": 172
           },
           "stops": [
             "No website, X or Telegram listed, so there is nobody to write to."
