@@ -60,9 +60,16 @@ def fmt_value(v, kind: str | None) -> str:
     if kind == "pct":
         return f"{float(v):.0f}%"
     if kind == "chg":
-        return f"{float(v):+.0f}%"
+        v = float(v)
+        if abs(v) >= 1000:
+            return ">+1000%" if v > 0 else f"{v:+.0f}%"
+        return f"{v:+.0f}%"
     if kind == "hours":
         h = float(v)
+        if h < 1:
+            return "under an hour"
+        if h < 1.5:
+            return "1 hour"
         return f"{h:.0f} hours" if h < 72 else f"{h / 24:.0f} days"
     if isinstance(v, float):
         return f"{v:g}"

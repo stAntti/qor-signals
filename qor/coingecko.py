@@ -132,7 +132,17 @@ def collect_candidates(cg: CoinGecko, max_pools: int = 60, min_reserve: float = 
         cur = best.get(p["mint"])
         if cur is None or (p["reserve_usd"] or 0) > (cur["reserve_usd"] or 0):
             best[p["mint"]] = p
-    ranked = sorted(best.values(), key=lambda p: p["volume_usd"].get("h24") or 0, reverse=True)
+    # Copycats reuse popular tickers. Keep the deepest token per ticker and remember
+    # how many others share it, which is itself worth knowing.
+    by_ticker: dict[str, list[dict]] = {}
+    for p in best.values():
+        by_ticker.setdefault((p["symbol"] or "").upper(), []).append(p)
+    unique = []
+    for group in by_ticker.values():
+        group.sort(key=lambda p: p["reserve_usd"] or 0, reverse=True)
+        group[0]["same_ticker_tokens"] = len(group) - 1
+        unique.append(group[0])
+    ranked = sorted(unique, key=lambda p: p["volume_usd"].get("h24") or 0, reverse=True)
     return ranked[:max_pools], source
 
 

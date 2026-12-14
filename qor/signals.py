@@ -22,6 +22,14 @@ def _age_hours(created_at: str | None, now: datetime) -> float | None:
     return round((now - dt).total_seconds() / 3600, 1)
 
 
+def _handle(v):
+    """'name/status/123' or '@name' -> 'name'."""
+    if not v:
+        return None
+    h = str(v).strip().lstrip("@").split("/")[0].split("?")[0]
+    return h or None
+
+
 def _num(v):
     try:
         return float(v)
@@ -42,8 +50,8 @@ def build_signals(pool: dict, info: dict | None, trades: list | None,
     holders = a.get("holders") or {}
     dist = holders.get("distribution_percentage") or {}
     websites = [w for w in (a.get("websites") or []) if w]
-    twitter = a.get("twitter_handle") or None
-    telegram = a.get("telegram_handle") or None
+    twitter = _handle(a.get("twitter_handle"))
+    telegram = _handle(a.get("telegram_handle"))
     discord = a.get("discord_url") or None
 
     # Mint and freeze authority: Solana RPC is the source of truth, CoinGecko the fallback.
@@ -90,6 +98,7 @@ def build_signals(pool: dict, info: dict | None, trades: list | None,
         "authority_source": authority_source,
         "supply": mint.get("supply") if mint else None,
         "token_program": mint.get("program") if mint else None,
+        "same_ticker_tokens": pool.get("same_ticker_tokens", 0),
     }
     s.update(_trade_signals(trades or []))
     return s
