@@ -25,6 +25,8 @@ def _contacts(s: dict) -> str:
     site = _safe_url(s.get("website"))
     if site:
         links.append(f'<a class="pill" href="{escape(site)}" rel="nofollow noopener">Website</a>')
+    if s.get("mint"):
+        links.append(f'<a class="pill ghost" href="https://solscan.io/token/{escape(s["mint"])}" rel="nofollow noopener">Mint on Solscan</a>')
     if s.get("pool"):
         links.append(f'<a class="pill ghost" href="https://www.geckoterminal.com/solana/pools/{escape(s["pool"])}" '
                      f'rel="nofollow noopener">Chart</a>')
@@ -46,9 +48,9 @@ def _chips(s: dict) -> str:
         p = s["top10_pct"]
         chips.append(("Top 10 hold", f"{p:.0f}%", "warn" if p >= 80 else ""))
     if s.get("mint_open") is not None:
-        chips.append(("Mint", "open" if s["mint_open"] else "closed", "warn" if s["mint_open"] else "ok"))
+        chips.append(("Mint authority", "present" if s["mint_open"] else "revoked", "warn" if s["mint_open"] else "ok"))
     if s.get("freeze_open") is not None:
-        chips.append(("Freeze", "open" if s["freeze_open"] else "closed", "warn" if s["freeze_open"] else "ok"))
+        chips.append(("Freeze authority", "present" if s["freeze_open"] else "revoked", "warn" if s["freeze_open"] else "ok"))
     return "".join(f'<div class="chip {c}"><span>{escape(k)}</span><b>{escape(v)}</b></div>' for k, v, c in chips)
 
 
@@ -62,7 +64,7 @@ def _bar(hits: list) -> str:
 
 def _ring(score: int, size: str = "") -> str:
     return (f'<div class="ring {size}" style="--p:{max(0, min(100, score))}">'
-            f'<b>{score}</b><span>/100</span></div>')
+            f'<b>{score}</b><span>rule fit</span></div>')
 
 
 def _card(item: dict, rank: int) -> str:
@@ -141,6 +143,17 @@ def _hero_moment(result: dict) -> str:
 </div></section>"""
 
 
+def _hero_proof(result: dict) -> str:
+    pairs = _overlap_pairs(result)
+    if not pairs:
+        return ""
+    a, item, b, rej = pairs[0]
+    sym = escape(str(item["signals"].get("symbol") or ""))
+    return (f'<p class="hero-proof"><b>Today\'s example</b> · ${sym}: the {escape(a["title"].lower())} seller gets a lead '
+            f'({item["score"]} rule points), the {escape(b["title"].lower())} seller stops: {escape(rej["stops"][0])} '
+            f'<a href="#moment">See both</a></p>')
+
+
 def _both(result: dict) -> str:
     offers = result["offers"]
     if len(offers) < 2:
@@ -167,12 +180,13 @@ def _stats(result: dict) -> str:
     meta = result.get("meta", {})
     leads = sum(len(o["top"]) for o in result["offers"])
     stopped = sum(len(o["rejected"]) for o in result["offers"])
+    unique_stopped = len({r["signals"]["mint"] for o in result["offers"] for r in o["rejected"]})
     tiles = [
         (meta.get("candidates"), "new pools pulled from CoinGecko"),
         (result.get("tokens_checked"), "tokens checked on Solana mainnet"),
         (len(result["offers"]), "sellers, each with its own rules"),
         (leads, "leads with reasons and a message"),
-        (stopped, "tokens stopped by a rule"),
+        (stopped, f"hard stops across sellers · {unique_stopped} unique tokens"),
     ]
     return '<div class="stats">' + "".join(
         f'<div><b>{escape(str(v))}</b><span>{escape(t)}</span></div>' for v, t in tiles if v is not None) + "</div>"
@@ -182,7 +196,7 @@ STEPS = [
     ("1", "Find", "CoinGecko onchain API",
      "Pulls fresh Solana pools with the pool megafilter, then token info and recent trades for each one."),
     ("2", "Check", "Solana mainnet RPC",
-     "Reads the token mint account: can the team still mint more supply, can it freeze wallets."),
+     "Reads each mint account: is a mint authority or a freeze authority still present. Who holds it is not checked."),
     ("3", "Score", "Rules per seller",
      "Each seller is a YAML file: hard stops and points, each with a plain reason. Score 0 to 100."),
     ("4", "Draft", "Message, not spam",
@@ -211,6 +225,8 @@ background:radial-gradient(closest-side,rgba(71,215,232,.16),transparent 70%);z-
 .badge .dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--g);margin-right:7px;box-shadow:0 0 10px var(--g)}
 h1{font-size:clamp(34px,5.4vw,64px);line-height:1.05;margin:56px 0 18px;letter-spacing:-.025em;max-width:900px;font-weight:800}
 h1 em{font-style:normal;color:var(--c)}
+.hero-proof{margin:20px 0 0;padding:12px 16px;border:1px solid var(--line);border-left:3px solid var(--g);border-radius:10px;background:var(--card);color:#C9D2DA;max-width:760px}
+.hero-proof b{color:var(--g)}
 .lead{font-size:19px;color:#C9D2DA;max-width:760px;margin:0}
 .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
 .btn{display:inline-block;padding:11px 18px;border-radius:10px;font-weight:700;text-decoration:none;color:#0B0F14;background:var(--c)}
@@ -309,6 +325,7 @@ def render_page(result: dict) -> str:
 <p class="lead">An agent for people who sell to new Solana projects. Every day it reads fresh tokens from CoinGecko,
 checks them on Solana, and gives each seller a short list: a score, the reasons, the contacts and a first message.
 A person decides whether to send it.</p>
+{_hero_proof(result)}
 <div class="badges">
 <span class="badge"><span class="dot"></span>Live run · {when}</span>
 <span class="badge">Solana mainnet</span>
@@ -320,12 +337,12 @@ A person decides whether to send it.</p>
 {_hero_moment(result)}
 <section id="how"><div class="wrap">
 <p class="eyebrow">How it works</p><h2>From a new pool to a message in four steps</h2>
-<p class="sub">No model guesses the numbers. Every reason on this page comes from a value the APIs returned in this run.</p>
+<p class="sub">Every number on this page comes from this run: pool and token data from CoinGecko, authorities from Solana RPC. The wording around the numbers is written by rules, and a person reviews each message.</p>
 <div class="steps">{steps}</div>
 </div></section>
 <section id="leads" class="moment"><div class="wrap">
 <p class="eyebrow">Today's leads</p><h2>Two sellers, two short lists</h2>
-<p class="sub">The coloured bar shows where each score comes from. Hover a segment or read the reasons below it.</p>
+<p class="sub">A score is how well a token fits one seller\'s rules, from 0 to 100. It is not a safety rating. Each bar segment is one reason, listed under it with its points.</p>
 {_both(result)}
 <div class="sellers">{''.join(sellers)}</div>
 </div></section>
@@ -339,8 +356,8 @@ A person decides whether to send it.</p>
 <li>{escape(str(meta.get('coingecko_calls', '')))} calls in this run</li></ul></div>
 <div class="use"><h3>Solana</h3><ul>
 <li><code>getAccountInfo</code> on each token mint over mainnet RPC</li>
-<li>Mint authority: can the team still create more tokens</li>
-<li>Freeze authority: can the team freeze holders' wallets</li>
+<li>Mint authority: present means more tokens can still be created</li>
+<li>Freeze authority: present means token accounts can be frozen</li>
 <li>{escape(str(meta.get('solana_rpc_calls', '')))} calls in this run</li></ul></div>
 </div></div></section>
 <footer><div class="wrap">
