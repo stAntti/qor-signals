@@ -40,7 +40,8 @@ def _facts(s: dict) -> str:
     if s.get("freeze_open") is not None:
         bits.append("freeze open" if s["freeze_open"] else "freeze closed")
     if s.get("same_ticker_tokens"):
-        bits.append(f"{s['same_ticker_tokens']} other tokens use this ticker")
+        n = s["same_ticker_tokens"]
+        bits.append(f"{n} other token{'s' if n > 1 else ''} use{'' if n > 1 else 's'} this ticker")
     if s.get("mint"):
         bits.append(f"mint {s['mint'][:4]}…{s['mint'][-4:]}")
     return " · ".join(bits)

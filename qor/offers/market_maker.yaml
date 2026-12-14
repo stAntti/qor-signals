@@ -34,7 +34,7 @@ points:
   - when: [{field: age_hours, op: lte, value: 72}]
     points: 15
     reason: "The pool is {age_hours:hours} old, so liquidity is being set up right now."
-    say: "The pool is only {age_hours:hours} old, so I guess liquidity is still being set up."
+    say: "The pool went live {age_hours:hours} ago, so I guess liquidity is still being set up."
   - when: [{field: buyers_h24, op: gte, value: 300}]
     points: 15
     reason: "{buyers_h24} different wallets bought in 24h, so demand is not one whale."
