@@ -75,10 +75,6 @@ Add your own seller by dropping a YAML file into `qor/offers/`; `python -m qor o
 
 Daily runs: `.github/workflows/daily.yml` runs every day at 03:00 UTC (or by hand from the Actions tab), commits the new page to `docs/`, and GitHub Pages serves it.
 
-## What's next
-
-The same loop (signal, reasons, draft, a person decides, feedback) is the core of QOR, a sales tool for B2B companies in Kazakhstan, where the signals are public tenders, company registries and news instead of on-chain data.
-
 ## Attribution
 
 Data provided by [CoinGecko](https://www.coingecko.com/en/api). Contacts shown are the ones listed on CoinGecko and are not verified.
