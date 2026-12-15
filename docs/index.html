@@ -103,14 +103,14 @@ footer{border-top:1px solid var(--line);padding:30px 0 50px;color:var(--muted);f
 <p class="lead">An agent for people who sell to new Solana projects. Every day it reads fresh tokens from CoinGecko,
 checks them on Solana, and gives each seller a short list: a score, the reasons, the contacts and a first message.
 A person decides whether to send it.</p>
-<p class="hero-proof"><b>Today's example</b> · $STEVE: the security audit seller gets a lead (40 rule points), the market making seller stops: Top 10 holders own 96% of supply. <a href="#moment">See both</a></p>
+<p class="hero-proof"><b>Today's example</b> · $ASTRA: the security audit seller gets a lead (40 rule points), the market making seller stops: Top 10 holders own 85% of supply. <a href="#moment">See both</a></p>
 <div class="badges">
-<span class="badge"><span class="dot"></span>Live run · 2026-12-14 18:04:34 UTC</span>
+<span class="badge"><span class="dot"></span>Live run · 2026-12-15 22:21:30 UTC</span>
 <span class="badge">Solana mainnet</span>
 <span class="badge">Runs daily on GitHub Actions</span>
 </div>
 <div class="cta"><a class="btn" href="#leads">See today's leads</a><a class="btn alt" href="https://github.com/stAntti/qor-signals">Code on GitHub</a></div>
-<div class="stats"><div><b>46</b><span>new pools pulled from CoinGecko</span></div><div><b>30</b><span>tokens checked on Solana mainnet</span></div><div><b>2</b><span>sellers, each with its own rules</span></div><div><b>10</b><span>leads with reasons and a message</span></div><div><b>5</b><span>hard stops across sellers · 3 unique tokens</span></div></div>
+<div class="stats"><div><b>51</b><span>new pools pulled from CoinGecko</span></div><div><b>30</b><span>tokens checked on Solana mainnet</span></div><div><b>2</b><span>sellers, each with its own rules</span></div><div><b>10</b><span>leads with reasons and a message</span></div><div><b>7</b><span>hard stops across sellers · 4 unique tokens</span></div></div>
 </div></header>
 
 <section class="moment" id="moment"><div class="wrap">
@@ -118,22 +118,22 @@ A person decides whether to send it.</p>
   <h2>Same token, different answer</h2>
   <p class="sub">Both sellers look at the same on-chain data. Their rules are different, so the agent answers differently.</p>
   <div class="token">
-    <span class="sym big">$STEVE</span>
-    <span class="muted">steve coin</span>
-    <div class="chips col"><div class="chip "><span>24h volume</span><b>$6.2M</b></div><div class="chip "><span>Liquidity</span><b>$169k</b></div><div class="chip "><span>Pool age</span><b>2h</b></div><div class="chip "><span>Buyers 24h</span><b>1,958</b></div><div class="chip warn"><span>Top 10 hold</span><b>96%</b></div><div class="chip ok"><span>Mint authority</span><b>revoked</b></div><div class="chip ok"><span>Freeze authority</span><b>revoked</b></div></div>
+    <span class="sym big">$ASTRA</span>
+    <span class="muted">GPT-6.3 Astra</span>
+    <div class="chips col"><div class="chip "><span>24h volume</span><b>$7.9M</b></div><div class="chip "><span>Liquidity</span><b>$172k</b></div><div class="chip "><span>Pool age</span><b>6h</b></div><div class="chip "><span>Buyers 24h</span><b>2,947</b></div><div class="chip warn"><span>Top 10 hold</span><b>85%</b></div><div class="chip ok"><span>Mint authority</span><b>revoked</b></div><div class="chip ok"><span>Freeze authority</span><b>revoked</b></div></div>
   </div>
   <div class="vs">
     <div class="side yes">
       <p class="verdict">Write to them</p>
       <h4>Security audit</h4>
       <div class="ring big" style="--p:40"><b>40</b><span>rule fit</span></div>
-      <p>$6.2M traded in 24h, so they have users and money to protect.</p>
+      <p>$7.9M traded in 24h, so they have users and money to protect.</p>
     </div>
     <div class="side no">
       <p class="verdict">Skip it</p>
       <h4>Market making</h4>
       <div class="stop">STOP</div>
-      <p>Top 10 holders own 96% of supply.</p>
+      <p>Top 10 holders own 85% of supply.</p>
     </div>
   </div>
   
@@ -146,23 +146,23 @@ A person decides whether to send it.</p>
 <section id="leads" class="moment"><div class="wrap">
 <p class="eyebrow">Today's leads</p><h2>Two sellers, two short lists</h2>
 <p class="sub">A score is how well a token fits one seller's rules, from 0 to 100. It is not a safety rating. Each bar segment is one reason, listed under it with its points.</p>
-<p class='muted center'>On both lists today: <b>TENEO, XPAY</b>. Each seller gets its own reasons and its own message.</p>
+<p class='muted center'>On both lists today: <b>QOGE</b>. Each seller gets its own reasons and its own message.</p>
 <div class="sellers"><div><div class='seller-head'><h3>Security audit</h3><p>A smart-contract and token security auditor</p></div>
     <article class="card">
       <div class="card-top">
         <span class="rank">#1</span>
-        <div class="name"><h3>steve coin</h3>
-          <span class="sym">$STEVE</span></div>
+        <div class="name"><h3>GPT-6.3 Astra</h3>
+          <span class="sym">$ASTRA</span></div>
         <div class="ring " style="--p:40"><b>40</b><span>rule fit</span></div>
       </div>
-      <div class="bar"><i style="width:15%;background:#47D7E8" title="+15: $6.2M traded in 24h, so they have users and money to protect."></i><i style="width:10%;background:#B7F36B" title="+10: Top 10 holders own 96% of supply, worth a distribution review."></i><i style="width:10%;background:#2FA9B8" title="+10: Launched 2 hours ago, early enough that an audit still changes how buyers see it."></i><i style="width:5%;background:#8FD14F" title="+5: Has a website where an audit badge would sit."></i></div>
-      <div class="chips"><div class="chip "><span>24h volume</span><b>$6.2M</b></div><div class="chip "><span>Liquidity</span><b>$169k</b></div><div class="chip "><span>Pool age</span><b>2h</b></div><div class="chip "><span>Buyers 24h</span><b>1,958</b></div><div class="chip warn"><span>Top 10 hold</span><b>96%</b></div><div class="chip ok"><span>Mint authority</span><b>revoked</b></div><div class="chip ok"><span>Freeze authority</span><b>revoked</b></div></div>
-      <ul class="reasons"><li><span class="pts" style="background:#47D7E8">+15</span>$6.2M traded in 24h, so they have users and money to protect.</li><li><span class="pts" style="background:#B7F36B">+10</span>Top 10 holders own 96% of supply, worth a distribution review.</li><li><span class="pts" style="background:#2FA9B8">+10</span>Launched 2 hours ago, early enough that an audit still changes how buyers see it.</li><li><span class="pts" style="background:#8FD14F">+5</span>Has a website where an audit badge would sit.</li></ul>
-      <div class="contacts"><a class="pill" href="https://x.com/thedevrrrrrrr" rel="nofollow noopener">X @thedevrrrrrrr</a><a class="pill" href="https://usepaid.app/token/5HscbYF5mqnjzNC5v3usNRHCrrYFczWZqx67TpNVpump" rel="nofollow noopener">Website</a><a class="pill ghost" href="https://solscan.io/token/68pFnyXykcSB11vYHw6sPwsNheWhv9Dv4xZbFBAztD5C" rel="nofollow noopener">Mint on Solscan</a><a class="pill ghost" href="https://www.geckoterminal.com/solana/pools/6CxEtiLbKQYc4p8CGBAbnK7apyh1daMCSjUg1AnFWrMx" rel="nofollow noopener">Chart</a></div>
+      <div class="bar"><i style="width:15%;background:#47D7E8" title="+15: $7.9M traded in 24h, so they have users and money to protect."></i><i style="width:10%;background:#B7F36B" title="+10: Top 10 holders own 85% of supply, worth a distribution review."></i><i style="width:10%;background:#2FA9B8" title="+10: Launched 6 hours ago, early enough that an audit still changes how buyers see it."></i><i style="width:5%;background:#8FD14F" title="+5: Has a website where an audit badge would sit."></i></div>
+      <div class="chips"><div class="chip "><span>24h volume</span><b>$7.9M</b></div><div class="chip "><span>Liquidity</span><b>$172k</b></div><div class="chip "><span>Pool age</span><b>6h</b></div><div class="chip "><span>Buyers 24h</span><b>2,947</b></div><div class="chip warn"><span>Top 10 hold</span><b>85%</b></div><div class="chip ok"><span>Mint authority</span><b>revoked</b></div><div class="chip ok"><span>Freeze authority</span><b>revoked</b></div></div>
+      <ul class="reasons"><li><span class="pts" style="background:#47D7E8">+15</span>$7.9M traded in 24h, so they have users and money to protect.</li><li><span class="pts" style="background:#B7F36B">+10</span>Top 10 holders own 85% of supply, worth a distribution review.</li><li><span class="pts" style="background:#2FA9B8">+10</span>Launched 6 hours ago, early enough that an audit still changes how buyers see it.</li><li><span class="pts" style="background:#8FD14F">+5</span>Has a website where an audit badge would sit.</li></ul>
+      <div class="contacts"><a class="pill" href="https://x.com/rynorhn" rel="nofollow noopener">X @rynorhn</a><a class="pill" href="https://x.com/search?q=%2522GPT-6.3%2520Astra%2522&amp;src=typed_query" rel="nofollow noopener">Website</a><a class="pill ghost" href="https://solscan.io/token/D7DMwk8rdvAbR3E2uDfFJYBEbRDGtEoahLfPfyXquxVw" rel="nofollow noopener">Mint on Solscan</a><a class="pill ghost" href="https://www.geckoterminal.com/solana/pools/Ccwut9Zh3xSHDJKdqkFSLsfmGEUxr1VTZA6d3bYsDroc" rel="nofollow noopener">Chart</a></div>
       <div class="draft"><p class="draft-label">First message · a person reads it and decides whether to send</p>
-        <pre>Hi steve coin team,
+        <pre>Hi GPT-6.3 Astra team,
 
-With $6.2M traded in the last 24 hours, there is real money in the token now. The top 10 holders own 96% of supply, which buyers notice.
+With $7.9M traded in the last 24 hours, there is real money in the token now. The top 10 holders own 85% of supply, which buyers notice.
 
 We review Solana tokens and programs: authorities, supply, holder distribution and the program itself, with a public report holders can check.
 
@@ -171,18 +171,18 @@ Want me to send a short checklist of what we&#x27;d look at?</pre></div>
     <article class="card">
       <div class="card-top">
         <span class="rank">#2</span>
-        <div class="name"><h3>q-proof</h3>
-          <span class="sym">$q-proof</span></div>
+        <div class="name"><h3>Kestrel</h3>
+          <span class="sym">$KESTREL</span></div>
         <div class="ring " style="--p:40"><b>40</b><span>rule fit</span></div>
       </div>
-      <div class="bar"><i style="width:15%;background:#47D7E8" title="+15: $600k traded in 24h, so they have users and money to protect."></i><i style="width:10%;background:#B7F36B" title="+10: Top 10 holders own 77% of supply, worth a distribution review."></i><i style="width:10%;background:#2FA9B8" title="+10: Launched 2 hours ago, early enough that an audit still changes how buyers see it."></i><i style="width:5%;background:#8FD14F" title="+5: GeckoTerminal trust score is 29.9/100, so they need credibility."></i></div>
-      <div class="chips"><div class="chip "><span>24h volume</span><b>$600k</b></div><div class="chip "><span>Liquidity</span><b>$32k</b></div><div class="chip "><span>Pool age</span><b>2h</b></div><div class="chip "><span>Buyers 24h</span><b>1,829</b></div><div class="chip "><span>Top 10 hold</span><b>77%</b></div><div class="chip ok"><span>Mint authority</span><b>revoked</b></div><div class="chip ok"><span>Freeze authority</span><b>revoked</b></div></div>
-      <ul class="reasons"><li><span class="pts" style="background:#47D7E8">+15</span>$600k traded in 24h, so they have users and money to protect.</li><li><span class="pts" style="background:#B7F36B">+10</span>Top 10 holders own 77% of supply, worth a distribution review.</li><li><span class="pts" style="background:#2FA9B8">+10</span>Launched 2 hours ago, early enough that an audit still changes how buyers see it.</li><li><span class="pts" style="background:#8FD14F">+5</span>GeckoTerminal trust score is 29.9/100, so they need credibility.</li></ul>
-      <div class="contacts"><a class="pill" href="https://x.com/OWrappedCat" rel="nofollow noopener">X @OWrappedCat</a><a class="pill ghost" href="https://solscan.io/token/2y5yW4SKQ8JbbtAzcRWgHHEwkzD4ZwudWXVTf9K3y52U" rel="nofollow noopener">Mint on Solscan</a><a class="pill ghost" href="https://www.geckoterminal.com/solana/pools/esxCRa2hHLTnpd5dGqJu8kKwWuK7M7QP4gDD4buXjpA" rel="nofollow noopener">Chart</a></div>
+      <div class="bar"><i style="width:15%;background:#47D7E8" title="+15: $543k traded in 24h, so they have users and money to protect."></i><i style="width:10%;background:#B7F36B" title="+10: Top 10 holders own 53% of supply, worth a distribution review."></i><i style="width:10%;background:#2FA9B8" title="+10: Launched 10 hours ago, early enough that an audit still changes how buyers see it."></i><i style="width:5%;background:#8FD14F" title="+5: Has a website where an audit badge would sit."></i></div>
+      <div class="chips"><div class="chip "><span>24h volume</span><b>$543k</b></div><div class="chip "><span>Liquidity</span><b>$21k</b></div><div class="chip "><span>Pool age</span><b>10h</b></div><div class="chip "><span>Buyers 24h</span><b>1,934</b></div><div class="chip "><span>Top 10 hold</span><b>53%</b></div><div class="chip ok"><span>Mint authority</span><b>revoked</b></div><div class="chip ok"><span>Freeze authority</span><b>revoked</b></div></div>
+      <ul class="reasons"><li><span class="pts" style="background:#47D7E8">+15</span>$543k traded in 24h, so they have users and money to protect.</li><li><span class="pts" style="background:#B7F36B">+10</span>Top 10 holders own 53% of supply, worth a distribution review.</li><li><span class="pts" style="background:#2FA9B8">+10</span>Launched 10 hours ago, early enough that an audit still changes how buyers see it.</li><li><span class="pts" style="background:#8FD14F">+5</span>Has a website where an audit badge would sit.</li></ul>
+      <div class="contacts"><a class="pill" href="https://x.com/kestrel_chain" rel="nofollow noopener">X @kestrel_chain</a><a class="pill" href="https://kestrelchain.fun" rel="nofollow noopener">Website</a><a class="pill ghost" href="https://solscan.io/token/KesKdSJwLbjAymSy1u6gdGkSimbjktdjFjJ7B3bPBVw" rel="nofollow noopener">Mint on Solscan</a><a class="pill ghost" href="https://www.geckoterminal.com/solana/pools/6jXbmsD4uvMXige5vRGVJdMJTF5LhvH2ssmnpc8Eh7Pk" rel="nofollow noopener">Chart</a></div>
       <div class="draft"><p class="draft-label">First message · a person reads it and decides whether to send</p>
-        <pre>Hi q-proof team,
+        <pre>Hi Kestrel team,
 
-With $600k traded in the last 24 hours, there is real money in the token now. The top 10 holders own 77% of supply, which buyers notice.
+With $543k traded in the last 24 hours, there is real money in the token now. The top 10 holders own 53% of supply, which buyers notice.
 
 We review Solana tokens and programs: authorities, supply, holder distribution and the program itself, with a public report holders can check.
 
@@ -191,138 +191,138 @@ Want me to send a short checklist of what we&#x27;d look at?</pre></div>
     <article class="card">
       <div class="card-top">
         <span class="rank">#3</span>
-        <div class="name"><h3>GLOOSH</h3>
-          <span class="sym">$GLOOSH</span></div>
-        <div class="ring " style="--p:35"><b>35</b><span>rule fit</span></div>
+        <div class="name"><h3>Two Xs</h3>
+          <span class="sym">$TWOX</span></div>
+        <div class="ring " style="--p:40"><b>40</b><span>rule fit</span></div>
       </div>
-      <div class="bar"><i style="width:15%;background:#47D7E8" title="+15: $2.9M traded in 24h, so they have users and money to protect."></i><i style="width:10%;background:#B7F36B" title="+10: Launched 14 hours ago, early enough that an audit still changes how buyers see it."></i><i style="width:5%;background:#2FA9B8" title="+5: GeckoTerminal trust score is 35.5/100, so they need credibility."></i><i style="width:5%;background:#8FD14F" title="+5: Has a website where an audit badge would sit."></i></div>
-      <div class="chips"><div class="chip "><span>24h volume</span><b>$2.9M</b></div><div class="chip "><span>Liquidity</span><b>$54k</b></div><div class="chip "><span>Pool age</span><b>14h</b></div><div class="chip "><span>Buyers 24h</span><b>3,519</b></div><div class="chip "><span>Top 10 hold</span><b>14%</b></div><div class="chip ok"><span>Mint authority</span><b>revoked</b></div><div class="chip ok"><span>Freeze authority</span><b>revoked</b></div></div>
-      <ul class="reasons"><li><span class="pts" style="background:#47D7E8">+15</span>$2.9M traded in 24h, so they have users and money to protect.</li><li><span class="pts" style="background:#B7F36B">+10</span>Launched 14 hours ago, early enough that an audit still changes how buyers see it.</li><li><span class="pts" style="background:#2FA9B8">+5</span>GeckoTerminal trust score is 35.5/100, so they need credibility.</li><li><span class="pts" style="background:#8FD14F">+5</span>Has a website where an audit badge would sit.</li></ul>
-      <div class="contacts"><a class="pill" href="https://x.com/gloosh_belly" rel="nofollow noopener">X @gloosh_belly</a><a class="pill" href="https://gloosh.top" rel="nofollow noopener">Website</a><a class="pill ghost" href="https://solscan.io/token/4di4YUpe8Fn3SFbN1hXw1ZipgscDh61WLbbYixegpump" rel="nofollow noopener">Mint on Solscan</a><a class="pill ghost" href="https://www.geckoterminal.com/solana/pools/J8vs3pjU2GaZyXJJcEcL2rLJAR4vcjeAoht3t1ASwJUp" rel="nofollow noopener">Chart</a></div>
+      <div class="bar"><i style="width:15%;background:#47D7E8" title="+15: $386k traded in 24h, so they have users and money to protect."></i><i style="width:10%;background:#B7F36B" title="+10: Top 10 holders own 53% of supply, worth a distribution review."></i><i style="width:10%;background:#2FA9B8" title="+10: Launched 4 hours ago, early enough that an audit still changes how buyers see it."></i><i style="width:5%;background:#8FD14F" title="+5: Has a website where an audit badge would sit."></i></div>
+      <div class="chips"><div class="chip "><span>24h volume</span><b>$386k</b></div><div class="chip "><span>Liquidity</span><b>$5k</b></div><div class="chip "><span>Pool age</span><b>4h</b></div><div class="chip "><span>Buyers 24h</span><b>1,836</b></div><div class="chip "><span>Top 10 hold</span><b>53%</b></div><div class="chip ok"><span>Mint authority</span><b>revoked</b></div><div class="chip ok"><span>Freeze authority</span><b>revoked</b></div></div>
+      <ul class="reasons"><li><span class="pts" style="background:#47D7E8">+15</span>$386k traded in 24h, so they have users and money to protect.</li><li><span class="pts" style="background:#B7F36B">+10</span>Top 10 holders own 53% of supply, worth a distribution review.</li><li><span class="pts" style="background:#2FA9B8">+10</span>Launched 4 hours ago, early enough that an audit still changes how buyers see it.</li><li><span class="pts" style="background:#8FD14F">+5</span>Has a website where an audit badge would sit.</li></ul>
+      <div class="contacts"><a class="pill" href="https://x.com/TwoXsfun" rel="nofollow noopener">X @TwoXsfun</a><a class="pill" href="https://twoxs.fun" rel="nofollow noopener">Website</a><a class="pill ghost" href="https://solscan.io/token/y85yLcKLJZZbCWbCmKTJh6AGzLkt9KNeP6xwEvQpump" rel="nofollow noopener">Mint on Solscan</a><a class="pill ghost" href="https://www.geckoterminal.com/solana/pools/2BvcTuBZ9P4otFL45TcN3YJ9Tm2QCqEtPkwaAyYBdqma" rel="nofollow noopener">Chart</a></div>
       <div class="draft"><p class="draft-label">First message · a person reads it and decides whether to send</p>
-        <pre>Hi GLOOSH team,
+        <pre>Hi Two Xs team,
 
-With $2.9M traded in the last 24 hours, there is real money in the token now. You launched 14 hours ago, early enough for an audit to shape how people see the token.
+With $386k traded in the last 24 hours, there is real money in the token now. The top 10 holders own 53% of supply, which buyers notice.
 
 We review Solana tokens and programs: authorities, supply, holder distribution and the program itself, with a public report holders can check.
 
 Want me to send a short checklist of what we&#x27;d look at?</pre></div>
-    </article>
-    <article class="card">
-      <div class="card-top">
-        <span class="rank">#4</span>
-        <div class="name"><h3>Teneo Protocol</h3>
-          <span class="sym">$TENEO</span></div>
-        <div class="ring " style="--p:35"><b>35</b><span>rule fit</span></div>
-      </div>
-      <div class="bar"><i style="width:15%;background:#47D7E8" title="+15: $1.3M traded in 24h, so they have users and money to protect."></i><i style="width:10%;background:#B7F36B" title="+10: Top 10 holders own 65% of supply, worth a distribution review."></i><i style="width:10%;background:#2FA9B8" title="+10: Launched 6 hours ago, early enough that an audit still changes how buyers see it."></i></div>
-      <div class="chips"><div class="chip "><span>24h volume</span><b>$1.3M</b></div><div class="chip "><span>Liquidity</span><b>$47k</b></div><div class="chip "><span>Pool age</span><b>6h</b></div><div class="chip "><span>Buyers 24h</span><b>584</b></div><div class="chip "><span>Top 10 hold</span><b>65%</b></div><div class="chip ok"><span>Mint authority</span><b>revoked</b></div><div class="chip ok"><span>Freeze authority</span><b>revoked</b></div></div>
-      <ul class="reasons"><li><span class="pts" style="background:#47D7E8">+15</span>$1.3M traded in 24h, so they have users and money to protect.</li><li><span class="pts" style="background:#B7F36B">+10</span>Top 10 holders own 65% of supply, worth a distribution review.</li><li><span class="pts" style="background:#2FA9B8">+10</span>Launched 6 hours ago, early enough that an audit still changes how buyers see it.</li></ul>
-      <div class="contacts"><a class="pill" href="https://x.com/teneo_protocol" rel="nofollow noopener">X @teneo_protocol</a><a class="pill ghost" href="https://solscan.io/token/8nTRKnERmPHEbtbPzBmGepppKwUefyA371vePeKVpump" rel="nofollow noopener">Mint on Solscan</a><a class="pill ghost" href="https://www.geckoterminal.com/solana/pools/rWVPKxH97K1wwreJz1fXUPiUgNsUC6qnUBCmhy6G37A" rel="nofollow noopener">Chart</a></div>
-      <div class="draft"><p class="draft-label">First message · a person reads it and decides whether to send</p>
-        <pre>Hi Teneo Protocol team,
-
-With $1.3M traded in the last 24 hours, there is real money in the token now. The top 10 holders own 65% of supply, which buyers notice.
-
-We review Solana tokens and programs: authorities, supply, holder distribution and the program itself, with a public report holders can check.
-
-Want me to send a short checklist of what we&#x27;d look at?</pre></div>
-    </article>
-    <article class="card">
-      <div class="card-top">
-        <span class="rank">#5</span>
-        <div class="name"><h3>xpayllc</h3>
-          <span class="sym">$XPAY</span></div>
-        <div class="ring " style="--p:35"><b>35</b><span>rule fit</span></div>
-      </div>
-      <div class="bar"><i style="width:15%;background:#47D7E8" title="+15: $988k traded in 24h, so they have users and money to protect."></i><i style="width:10%;background:#B7F36B" title="+10: Top 10 holders own 65% of supply, worth a distribution review."></i><i style="width:10%;background:#2FA9B8" title="+10: Launched 5 hours ago, early enough that an audit still changes how buyers see it."></i></div>
-      <div class="chips"><div class="chip "><span>24h volume</span><b>$988k</b></div><div class="chip "><span>Liquidity</span><b>$42k</b></div><div class="chip "><span>Pool age</span><b>5h</b></div><div class="chip "><span>Buyers 24h</span><b>583</b></div><div class="chip "><span>Top 10 hold</span><b>65%</b></div><div class="chip ok"><span>Mint authority</span><b>revoked</b></div><div class="chip ok"><span>Freeze authority</span><b>revoked</b></div></div>
-      <ul class="reasons"><li><span class="pts" style="background:#47D7E8">+15</span>$988k traded in 24h, so they have users and money to protect.</li><li><span class="pts" style="background:#B7F36B">+10</span>Top 10 holders own 65% of supply, worth a distribution review.</li><li><span class="pts" style="background:#2FA9B8">+10</span>Launched 5 hours ago, early enough that an audit still changes how buyers see it.</li></ul>
-      <div class="contacts"><a class="pill" href="https://x.com/xpayllc" rel="nofollow noopener">X @xpayllc</a><a class="pill ghost" href="https://solscan.io/token/AiHALUYvxHsCHZupanAhFmPbRGVvoV4kJp37V3Ejpump" rel="nofollow noopener">Mint on Solscan</a><a class="pill ghost" href="https://www.geckoterminal.com/solana/pools/F9khzZQFoAUSW511BrFyKTC2p7dHeunBPT1W5FVxVHfw" rel="nofollow noopener">Chart</a></div>
-      <div class="draft"><p class="draft-label">First message · a person reads it and decides whether to send</p>
-        <pre>Hi xpayllc team,
-
-With $988k traded in the last 24 hours, there is real money in the token now. The top 10 holders own 65% of supply, which buyers notice.
-
-We review Solana tokens and programs: authorities, supply, holder distribution and the program itself, with a public report holders can check.
-
-Want me to send a short checklist of what we&#x27;d look at?</pre></div>
-    </article><details class='rejected'><summary>Stopped by the rules: 2 tokens</summary><ul><li><b>GTFS</b> No website, X or Telegram listed, so there is nobody to write to.</li><li><b>OCAT</b> No website, X or Telegram listed, so there is nobody to write to.</li></ul></details></div><div><div class='seller-head'><h3>Market making</h3><p>A market maker for new Solana tokens</p></div>
-    <article class="card">
-      <div class="card-top">
-        <span class="rank">#1</span>
-        <div class="name"><h3>SafeSats</h3>
-          <span class="sym">$SafeSats</span></div>
-        <div class="ring " style="--p:80"><b>80</b><span>rule fit</span></div>
-      </div>
-      <div class="bar"><i style="width:30%;background:#47D7E8" title="+30: $1.9M traded in 24h against a $42k pool, 45.6x its liquidity: larger orders move the price."></i><i style="width:15%;background:#B7F36B" title="+15: The pool is under an hour old, still early, so liquidity is likely still being set up."></i><i style="width:15%;background:#2FA9B8" title="+15: 2259 different wallets bought in 24h, so demand is not one whale."></i><i style="width:10%;background:#8FD14F" title="+10: The last hour traded at 24x the 24h average pace."></i><i style="width:10%;background:#9BE9F2" title="+10: Price moved -87% in 24h."></i></div>
-      <div class="chips"><div class="chip "><span>24h volume</span><b>$1.9M</b></div><div class="chip "><span>Liquidity</span><b>$42k</b></div><div class="chip "><span>Pool age</span><b>48m</b></div><div class="chip "><span>Buyers 24h</span><b>2,259</b></div><div class="chip ok"><span>Mint authority</span><b>revoked</b></div><div class="chip ok"><span>Freeze authority</span><b>revoked</b></div></div>
-      <ul class="reasons"><li><span class="pts" style="background:#47D7E8">+30</span>$1.9M traded in 24h against a $42k pool, 45.6x its liquidity: larger orders move the price.</li><li><span class="pts" style="background:#B7F36B">+15</span>The pool is under an hour old, still early, so liquidity is likely still being set up.</li><li><span class="pts" style="background:#2FA9B8">+15</span>2259 different wallets bought in 24h, so demand is not one whale.</li><li><span class="pts" style="background:#8FD14F">+10</span>The last hour traded at 24x the 24h average pace.</li><li><span class="pts" style="background:#9BE9F2">+10</span>Price moved -87% in 24h.</li></ul>
-      <div class="contacts"><a class="pill" href="https://x.com/SafeSats_" rel="nofollow noopener">X @SafeSats_</a><a class="pill" href="https://safe-sats.com" rel="nofollow noopener">Website</a><a class="pill ghost" href="https://solscan.io/token/VGiN7c7xR5L17DUYQcrtfUwJD1uYudVwHiMaqiinENq" rel="nofollow noopener">Mint on Solscan</a><a class="pill ghost" href="https://www.geckoterminal.com/solana/pools/3pK8MNJoZFVjvqgqdRGG7wDmrnpYW81EnvX9aGVQYZnj" rel="nofollow noopener">Chart</a></div>
-      <div class="draft"><p class="draft-label">First message · a person reads it and decides whether to send</p>
-        <pre>Hi SafeSats team,
-
-SafeSats traded $1.9M in the last 24 hours against a $42k pool, so bigger orders move the price a lot. The pool went live under an hour ago, so I guess liquidity is still being set up.
-
-We run market making for new Solana tokens: tighter spreads and deeper liquidity, so larger buys stop moving the price this much.
-
-Open to a 15-minute call this week?</pre></div>
-    </article>
-    <article class="card">
-      <div class="card-top">
-        <span class="rank">#2</span>
-        <div class="name"><h3>OrdiLink</h3>
-          <span class="sym">$ORDILINK</span></div>
-        <div class="ring " style="--p:80"><b>80</b><span>rule fit</span></div>
-      </div>
-      <div class="bar"><i style="width:30%;background:#47D7E8" title="+30: $1.5M traded in 24h against a $36k pool, 42.7x its liquidity: larger orders move the price."></i><i style="width:15%;background:#B7F36B" title="+15: The pool is 25 hours old, still early, so liquidity is likely still being set up."></i><i style="width:15%;background:#2FA9B8" title="+15: 3998 different wallets bought in 24h, so demand is not one whale."></i><i style="width:10%;background:#8FD14F" title="+10: Price moved -60% in 24h."></i><i style="width:10%;background:#9BE9F2" title="+10: Already listed on CoinGecko; exchange listings, where a market maker is required, usually come next."></i></div>
-      <div class="chips"><div class="chip "><span>24h volume</span><b>$1.5M</b></div><div class="chip "><span>Liquidity</span><b>$36k</b></div><div class="chip "><span>Pool age</span><b>25h</b></div><div class="chip "><span>Buyers 24h</span><b>3,998</b></div><div class="chip "><span>Top 10 hold</span><b>29%</b></div><div class="chip ok"><span>Mint authority</span><b>revoked</b></div><div class="chip ok"><span>Freeze authority</span><b>revoked</b></div></div>
-      <ul class="reasons"><li><span class="pts" style="background:#47D7E8">+30</span>$1.5M traded in 24h against a $36k pool, 42.7x its liquidity: larger orders move the price.</li><li><span class="pts" style="background:#B7F36B">+15</span>The pool is 25 hours old, still early, so liquidity is likely still being set up.</li><li><span class="pts" style="background:#2FA9B8">+15</span>3998 different wallets bought in 24h, so demand is not one whale.</li><li><span class="pts" style="background:#8FD14F">+10</span>Price moved -60% in 24h.</li><li><span class="pts" style="background:#9BE9F2">+10</span>Already listed on CoinGecko; exchange listings, where a market maker is required, usually come next.</li></ul>
-      <div class="contacts"><a class="pill" href="https://x.com/OrdiLinkTrade" rel="nofollow noopener">X @OrdiLinkTrade</a><a class="pill" href="https://ordilink.trade" rel="nofollow noopener">Website</a><a class="pill ghost" href="https://solscan.io/token/5yRkPBvmENw8xZ8ckW2PhTsc4i9PDq1Qn9cwMJksETCH" rel="nofollow noopener">Mint on Solscan</a><a class="pill ghost" href="https://www.geckoterminal.com/solana/pools/52Kh39tk2Y6vSEg4L74vM67gBuh1ox2jp4MnPhrzcvPW" rel="nofollow noopener">Chart</a></div>
-      <div class="draft"><p class="draft-label">First message · a person reads it and decides whether to send</p>
-        <pre>Hi OrdiLink team,
-
-ORDILINK traded $1.5M in the last 24 hours against a $36k pool, so bigger orders move the price a lot. The pool went live 25 hours ago, so I guess liquidity is still being set up.
-
-We run market making for new Solana tokens: tighter spreads and deeper liquidity, so larger buys stop moving the price this much.
-
-Open to a 15-minute call this week?</pre></div>
-    </article>
-    <article class="card">
-      <div class="card-top">
-        <span class="rank">#3</span>
-        <div class="name"><h3>Teneo Protocol</h3>
-          <span class="sym">$TENEO</span></div>
-        <div class="ring " style="--p:80"><b>80</b><span>rule fit</span></div>
-      </div>
-      <div class="bar"><i style="width:30%;background:#47D7E8" title="+30: $1.3M traded in 24h against a $47k pool, 27.7x its liquidity: larger orders move the price."></i><i style="width:15%;background:#B7F36B" title="+15: The pool is 6 hours old, still early, so liquidity is likely still being set up."></i><i style="width:15%;background:#2FA9B8" title="+15: 584 different wallets bought in 24h, so demand is not one whale."></i><i style="width:10%;background:#8FD14F" title="+10: The last hour traded at 4.74x the 24h average pace."></i><i style="width:10%;background:#9BE9F2" title="+10: Price moved +95% in 24h."></i></div>
-      <div class="chips"><div class="chip "><span>24h volume</span><b>$1.3M</b></div><div class="chip "><span>Liquidity</span><b>$47k</b></div><div class="chip "><span>Pool age</span><b>6h</b></div><div class="chip "><span>Buyers 24h</span><b>584</b></div><div class="chip "><span>Top 10 hold</span><b>65%</b></div><div class="chip ok"><span>Mint authority</span><b>revoked</b></div><div class="chip ok"><span>Freeze authority</span><b>revoked</b></div></div>
-      <ul class="reasons"><li><span class="pts" style="background:#47D7E8">+30</span>$1.3M traded in 24h against a $47k pool, 27.7x its liquidity: larger orders move the price.</li><li><span class="pts" style="background:#B7F36B">+15</span>The pool is 6 hours old, still early, so liquidity is likely still being set up.</li><li><span class="pts" style="background:#2FA9B8">+15</span>584 different wallets bought in 24h, so demand is not one whale.</li><li><span class="pts" style="background:#8FD14F">+10</span>The last hour traded at 4.74x the 24h average pace.</li><li><span class="pts" style="background:#9BE9F2">+10</span>Price moved +95% in 24h.</li></ul>
-      <div class="contacts"><a class="pill" href="https://x.com/teneo_protocol" rel="nofollow noopener">X @teneo_protocol</a><a class="pill ghost" href="https://solscan.io/token/8nTRKnERmPHEbtbPzBmGepppKwUefyA371vePeKVpump" rel="nofollow noopener">Mint on Solscan</a><a class="pill ghost" href="https://www.geckoterminal.com/solana/pools/rWVPKxH97K1wwreJz1fXUPiUgNsUC6qnUBCmhy6G37A" rel="nofollow noopener">Chart</a></div>
-      <div class="draft"><p class="draft-label">First message · a person reads it and decides whether to send</p>
-        <pre>Hi Teneo Protocol team,
-
-TENEO traded $1.3M in the last 24 hours against a $47k pool, so bigger orders move the price a lot. The pool went live 6 hours ago, so I guess liquidity is still being set up.
-
-We run market making for new Solana tokens: tighter spreads and deeper liquidity, so larger buys stop moving the price this much.
-
-Open to a 15-minute call this week?</pre></div>
     </article>
     <article class="card">
       <div class="card-top">
         <span class="rank">#4</span>
         <div class="name"><h3>ANONYMOUS DOG</h3>
           <span class="sym">$BDOG</span></div>
-        <div class="ring " style="--p:80"><b>80</b><span>rule fit</span></div>
+        <div class="ring " style="--p:40"><b>40</b><span>rule fit</span></div>
       </div>
-      <div class="bar"><i style="width:30%;background:#47D7E8" title="+30: $1.0M traded in 24h against a $42k pool, 24.5x its liquidity: larger orders move the price."></i><i style="width:15%;background:#B7F36B" title="+15: The pool is 3 hours old, still early, so liquidity is likely still being set up."></i><i style="width:15%;background:#2FA9B8" title="+15: 3421 different wallets bought in 24h, so demand is not one whale."></i><i style="width:10%;background:#8FD14F" title="+10: The last hour traded at 2.64x the 24h average pace."></i><i style="width:10%;background:#9BE9F2" title="+10: Price moved +334% in 24h."></i></div>
-      <div class="chips"><div class="chip "><span>24h volume</span><b>$1.0M</b></div><div class="chip "><span>Liquidity</span><b>$42k</b></div><div class="chip "><span>Pool age</span><b>3h</b></div><div class="chip "><span>Buyers 24h</span><b>3,421</b></div><div class="chip "><span>Top 10 hold</span><b>31%</b></div><div class="chip ok"><span>Mint authority</span><b>revoked</b></div><div class="chip ok"><span>Freeze authority</span><b>revoked</b></div></div>
-      <ul class="reasons"><li><span class="pts" style="background:#47D7E8">+30</span>$1.0M traded in 24h against a $42k pool, 24.5x its liquidity: larger orders move the price.</li><li><span class="pts" style="background:#B7F36B">+15</span>The pool is 3 hours old, still early, so liquidity is likely still being set up.</li><li><span class="pts" style="background:#2FA9B8">+15</span>3421 different wallets bought in 24h, so demand is not one whale.</li><li><span class="pts" style="background:#8FD14F">+10</span>The last hour traded at 2.64x the 24h average pace.</li><li><span class="pts" style="background:#9BE9F2">+10</span>Price moved +334% in 24h.</li></ul>
+      <div class="bar"><i style="width:15%;background:#47D7E8" title="+15: $335k traded in 24h, so they have users and money to protect."></i><i style="width:10%;background:#B7F36B" title="+10: Top 10 holders own 54% of supply, worth a distribution review."></i><i style="width:10%;background:#2FA9B8" title="+10: Launched 31 hours ago, early enough that an audit still changes how buyers see it."></i><i style="width:5%;background:#8FD14F" title="+5: Has a website where an audit badge would sit."></i></div>
+      <div class="chips"><div class="chip "><span>24h volume</span><b>$335k</b></div><div class="chip "><span>Liquidity</span><b>$14k</b></div><div class="chip "><span>Pool age</span><b>31h</b></div><div class="chip "><span>Buyers 24h</span><b>1,161</b></div><div class="chip "><span>Top 10 hold</span><b>54%</b></div><div class="chip ok"><span>Mint authority</span><b>revoked</b></div><div class="chip ok"><span>Freeze authority</span><b>revoked</b></div></div>
+      <ul class="reasons"><li><span class="pts" style="background:#47D7E8">+15</span>$335k traded in 24h, so they have users and money to protect.</li><li><span class="pts" style="background:#B7F36B">+10</span>Top 10 holders own 54% of supply, worth a distribution review.</li><li><span class="pts" style="background:#2FA9B8">+10</span>Launched 31 hours ago, early enough that an audit still changes how buyers see it.</li><li><span class="pts" style="background:#8FD14F">+5</span>Has a website where an audit badge would sit.</li></ul>
       <div class="contacts"><a class="pill" href="https://x.com/Bitcoindog08" rel="nofollow noopener">X @Bitcoindog08</a><a class="pill" href="https://etchy.fun/rune/Ft6GmRyPbmxEY5hmsGzXdrm4iB2AQXTmEMDoDD7QETCH" rel="nofollow noopener">Website</a><a class="pill ghost" href="https://solscan.io/token/Ft6GmRyPbmxEY5hmsGzXdrm4iB2AQXTmEMDoDD7QETCH" rel="nofollow noopener">Mint on Solscan</a><a class="pill ghost" href="https://www.geckoterminal.com/solana/pools/37s7buoxFucBkXhBUVAkmQsHbeFWr89prKguytrRnb1B" rel="nofollow noopener">Chart</a></div>
       <div class="draft"><p class="draft-label">First message · a person reads it and decides whether to send</p>
         <pre>Hi ANONYMOUS DOG team,
 
-BDOG traded $1.0M in the last 24 hours against a $42k pool, so bigger orders move the price a lot. The pool went live 3 hours ago, so I guess liquidity is still being set up.
+With $335k traded in the last 24 hours, there is real money in the token now. The top 10 holders own 54% of supply, which buyers notice.
+
+We review Solana tokens and programs: authorities, supply, holder distribution and the program itself, with a public report holders can check.
+
+Want me to send a short checklist of what we&#x27;d look at?</pre></div>
+    </article>
+    <article class="card">
+      <div class="card-top">
+        <span class="rank">#5</span>
+        <div class="name"><h3>Quantum Doge</h3>
+          <span class="sym">$QOGE</span></div>
+        <div class="ring " style="--p:35"><b>35</b><span>rule fit</span></div>
+      </div>
+      <div class="bar"><i style="width:15%;background:#47D7E8" title="+15: $4.8M traded in 24h, so they have users and money to protect."></i><i style="width:10%;background:#B7F36B" title="+10: Top 10 holders own 54% of supply, worth a distribution review."></i><i style="width:10%;background:#2FA9B8" title="+10: Launched 12 hours ago, early enough that an audit still changes how buyers see it."></i></div>
+      <div class="chips"><div class="chip "><span>24h volume</span><b>$4.8M</b></div><div class="chip "><span>Liquidity</span><b>$71k</b></div><div class="chip "><span>Pool age</span><b>12h</b></div><div class="chip "><span>Buyers 24h</span><b>614</b></div><div class="chip "><span>Top 10 hold</span><b>54%</b></div><div class="chip ok"><span>Mint authority</span><b>revoked</b></div><div class="chip ok"><span>Freeze authority</span><b>revoked</b></div></div>
+      <ul class="reasons"><li><span class="pts" style="background:#47D7E8">+15</span>$4.8M traded in 24h, so they have users and money to protect.</li><li><span class="pts" style="background:#B7F36B">+10</span>Top 10 holders own 54% of supply, worth a distribution review.</li><li><span class="pts" style="background:#2FA9B8">+10</span>Launched 12 hours ago, early enough that an audit still changes how buyers see it.</li></ul>
+      <div class="contacts"><a class="pill" href="https://x.com/ChainMinds_" rel="nofollow noopener">X @ChainMinds_</a><a class="pill ghost" href="https://solscan.io/token/AmvBguSykuFuuZeiBhJUEQBgyKmNEu4qvox3Wh4rpump" rel="nofollow noopener">Mint on Solscan</a><a class="pill ghost" href="https://www.geckoterminal.com/solana/pools/yPL9tmvebhFJDAMcnzRpS71kRXZLJ2yCdeaU8rgVKj2" rel="nofollow noopener">Chart</a></div>
+      <div class="draft"><p class="draft-label">First message · a person reads it and decides whether to send</p>
+        <pre>Hi Quantum Doge team,
+
+With $4.8M traded in the last 24 hours, there is real money in the token now. The top 10 holders own 54% of supply, which buyers notice.
+
+We review Solana tokens and programs: authorities, supply, holder distribution and the program itself, with a public report holders can check.
+
+Want me to send a short checklist of what we&#x27;d look at?</pre></div>
+    </article><details class='rejected'><summary>Stopped by the rules: 3 tokens</summary><ul><li><b>DMR</b> No website, X or Telegram listed, so there is nobody to write to.</li><li><b>ODALL</b> No website, X or Telegram listed, so there is nobody to write to.</li><li><b>ZAZU</b> No website, X or Telegram listed, so there is nobody to write to.</li></ul></details></div><div><div class='seller-head'><h3>Market making</h3><p>A market maker for new Solana tokens</p></div>
+    <article class="card">
+      <div class="card-top">
+        <span class="rank">#1</span>
+        <div class="name"><h3>Optimus</h3>
+          <span class="sym">$Optimus</span></div>
+        <div class="ring " style="--p:80"><b>80</b><span>rule fit</span></div>
+      </div>
+      <div class="bar"><i style="width:30%;background:#47D7E8" title="+30: $14.4M traded in 24h against a $194k pool, 74.3x its liquidity: larger orders move the price."></i><i style="width:15%;background:#B7F36B" title="+15: The pool is 3 hours old, still early, so liquidity is likely still being set up."></i><i style="width:15%;background:#2FA9B8" title="+15: 1968 different wallets bought in 24h, so demand is not one whale."></i><i style="width:10%;background:#8FD14F" title="+10: The last hour traded at 6.65x the 24h average pace."></i><i style="width:10%;background:#9BE9F2" title="+10: Price moved +226% in 24h."></i></div>
+      <div class="chips"><div class="chip "><span>24h volume</span><b>$14.4M</b></div><div class="chip "><span>Liquidity</span><b>$194k</b></div><div class="chip "><span>Pool age</span><b>3h</b></div><div class="chip "><span>Buyers 24h</span><b>1,968</b></div><div class="chip ok"><span>Mint authority</span><b>revoked</b></div><div class="chip ok"><span>Freeze authority</span><b>revoked</b></div></div>
+      <ul class="reasons"><li><span class="pts" style="background:#47D7E8">+30</span>$14.4M traded in 24h against a $194k pool, 74.3x its liquidity: larger orders move the price.</li><li><span class="pts" style="background:#B7F36B">+15</span>The pool is 3 hours old, still early, so liquidity is likely still being set up.</li><li><span class="pts" style="background:#2FA9B8">+15</span>1968 different wallets bought in 24h, so demand is not one whale.</li><li><span class="pts" style="background:#8FD14F">+10</span>The last hour traded at 6.65x the 24h average pace.</li><li><span class="pts" style="background:#9BE9F2">+10</span>Price moved +226% in 24h.</li></ul>
+      <div class="contacts"><a class="pill" href="https://x.com/spaceandtech_" rel="nofollow noopener">X @spaceandtech_</a><a class="pill ghost" href="https://solscan.io/token/29AWUECopbvpU9z42sWZYer6pVdfZjpEBAxPScy3j6BZ" rel="nofollow noopener">Mint on Solscan</a><a class="pill ghost" href="https://www.geckoterminal.com/solana/pools/BKvnWRMCnXEieeCjUDt4BBsw7WVShfvcCv98TTZXNjQ1" rel="nofollow noopener">Chart</a></div>
+      <div class="draft"><p class="draft-label">First message · a person reads it and decides whether to send</p>
+        <pre>Hi Optimus team,
+
+Optimus traded $14.4M in the last 24 hours against a $194k pool, so bigger orders move the price a lot. The pool went live 3 hours ago, so I guess liquidity is still being set up.
+
+We run market making for new Solana tokens: tighter spreads and deeper liquidity, so larger buys stop moving the price this much.
+
+Open to a 15-minute call this week?</pre></div>
+    </article>
+    <article class="card">
+      <div class="card-top">
+        <span class="rank">#2</span>
+        <div class="name"><h3>Quantum Doge</h3>
+          <span class="sym">$QOGE</span></div>
+        <div class="ring " style="--p:80"><b>80</b><span>rule fit</span></div>
+      </div>
+      <div class="bar"><i style="width:30%;background:#47D7E8" title="+30: $4.8M traded in 24h against a $71k pool, 67.6x its liquidity: larger orders move the price."></i><i style="width:15%;background:#B7F36B" title="+15: The pool is 12 hours old, still early, so liquidity is likely still being set up."></i><i style="width:15%;background:#2FA9B8" title="+15: 614 different wallets bought in 24h, so demand is not one whale."></i><i style="width:10%;background:#8FD14F" title="+10: The last hour traded at 2.47x the 24h average pace."></i><i style="width:10%;background:#9BE9F2" title="+10: Price moved +312% in 24h."></i></div>
+      <div class="chips"><div class="chip "><span>24h volume</span><b>$4.8M</b></div><div class="chip "><span>Liquidity</span><b>$71k</b></div><div class="chip "><span>Pool age</span><b>12h</b></div><div class="chip "><span>Buyers 24h</span><b>614</b></div><div class="chip "><span>Top 10 hold</span><b>54%</b></div><div class="chip ok"><span>Mint authority</span><b>revoked</b></div><div class="chip ok"><span>Freeze authority</span><b>revoked</b></div></div>
+      <ul class="reasons"><li><span class="pts" style="background:#47D7E8">+30</span>$4.8M traded in 24h against a $71k pool, 67.6x its liquidity: larger orders move the price.</li><li><span class="pts" style="background:#B7F36B">+15</span>The pool is 12 hours old, still early, so liquidity is likely still being set up.</li><li><span class="pts" style="background:#2FA9B8">+15</span>614 different wallets bought in 24h, so demand is not one whale.</li><li><span class="pts" style="background:#8FD14F">+10</span>The last hour traded at 2.47x the 24h average pace.</li><li><span class="pts" style="background:#9BE9F2">+10</span>Price moved +312% in 24h.</li></ul>
+      <div class="contacts"><a class="pill" href="https://x.com/ChainMinds_" rel="nofollow noopener">X @ChainMinds_</a><a class="pill ghost" href="https://solscan.io/token/AmvBguSykuFuuZeiBhJUEQBgyKmNEu4qvox3Wh4rpump" rel="nofollow noopener">Mint on Solscan</a><a class="pill ghost" href="https://www.geckoterminal.com/solana/pools/yPL9tmvebhFJDAMcnzRpS71kRXZLJ2yCdeaU8rgVKj2" rel="nofollow noopener">Chart</a></div>
+      <div class="draft"><p class="draft-label">First message · a person reads it and decides whether to send</p>
+        <pre>Hi Quantum Doge team,
+
+QOGE traded $4.8M in the last 24 hours against a $71k pool, so bigger orders move the price a lot. The pool went live 12 hours ago, so I guess liquidity is still being set up.
+
+We run market making for new Solana tokens: tighter spreads and deeper liquidity, so larger buys stop moving the price this much.
+
+Open to a 15-minute call this week?</pre></div>
+    </article>
+    <article class="card">
+      <div class="card-top">
+        <span class="rank">#3</span>
+        <div class="name"><h3>Zach&#x27;s Neuralink Coin</h3>
+          <span class="sym">$DEADMANROLIN</span></div>
+        <div class="ring " style="--p:80"><b>80</b><span>rule fit</span></div>
+      </div>
+      <div class="bar"><i style="width:30%;background:#47D7E8" title="+30: $1.1M traded in 24h against a $70k pool, 15.8x its liquidity: larger orders move the price."></i><i style="width:15%;background:#B7F36B" title="+15: The pool is under an hour old, still early, so liquidity is likely still being set up."></i><i style="width:15%;background:#2FA9B8" title="+15: 6135 different wallets bought in 24h, so demand is not one whale."></i><i style="width:10%;background:#8FD14F" title="+10: The last hour traded at 24x the 24h average pace."></i><i style="width:10%;background:#9BE9F2" title="+10: Price moved +261% in 24h."></i></div>
+      <div class="chips"><div class="chip "><span>24h volume</span><b>$1.1M</b></div><div class="chip "><span>Liquidity</span><b>$70k</b></div><div class="chip "><span>Pool age</span><b>24m</b></div><div class="chip "><span>Buyers 24h</span><b>6,135</b></div><div class="chip ok"><span>Mint authority</span><b>revoked</b></div><div class="chip ok"><span>Freeze authority</span><b>revoked</b></div></div>
+      <ul class="reasons"><li><span class="pts" style="background:#47D7E8">+30</span>$1.1M traded in 24h against a $70k pool, 15.8x its liquidity: larger orders move the price.</li><li><span class="pts" style="background:#B7F36B">+15</span>The pool is under an hour old, still early, so liquidity is likely still being set up.</li><li><span class="pts" style="background:#2FA9B8">+15</span>6135 different wallets bought in 24h, so demand is not one whale.</li><li><span class="pts" style="background:#8FD14F">+10</span>The last hour traded at 24x the 24h average pace.</li><li><span class="pts" style="background:#9BE9F2">+10</span>Price moved +261% in 24h.</li></ul>
+      <div class="contacts"><a class="pill" href="https://x.com/DMRCoinMeme" rel="nofollow noopener">X @DMRCoinMeme</a><a class="pill ghost" href="https://solscan.io/token/74rkaHLpErF19tC17LJ8JtVJn9gnRomaPHw6DEuwpump" rel="nofollow noopener">Mint on Solscan</a><a class="pill ghost" href="https://www.geckoterminal.com/solana/pools/BTU4SwrZLvGszPNVqBoEivxbDGAKbxPa74YFTKtVbuyL" rel="nofollow noopener">Chart</a></div>
+      <div class="draft"><p class="draft-label">First message · a person reads it and decides whether to send</p>
+        <pre>Hi Zach&#x27;s Neuralink Coin team,
+
+DEADMANROLIN traded $1.1M in the last 24 hours against a $70k pool, so bigger orders move the price a lot. The pool went live under an hour ago, so I guess liquidity is still being set up.
+
+We run market making for new Solana tokens: tighter spreads and deeper liquidity, so larger buys stop moving the price this much.
+
+Open to a 15-minute call this week?</pre></div>
+    </article>
+    <article class="card">
+      <div class="card-top">
+        <span class="rank">#4</span>
+        <div class="name"><h3>Ultima</h3>
+          <span class="sym">$ULTIMA</span></div>
+        <div class="ring " style="--p:80"><b>80</b><span>rule fit</span></div>
+      </div>
+      <div class="bar"><i style="width:30%;background:#47D7E8" title="+30: $673k traded in 24h against a $30k pool, 22.5x its liquidity: larger orders move the price."></i><i style="width:15%;background:#B7F36B" title="+15: The pool is 2 hours old, still early, so liquidity is likely still being set up."></i><i style="width:15%;background:#2FA9B8" title="+15: 2287 different wallets bought in 24h, so demand is not one whale."></i><i style="width:10%;background:#8FD14F" title="+10: The last hour traded at 2.67x the 24h average pace."></i><i style="width:10%;background:#9BE9F2" title="+10: Price moved +767% in 24h."></i></div>
+      <div class="chips"><div class="chip "><span>24h volume</span><b>$673k</b></div><div class="chip "><span>Liquidity</span><b>$30k</b></div><div class="chip "><span>Pool age</span><b>2h</b></div><div class="chip "><span>Buyers 24h</span><b>2,287</b></div><div class="chip "><span>Top 10 hold</span><b>32%</b></div><div class="chip ok"><span>Mint authority</span><b>revoked</b></div><div class="chip ok"><span>Freeze authority</span><b>revoked</b></div></div>
+      <ul class="reasons"><li><span class="pts" style="background:#47D7E8">+30</span>$673k traded in 24h against a $30k pool, 22.5x its liquidity: larger orders move the price.</li><li><span class="pts" style="background:#B7F36B">+15</span>The pool is 2 hours old, still early, so liquidity is likely still being set up.</li><li><span class="pts" style="background:#2FA9B8">+15</span>2287 different wallets bought in 24h, so demand is not one whale.</li><li><span class="pts" style="background:#8FD14F">+10</span>The last hour traded at 2.67x the 24h average pace.</li><li><span class="pts" style="background:#9BE9F2">+10</span>Price moved +767% in 24h.</li></ul>
+      <div class="contacts"><a class="pill" href="https://x.com/useultima" rel="nofollow noopener">X @useultima</a><a class="pill" href="https://ultimapad.com" rel="nofollow noopener">Website</a><a class="pill ghost" href="https://solscan.io/token/F4gebe8e9JAwkMNS9PKkVg5htRfrTvC7JHDuCgh6FDp7" rel="nofollow noopener">Mint on Solscan</a><a class="pill ghost" href="https://www.geckoterminal.com/solana/pools/GiNYgHNpx3YdfeDsv64dTtQuBf2mjxYgRm8EiZRPXdaE" rel="nofollow noopener">Chart</a></div>
+      <div class="draft"><p class="draft-label">First message · a person reads it and decides whether to send</p>
+        <pre>Hi Ultima team,
+
+ULTIMA traded $673k in the last 24 hours against a $30k pool, so bigger orders move the price a lot. The pool went live 2 hours ago, so I guess liquidity is still being set up.
 
 We run market making for new Solana tokens: tighter spreads and deeper liquidity, so larger buys stop moving the price this much.
 
@@ -331,23 +331,23 @@ Open to a 15-minute call this week?</pre></div>
     <article class="card">
       <div class="card-top">
         <span class="rank">#5</span>
-        <div class="name"><h3>xpayllc</h3>
-          <span class="sym">$XPAY</span></div>
+        <div class="name"><h3>Anthropig</h3>
+          <span class="sym">$Anthropig</span></div>
         <div class="ring " style="--p:80"><b>80</b><span>rule fit</span></div>
       </div>
-      <div class="bar"><i style="width:30%;background:#47D7E8" title="+30: $988k traded in 24h against a $42k pool, 23.5x its liquidity: larger orders move the price."></i><i style="width:15%;background:#B7F36B" title="+15: The pool is 5 hours old, still early, so liquidity is likely still being set up."></i><i style="width:15%;background:#2FA9B8" title="+15: 583 different wallets bought in 24h, so demand is not one whale."></i><i style="width:10%;background:#8FD14F" title="+10: The last hour traded at 5.85x the 24h average pace."></i><i style="width:10%;background:#9BE9F2" title="+10: Price moved +81% in 24h."></i></div>
-      <div class="chips"><div class="chip "><span>24h volume</span><b>$988k</b></div><div class="chip "><span>Liquidity</span><b>$42k</b></div><div class="chip "><span>Pool age</span><b>5h</b></div><div class="chip "><span>Buyers 24h</span><b>583</b></div><div class="chip "><span>Top 10 hold</span><b>65%</b></div><div class="chip ok"><span>Mint authority</span><b>revoked</b></div><div class="chip ok"><span>Freeze authority</span><b>revoked</b></div></div>
-      <ul class="reasons"><li><span class="pts" style="background:#47D7E8">+30</span>$988k traded in 24h against a $42k pool, 23.5x its liquidity: larger orders move the price.</li><li><span class="pts" style="background:#B7F36B">+15</span>The pool is 5 hours old, still early, so liquidity is likely still being set up.</li><li><span class="pts" style="background:#2FA9B8">+15</span>583 different wallets bought in 24h, so demand is not one whale.</li><li><span class="pts" style="background:#8FD14F">+10</span>The last hour traded at 5.85x the 24h average pace.</li><li><span class="pts" style="background:#9BE9F2">+10</span>Price moved +81% in 24h.</li></ul>
-      <div class="contacts"><a class="pill" href="https://x.com/xpayllc" rel="nofollow noopener">X @xpayllc</a><a class="pill ghost" href="https://solscan.io/token/AiHALUYvxHsCHZupanAhFmPbRGVvoV4kJp37V3Ejpump" rel="nofollow noopener">Mint on Solscan</a><a class="pill ghost" href="https://www.geckoterminal.com/solana/pools/F9khzZQFoAUSW511BrFyKTC2p7dHeunBPT1W5FVxVHfw" rel="nofollow noopener">Chart</a></div>
+      <div class="bar"><i style="width:30%;background:#47D7E8" title="+30: $415k traded in 24h against a $39k pool, 10.6x its liquidity: larger orders move the price."></i><i style="width:15%;background:#B7F36B" title="+15: The pool is under an hour old, still early, so liquidity is likely still being set up."></i><i style="width:15%;background:#2FA9B8" title="+15: 3843 different wallets bought in 24h, so demand is not one whale."></i><i style="width:10%;background:#8FD14F" title="+10: The last hour traded at 24x the 24h average pace."></i><i style="width:10%;background:#9BE9F2" title="+10: Price moved +80% in 24h."></i></div>
+      <div class="chips"><div class="chip "><span>24h volume</span><b>$415k</b></div><div class="chip "><span>Liquidity</span><b>$39k</b></div><div class="chip "><span>Pool age</span><b>42m</b></div><div class="chip "><span>Buyers 24h</span><b>3,843</b></div><div class="chip ok"><span>Mint authority</span><b>revoked</b></div><div class="chip ok"><span>Freeze authority</span><b>revoked</b></div></div>
+      <ul class="reasons"><li><span class="pts" style="background:#47D7E8">+30</span>$415k traded in 24h against a $39k pool, 10.6x its liquidity: larger orders move the price.</li><li><span class="pts" style="background:#B7F36B">+15</span>The pool is under an hour old, still early, so liquidity is likely still being set up.</li><li><span class="pts" style="background:#2FA9B8">+15</span>3843 different wallets bought in 24h, so demand is not one whale.</li><li><span class="pts" style="background:#8FD14F">+10</span>The last hour traded at 24x the 24h average pace.</li><li><span class="pts" style="background:#9BE9F2">+10</span>Price moved +80% in 24h.</li></ul>
+      <div class="contacts"><a class="pill" href="https://x.com/Anthropigs" rel="nofollow noopener">X @Anthropigs</a><a class="pill" href="https://www.anthropig.site" rel="nofollow noopener">Website</a><a class="pill ghost" href="https://solscan.io/token/EosYjDWQHJzA2C51gxPCasWikezu1MEcZBiPexfYpump" rel="nofollow noopener">Mint on Solscan</a><a class="pill ghost" href="https://www.geckoterminal.com/solana/pools/2s651AAbtyWoLv4ugdnhayJjgnXnwb42wN8uzrYvTuz7" rel="nofollow noopener">Chart</a></div>
       <div class="draft"><p class="draft-label">First message · a person reads it and decides whether to send</p>
-        <pre>Hi xpayllc team,
+        <pre>Hi Anthropig team,
 
-XPAY traded $988k in the last 24 hours against a $42k pool, so bigger orders move the price a lot. The pool went live 5 hours ago, so I guess liquidity is still being set up.
+Anthropig traded $415k in the last 24 hours against a $39k pool, so bigger orders move the price a lot. The pool went live under an hour ago, so I guess liquidity is still being set up.
 
 We run market making for new Solana tokens: tighter spreads and deeper liquidity, so larger buys stop moving the price this much.
 
 Open to a 15-minute call this week?</pre></div>
-    </article><details class='rejected'><summary>Stopped by the rules: 3 tokens</summary><ul><li><b>STEVE</b> Top 10 holders own 96% of supply.</li><li><b>GTFS</b> No website, X or Telegram listed, so there is nobody to write to.</li><li><b>OCAT</b> No website, X or Telegram listed, so there is nobody to write to.</li></ul></details></div></div>
+    </article><details class='rejected'><summary>Stopped by the rules: 4 tokens</summary><ul><li><b>ASTRA</b> Top 10 holders own 85% of supply.</li><li><b>DMR</b> No website, X or Telegram listed, so there is nobody to write to.</li><li><b>ODALL</b> No website, X or Telegram listed, so there is nobody to write to.</li><li><b>ZAZU</b> No website, X or Telegram listed, so there is nobody to write to.</li></ul></details></div></div>
 </div></section>
 <section id="stack"><div class="wrap">
 <p class="eyebrow">Under the hood</p><h2>What each source gives the agent</h2>
