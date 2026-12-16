@@ -13,17 +13,17 @@ The same token stream is scored for two sellers with different rules:
 - **Market maker.** Wants tokens where volume is far larger than pool liquidity, the pool is new, and real wallets are buying. An open mint or freeze authority is a stop: they won't quote a token whose supply can change.
 - **Auditor.** Wants tokens with money in them and open authorities, because that is exactly what an audit fixes.
 
-So a token with an open mint authority drops off the market maker's list and goes near the top of the auditor's. The page shows these cases under "Same token, different answer".
+So a token with an open mint authority drops off the market maker's list and goes near the top of the auditor's. On the page, switch what you sell and watch the same tokens get sorted again.
 
 ## Screenshots
 
-From the live page, run of 14 Dec 2026.
+From the page, run of 15 Dec 2026.
 
-![Hero: who to write to today, with the run's numbers](docs/screenshots/1-hero.jpg)
+![Today's tokens as a pile of tags, sorted for a security auditor](docs/screenshots/1-hero.jpg)
 
-![Same token, different answer: the auditor picks $STEVE, the market maker stops it](docs/screenshots/2-same-token.jpg)
+![The same tokens sorted for a market maker: $ASTRA is now crossed out, with the reason](docs/screenshots/2-same-token.jpg)
 
-![Two sellers, two short lists, each lead with its reasons and points](docs/screenshots/3-leads.jpg)
+![The market maker's list: each lead with its points and reasons](docs/screenshots/3-leads.jpg)
 
 ## How it works
 
