@@ -1,0 +1,917 @@
+{
+  "generated_at": "2026-12-22T09:40:12Z",
+  "meta": {
+    "source": "CoinGecko megafilter",
+    "coingecko_calls": 63,
+    "solana_rpc_calls": 30,
+    "candidates": 54
+  },
+  "tokens_checked": 30,
+  "offers": [
+    {
+      "id": "audit",
+      "title": "Security audit",
+      "seller": "A smart-contract and token security auditor",
+      "considered": 30,
+      "top": [
+        {
+          "signals": {
+            "symbol": "善绵绵",
+            "name": "善绵绵",
+            "mint": "12Lk5fwJrvbr3fYAdJnHn7V6QMEvmwskow4zZjBhot7K",
+            "pool": "Bd4xuupnxCPripmPFPnaYv45JX8Duz8T5esSFvLomyyH",
+            "dex": "pumpswap",
+            "coingecko_coin_id": null,
+            "listed_on_coingecko": false,
+            "age_hours": 5.4,
+            "reserve_usd": 73921,
+            "volume_h24": 1367176,
+            "volume_h1": 0,
+            "vol_to_liq": 18.5,
+            "volume_pace": 0.0,
+            "price_change_h1": 0.0,
+            "price_change_h24": 1409002.64,
+            "buys_h24": 2725,
+            "sells_h24": 1577,
+            "buyers_h24": 1121,
+            "sellers_h24": 21,
+            "fdv_usd": 7637764,
+            "holders_count": 13,
+            "top10_pct": 99.9999,
+            "gt_score": 47.2,
+            "website": "https://ysxw.cctv.cn/article.html?toc_style_id=feeds_default&item_id=1501595895836981158&channelId=1119",
+            "twitter": "MGGA_BSC",
+            "telegram": null,
+            "discord": null,
+            "has_contact": true,
+            "mint_open": false,
+            "freeze_open": false,
+            "authority_source": "solana_rpc",
+            "supply": 17213509.046402,
+            "token_program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+            "same_ticker_tokens": 0,
+            "recent_trades": 300,
+            "recent_buy_share": 63,
+            "largest_trade_usd": 526,
+            "recent_traders": 88
+          },
+          "score": 40,
+          "hits": [
+            {
+              "points": 15,
+              "reason": "$1.4M traded in 24h, so they have users and money to protect.",
+              "say": "With $1.4M traded in the last 24 hours, there is real money in the token now."
+            },
+            {
+              "points": 10,
+              "reason": "Top 10 holders own 100% of supply, worth a distribution review.",
+              "say": "The top 10 holders own 100% of supply, which buyers notice."
+            },
+            {
+              "points": 10,
+              "reason": "Launched 5 hours ago, early enough that an audit still changes how buyers see it.",
+              "say": "You launched 5 hours ago, early enough for an audit to shape how people see the token."
+            },
+            {
+              "points": 5,
+              "reason": "Has a website where an audit badge would sit."
+            }
+          ],
+          "stops": [],
+          "stopped": false,
+          "draft": "Hi 善绵绵 team,\n\nWith $1.4M traded in the last 24 hours, there is real money in the token now. The top 10 holders own 100% of supply, which buyers notice.\n\nWe review Solana tokens and programs: authorities, supply, holder distribution and the program itself, with a public report holders can check.\n\nWant me to send a short checklist of what we'd look at?",
+          "draft_source": "template"
+        },
+        {
+          "signals": {
+            "symbol": "EMBERVANE",
+            "name": "Embervane",
+            "mint": "D5d2braW2PsKTYtn39PUWqXje9gq8m8BPYisJPUUpump",
+            "pool": "AQkwELWhPXkx6BP8btCzdedZ13Ek7jP4BqVp6y855La2",
+            "dex": "pumpswap",
+            "coingecko_coin_id": null,
+            "listed_on_coingecko": false,
+            "age_hours": 23.3,
+            "reserve_usd": 5350,
+            "volume_h24": 638531,
+            "volume_h1": 3392,
+            "vol_to_liq": 119.3,
+            "volume_pace": 0.13,
+            "price_change_h1": 8.35,
+            "price_change_h24": -64.74,
+            "buys_h24": 9330,
+            "sells_h24": 7730,
+            "buyers_h24": 2065,
+            "sellers_h24": 1970,
+            "fdv_usd": 8249,
+            "holders_count": 291,
+            "top10_pct": 58.6955,
+            "gt_score": 40.9,
+            "website": "https://progenly.com/births",
+            "twitter": "Zzzzzinu",
+            "telegram": null,
+            "discord": null,
+            "has_contact": true,
+            "mint_open": false,
+            "freeze_open": false,
+            "authority_source": "solana_rpc",
+            "supply": 953051204.050261,
+            "token_program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+            "same_ticker_tokens": 0,
+            "recent_trades": 300,
+            "recent_buy_share": 44,
+            "largest_trade_usd": 308,
+            "recent_traders": 122
+          },
+          "score": 40,
+          "hits": [
+            {
+              "points": 15,
+              "reason": "$639k traded in 24h, so they have users and money to protect.",
+              "say": "With $639k traded in the last 24 hours, there is real money in the token now."
+            },
+            {
+              "points": 10,
+              "reason": "Top 10 holders own 59% of supply, worth a distribution review.",
+              "say": "The top 10 holders own 59% of supply, which buyers notice."
+            },
+            {
+              "points": 10,
+              "reason": "Launched 23 hours ago, early enough that an audit still changes how buyers see it.",
+              "say": "You launched 23 hours ago, early enough for an audit to shape how people see the token."
+            },
+            {
+              "points": 5,
+              "reason": "Has a website where an audit badge would sit."
+            }
+          ],
+          "stops": [],
+          "stopped": false,
+          "draft": "Hi Embervane team,\n\nWith $639k traded in the last 24 hours, there is real money in the token now. The top 10 holders own 59% of supply, which buyers notice.\n\nWe review Solana tokens and programs: authorities, supply, holder distribution and the program itself, with a public report holders can check.\n\nWant me to send a short checklist of what we'd look at?",
+          "draft_source": "template"
+        },
+        {
+          "signals": {
+            "symbol": "JOSE",
+            "name": "jose",
+            "mint": "5pyLLiVDygFZWH4GvAqnufMeto8Dvd1RdQYG32UeBYZL",
+            "pool": "FRJ6xBD16asuDc3wH5EybEoFJy494dawPSxD7MEYtuNd",
+            "dex": "pumpswap",
+            "coingecko_coin_id": null,
+            "listed_on_coingecko": false,
+            "age_hours": 7.1,
+            "reserve_usd": 24695,
+            "volume_h24": 548982,
+            "volume_h1": 0,
+            "vol_to_liq": 22.2,
+            "volume_pace": 0.0,
+            "price_change_h1": 0.0,
+            "price_change_h24": 321.4,
+            "buys_h24": 2296,
+            "sells_h24": 3360,
+            "buyers_h24": 183,
+            "sellers_h24": 124,
+            "fdv_usd": 127021,
+            "holders_count": 184,
+            "top10_pct": 93.1654,
+            "gt_score": 44.3,
+            "website": "https://x.com/twaniimals/status/2134901743360028806",
+            "twitter": "Brockfres",
+            "telegram": null,
+            "discord": null,
+            "has_contact": true,
+            "mint_open": false,
+            "freeze_open": false,
+            "authority_source": "solana_rpc",
+            "supply": 999999815.185081,
+            "token_program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+            "same_ticker_tokens": 0,
+            "recent_trades": 300,
+            "recent_buy_share": 44,
+            "largest_trade_usd": 346,
+            "recent_traders": 113
+          },
+          "score": 40,
+          "hits": [
+            {
+              "points": 15,
+              "reason": "$549k traded in 24h, so they have users and money to protect.",
+              "say": "With $549k traded in the last 24 hours, there is real money in the token now."
+            },
+            {
+              "points": 10,
+              "reason": "Top 10 holders own 93% of supply, worth a distribution review.",
+              "say": "The top 10 holders own 93% of supply, which buyers notice."
+            },
+            {
+              "points": 10,
+              "reason": "Launched 7 hours ago, early enough that an audit still changes how buyers see it.",
+              "say": "You launched 7 hours ago, early enough for an audit to shape how people see the token."
+            },
+            {
+              "points": 5,
+              "reason": "Has a website where an audit badge would sit."
+            }
+          ],
+          "stops": [],
+          "stopped": false,
+          "draft": "Hi jose team,\n\nWith $549k traded in the last 24 hours, there is real money in the token now. The top 10 holders own 93% of supply, which buyers notice.\n\nWe review Solana tokens and programs: authorities, supply, holder distribution and the program itself, with a public report holders can check.\n\nWant me to send a short checklist of what we'd look at?",
+          "draft_source": "template"
+        },
+        {
+          "signals": {
+            "symbol": "VAR",
+            "name": "Variational",
+            "mint": "ELGSD4YGsSKjVorYVY5qUPk1t4j16NZpX97w5WsWpump",
+            "pool": "HxTXLSzhV3EfhRxS8QhfGKnRc9iv61ZVUGs6xB6tboyY",
+            "dex": "pumpswap",
+            "coingecko_coin_id": null,
+            "listed_on_coingecko": false,
+            "age_hours": 16.7,
+            "reserve_usd": 63169,
+            "volume_h24": 4070785,
+            "volume_h1": 0,
+            "vol_to_liq": 64.4,
+            "volume_pace": 0.0,
+            "price_change_h1": 0.0,
+            "price_change_h24": 235.11,
+            "buys_h24": 68239,
+            "sells_h24": 79277,
+            "buyers_h24": 602,
+            "sellers_h24": 555,
+            "fdv_usd": 84589,
+            "holders_count": 66,
+            "top10_pct": 97.1576,
+            "gt_score": 48.6,
+            "website": null,
+            "twitter": "variational_io",
+            "telegram": null,
+            "discord": null,
+            "has_contact": true,
+            "mint_open": false,
+            "freeze_open": false,
+            "authority_source": "solana_rpc",
+            "supply": 962263358.372032,
+            "token_program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+            "same_ticker_tokens": 0,
+            "recent_trades": 300,
+            "recent_buy_share": 53,
+            "largest_trade_usd": 1570,
+            "recent_traders": 103
+          },
+          "score": 35,
+          "hits": [
+            {
+              "points": 15,
+              "reason": "$4.1M traded in 24h, so they have users and money to protect.",
+              "say": "With $4.1M traded in the last 24 hours, there is real money in the token now."
+            },
+            {
+              "points": 10,
+              "reason": "Top 10 holders own 97% of supply, worth a distribution review.",
+              "say": "The top 10 holders own 97% of supply, which buyers notice."
+            },
+            {
+              "points": 10,
+              "reason": "Launched 17 hours ago, early enough that an audit still changes how buyers see it.",
+              "say": "You launched 17 hours ago, early enough for an audit to shape how people see the token."
+            }
+          ],
+          "stops": [],
+          "stopped": false,
+          "draft": "Hi Variational team,\n\nWith $4.1M traded in the last 24 hours, there is real money in the token now. The top 10 holders own 97% of supply, which buyers notice.\n\nWe review Solana tokens and programs: authorities, supply, holder distribution and the program itself, with a public report holders can check.\n\nWant me to send a short checklist of what we'd look at?",
+          "draft_source": "template"
+        },
+        {
+          "signals": {
+            "symbol": "Durant",
+            "name": "Durant and Nike",
+            "mint": "8BGsLidEGLF2Bu88412mAQ5cc9dnNc7bTALBM5mWPhK2",
+            "pool": "G59SC74MnnjZtsJB2xFCWvWhQgfUgGaVAWpyPjiQPwHd",
+            "dex": "pumpswap",
+            "coingecko_coin_id": null,
+            "listed_on_coingecko": false,
+            "age_hours": 5.8,
+            "reserve_usd": 132111,
+            "volume_h24": 2473315,
+            "volume_h1": 0,
+            "vol_to_liq": 18.7,
+            "volume_pace": 0.0,
+            "price_change_h1": 0.0,
+            "price_change_h24": 16464.03,
+            "buys_h24": 4889,
+            "sells_h24": 3029,
+            "buyers_h24": 1880,
+            "sellers_h24": 25,
+            "fdv_usd": 7245900,
+            "holders_count": 28,
+            "top10_pct": 99.249,
+            "gt_score": 47.4,
+            "website": null,
+            "twitter": "BleacherReport",
+            "telegram": null,
+            "discord": null,
+            "has_contact": true,
+            "mint_open": false,
+            "freeze_open": false,
+            "authority_source": "solana_rpc",
+            "supply": 999999999.997424,
+            "token_program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+            "same_ticker_tokens": 0,
+            "recent_trades": 300,
+            "recent_buy_share": 50,
+            "largest_trade_usd": 581,
+            "recent_traders": 23
+          },
+          "score": 35,
+          "hits": [
+            {
+              "points": 15,
+              "reason": "$2.5M traded in 24h, so they have users and money to protect.",
+              "say": "With $2.5M traded in the last 24 hours, there is real money in the token now."
+            },
+            {
+              "points": 10,
+              "reason": "Top 10 holders own 99% of supply, worth a distribution review.",
+              "say": "The top 10 holders own 99% of supply, which buyers notice."
+            },
+            {
+              "points": 10,
+              "reason": "Launched 6 hours ago, early enough that an audit still changes how buyers see it.",
+              "say": "You launched 6 hours ago, early enough for an audit to shape how people see the token."
+            }
+          ],
+          "stops": [],
+          "stopped": false,
+          "draft": "Hi Durant and Nike team,\n\nWith $2.5M traded in the last 24 hours, there is real money in the token now. The top 10 holders own 99% of supply, which buyers notice.\n\nWe review Solana tokens and programs: authorities, supply, holder distribution and the program itself, with a public report holders can check.\n\nWant me to send a short checklist of what we'd look at?",
+          "draft_source": "template"
+        }
+      ],
+      "rejected": []
+    },
+    {
+      "id": "market_maker",
+      "title": "Market making",
+      "seller": "A market maker for new Solana tokens",
+      "considered": 30,
+      "top": [
+        {
+          "signals": {
+            "symbol": "SPILLY",
+            "name": "Santa Pilly",
+            "mint": "47qrS2LT6Xf5EhXxxCTphJzudjp3fYzMkCAut4UApump",
+            "pool": "CpwRwknno29U5gcuRN56yroo9FbVuEpYtLs9AcFPEjfo",
+            "dex": "pumpswap",
+            "coingecko_coin_id": null,
+            "listed_on_coingecko": false,
+            "age_hours": 6.4,
+            "reserve_usd": 76201,
+            "volume_h24": 1081974,
+            "volume_h1": 344150,
+            "vol_to_liq": 14.2,
+            "volume_pace": 7.63,
+            "price_change_h1": 46.99,
+            "price_change_h24": 251.57,
+            "buys_h24": 24065,
+            "sells_h24": 11517,
+            "buyers_h24": 8804,
+            "sellers_h24": 4264,
+            "fdv_usd": 1300194,
+            "holders_count": 4955,
+            "top10_pct": 14.7519,
+            "gt_score": 53.6,
+            "website": "https://www.santapilly.site",
+            "twitter": "SantaPilly",
+            "telegram": "SantaPilly",
+            "discord": null,
+            "has_contact": true,
+            "mint_open": false,
+            "freeze_open": false,
+            "authority_source": "solana_rpc",
+            "supply": 997260769.188201,
+            "token_program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+            "same_ticker_tokens": 0,
+            "recent_trades": 300,
+            "recent_buy_share": 68,
+            "largest_trade_usd": 454,
+            "recent_traders": 90
+          },
+          "score": 85,
+          "hits": [
+            {
+              "points": 30,
+              "reason": "$1.1M traded in 24h against a $76k pool, 14.2x its liquidity: larger orders move the price.",
+              "say": "SPILLY traded $1.1M in the last 24 hours against a $76k pool, so bigger orders move the price a lot."
+            },
+            {
+              "points": 15,
+              "reason": "The pool is 6 hours old, still early, so liquidity is likely still being set up.",
+              "say": "The pool went live 6 hours ago, so I guess liquidity is still being set up."
+            },
+            {
+              "points": 15,
+              "reason": "8804 different wallets bought in 24h, so demand is not one whale.",
+              "say": "8804 different wallets bought in the last day, so there is real demand."
+            },
+            {
+              "points": 10,
+              "reason": "The last hour traded at 7.63x the 24h average pace.",
+              "say": "Trading picked up in the last hour."
+            },
+            {
+              "points": 10,
+              "reason": "Price moved +252% in 24h.",
+              "say": "Price moved +252% in a day."
+            },
+            {
+              "points": 5,
+              "reason": "Reachable on both X and Telegram."
+            }
+          ],
+          "stops": [],
+          "stopped": false,
+          "draft": "Hi Santa Pilly team,\n\nSPILLY traded $1.1M in the last 24 hours against a $76k pool, so bigger orders move the price a lot. The pool went live 6 hours ago, so I guess liquidity is still being set up.\n\nWe run market making for new Solana tokens: tighter spreads and deeper liquidity, so larger buys stop moving the price this much.\n\nOpen to a 15-minute call this week?",
+          "draft_source": "template"
+        },
+        {
+          "signals": {
+            "symbol": "INSTAR",
+            "name": "Instar",
+            "mint": "9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump",
+            "pool": "EpqFnqfWKbn2d3knHJAHSCi5do8t2pcYHXTHtjRXWGfw",
+            "dex": "pumpswap",
+            "coingecko_coin_id": "instar",
+            "listed_on_coingecko": true,
+            "age_hours": 62.9,
+            "reserve_usd": 40039,
+            "volume_h24": 736371,
+            "volume_h1": 12055,
+            "vol_to_liq": 18.4,
+            "volume_pace": 0.39,
+            "price_change_h1": 1.89,
+            "price_change_h24": -62.21,
+            "buys_h24": 7638,
+            "sells_h24": 7236,
+            "buyers_h24": 1874,
+            "sellers_h24": 2486,
+            "fdv_usd": 249026,
+            "holders_count": 3869,
+            "top10_pct": 30.4561,
+            "gt_score": 51.3,
+            "website": "https://instar.lamportrobotics.com",
+            "twitter": "instarbuilds",
+            "telegram": null,
+            "discord": null,
+            "has_contact": true,
+            "mint_open": false,
+            "freeze_open": false,
+            "authority_source": "solana_rpc",
+            "supply": 974821556.355218,
+            "token_program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+            "same_ticker_tokens": 0,
+            "recent_trades": 300,
+            "recent_buy_share": 56,
+            "largest_trade_usd": 1099,
+            "recent_traders": 177
+          },
+          "score": 80,
+          "hits": [
+            {
+              "points": 30,
+              "reason": "$736k traded in 24h against a $40k pool, 18.4x its liquidity: larger orders move the price.",
+              "say": "INSTAR traded $736k in the last 24 hours against a $40k pool, so bigger orders move the price a lot."
+            },
+            {
+              "points": 15,
+              "reason": "The pool is 63 hours old, still early, so liquidity is likely still being set up.",
+              "say": "The pool went live 63 hours ago, so I guess liquidity is still being set up."
+            },
+            {
+              "points": 15,
+              "reason": "1874 different wallets bought in 24h, so demand is not one whale.",
+              "say": "1874 different wallets bought in the last day, so there is real demand."
+            },
+            {
+              "points": 10,
+              "reason": "Price moved -62% in 24h.",
+              "say": "Price moved -62% in a day."
+            },
+            {
+              "points": 10,
+              "reason": "Already listed on CoinGecko; exchange listings, where a market maker is required, usually come next.",
+              "say": "You're already on CoinGecko, and exchange listings usually ask for a market maker next."
+            }
+          ],
+          "stops": [],
+          "stopped": false,
+          "draft": "Hi Instar team,\n\nINSTAR traded $736k in the last 24 hours against a $40k pool, so bigger orders move the price a lot. The pool went live 63 hours ago, so I guess liquidity is still being set up.\n\nWe run market making for new Solana tokens: tighter spreads and deeper liquidity, so larger buys stop moving the price this much.\n\nOpen to a 15-minute call this week?",
+          "draft_source": "template"
+        },
+        {
+          "signals": {
+            "symbol": "Light",
+            "name": "The Chosen Cat",
+            "mint": "C1qyL1Q6eDgiABxk2GVXHCzdHWbZqjXZZnQkqpCVpump",
+            "pool": "Bj2ofzArimjCQXo932V8B2fmHUtJnBdqVwdp1vPH3c2u",
+            "dex": "pumpswap",
+            "coingecko_coin_id": null,
+            "listed_on_coingecko": false,
+            "age_hours": 4.9,
+            "reserve_usd": 23225,
+            "volume_h24": 673566,
+            "volume_h1": 87229,
+            "vol_to_liq": 29.0,
+            "volume_pace": 3.11,
+            "price_change_h1": -41.33,
+            "price_change_h24": 447.14,
+            "buys_h24": 9918,
+            "sells_h24": 7143,
+            "buyers_h24": 2539,
+            "sellers_h24": 2126,
+            "fdv_usd": 122452,
+            "holders_count": 1202,
+            "top10_pct": 28.1058,
+            "gt_score": 46.8,
+            "website": "https://www.tiktok.com/@itsazyo/video/7720608937933933846?_r=1&_t=ZS-9CQjfEIz0eW",
+            "twitter": "Polinkaii",
+            "telegram": null,
+            "discord": null,
+            "has_contact": true,
+            "mint_open": false,
+            "freeze_open": false,
+            "authority_source": "solana_rpc",
+            "supply": 959687235.361016,
+            "token_program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+            "same_ticker_tokens": 0,
+            "recent_trades": 300,
+            "recent_buy_share": 60,
+            "largest_trade_usd": 444,
+            "recent_traders": 170
+          },
+          "score": 80,
+          "hits": [
+            {
+              "points": 30,
+              "reason": "$674k traded in 24h against a $23k pool, 29x its liquidity: larger orders move the price.",
+              "say": "Light traded $674k in the last 24 hours against a $23k pool, so bigger orders move the price a lot."
+            },
+            {
+              "points": 15,
+              "reason": "The pool is 5 hours old, still early, so liquidity is likely still being set up.",
+              "say": "The pool went live 5 hours ago, so I guess liquidity is still being set up."
+            },
+            {
+              "points": 15,
+              "reason": "2539 different wallets bought in 24h, so demand is not one whale.",
+              "say": "2539 different wallets bought in the last day, so there is real demand."
+            },
+            {
+              "points": 10,
+              "reason": "The last hour traded at 3.11x the 24h average pace.",
+              "say": "Trading picked up in the last hour."
+            },
+            {
+              "points": 10,
+              "reason": "Price moved +447% in 24h.",
+              "say": "Price moved +447% in a day."
+            }
+          ],
+          "stops": [],
+          "stopped": false,
+          "draft": "Hi The Chosen Cat team,\n\nLight traded $674k in the last 24 hours against a $23k pool, so bigger orders move the price a lot. The pool went live 5 hours ago, so I guess liquidity is still being set up.\n\nWe run market making for new Solana tokens: tighter spreads and deeper liquidity, so larger buys stop moving the price this much.\n\nOpen to a 15-minute call this week?",
+          "draft_source": "template"
+        },
+        {
+          "signals": {
+            "symbol": "FROGBOY",
+            "name": "Frogboy Memes",
+            "mint": "6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump",
+            "pool": "F7pZFpTwLZRiH98sUHoS1BDLQduDJboNob5WFhpF2r6n",
+            "dex": "pumpswap",
+            "coingecko_coin_id": "frogboy-memes",
+            "listed_on_coingecko": true,
+            "age_hours": 39.2,
+            "reserve_usd": 10679,
+            "volume_h24": 391982,
+            "volume_h1": 7019,
+            "vol_to_liq": 36.7,
+            "volume_pace": 0.43,
+            "price_change_h1": -20.36,
+            "price_change_h24": -91.06,
+            "buys_h24": 6833,
+            "sells_h24": 5341,
+            "buyers_h24": 1719,
+            "sellers_h24": 2072,
+            "fdv_usd": 20763,
+            "holders_count": 1628,
+            "top10_pct": 45.52,
+            "gt_score": 46.8,
+            "website": null,
+            "twitter": "frogboymemes",
+            "telegram": null,
+            "discord": null,
+            "has_contact": true,
+            "mint_open": false,
+            "freeze_open": false,
+            "authority_source": "solana_rpc",
+            "supply": 891139992.658957,
+            "token_program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+            "same_ticker_tokens": 0,
+            "recent_trades": 300,
+            "recent_buy_share": 60,
+            "largest_trade_usd": 745,
+            "recent_traders": 160
+          },
+          "score": 80,
+          "hits": [
+            {
+              "points": 30,
+              "reason": "$392k traded in 24h against a $11k pool, 36.7x its liquidity: larger orders move the price.",
+              "say": "FROGBOY traded $392k in the last 24 hours against a $11k pool, so bigger orders move the price a lot."
+            },
+            {
+              "points": 15,
+              "reason": "The pool is 39 hours old, still early, so liquidity is likely still being set up.",
+              "say": "The pool went live 39 hours ago, so I guess liquidity is still being set up."
+            },
+            {
+              "points": 15,
+              "reason": "1719 different wallets bought in 24h, so demand is not one whale.",
+              "say": "1719 different wallets bought in the last day, so there is real demand."
+            },
+            {
+              "points": 10,
+              "reason": "Price moved -91% in 24h.",
+              "say": "Price moved -91% in a day."
+            },
+            {
+              "points": 10,
+              "reason": "Already listed on CoinGecko; exchange listings, where a market maker is required, usually come next.",
+              "say": "You're already on CoinGecko, and exchange listings usually ask for a market maker next."
+            }
+          ],
+          "stops": [],
+          "stopped": false,
+          "draft": "Hi Frogboy Memes team,\n\nFROGBOY traded $392k in the last 24 hours against a $11k pool, so bigger orders move the price a lot. The pool went live 39 hours ago, so I guess liquidity is still being set up.\n\nWe run market making for new Solana tokens: tighter spreads and deeper liquidity, so larger buys stop moving the price this much.\n\nOpen to a 15-minute call this week?",
+          "draft_source": "template"
+        },
+        {
+          "signals": {
+            "symbol": "oli",
+            "name": "oli",
+            "mint": "2JF48jfuJB7aqkFUcH5dZpDjrrCdD29fVVVong7Lpump",
+            "pool": "8D4rwR74ZX6WrAfj4TdRrGnjmAK3XZtJiUAyjTPkxiDP",
+            "dex": "pumpswap",
+            "coingecko_coin_id": null,
+            "listed_on_coingecko": false,
+            "age_hours": 3.1,
+            "reserve_usd": 11934,
+            "volume_h24": 341246,
+            "volume_h1": 21420,
+            "vol_to_liq": 28.6,
+            "volume_pace": 1.51,
+            "price_change_h1": -6.67,
+            "price_change_h24": 99.86,
+            "buys_h24": 7009,
+            "sells_h24": 5098,
+            "buyers_h24": 1787,
+            "sellers_h24": 1517,
+            "fdv_usd": 36473,
+            "holders_count": 585,
+            "top10_pct": 37.6084,
+            "gt_score": 37.1,
+            "website": null,
+            "twitter": "thedanity",
+            "telegram": null,
+            "discord": null,
+            "has_contact": true,
+            "mint_open": false,
+            "freeze_open": false,
+            "authority_source": "solana_rpc",
+            "supply": 955284914.662495,
+            "token_program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+            "same_ticker_tokens": 0,
+            "recent_trades": 300,
+            "recent_buy_share": 56,
+            "largest_trade_usd": 553,
+            "recent_traders": 170
+          },
+          "score": 80,
+          "hits": [
+            {
+              "points": 30,
+              "reason": "$341k traded in 24h against a $12k pool, 28.6x its liquidity: larger orders move the price.",
+              "say": "oli traded $341k in the last 24 hours against a $12k pool, so bigger orders move the price a lot."
+            },
+            {
+              "points": 15,
+              "reason": "The pool is 3 hours old, still early, so liquidity is likely still being set up.",
+              "say": "The pool went live 3 hours ago, so I guess liquidity is still being set up."
+            },
+            {
+              "points": 15,
+              "reason": "1787 different wallets bought in 24h, so demand is not one whale.",
+              "say": "1787 different wallets bought in the last day, so there is real demand."
+            },
+            {
+              "points": 10,
+              "reason": "The last hour traded at 1.51x the 24h average pace.",
+              "say": "Trading picked up in the last hour."
+            },
+            {
+              "points": 10,
+              "reason": "Price moved +100% in 24h.",
+              "say": "Price moved +100% in a day."
+            }
+          ],
+          "stops": [],
+          "stopped": false,
+          "draft": "Hi oli team,\n\noli traded $341k in the last 24 hours against a $12k pool, so bigger orders move the price a lot. The pool went live 3 hours ago, so I guess liquidity is still being set up.\n\nWe run market making for new Solana tokens: tighter spreads and deeper liquidity, so larger buys stop moving the price this much.\n\nOpen to a 15-minute call this week?",
+          "draft_source": "template"
+        }
+      ],
+      "rejected": [
+        {
+          "signals": {
+            "symbol": "VAR",
+            "name": "Variational",
+            "mint": "ELGSD4YGsSKjVorYVY5qUPk1t4j16NZpX97w5WsWpump",
+            "pool": "HxTXLSzhV3EfhRxS8QhfGKnRc9iv61ZVUGs6xB6tboyY",
+            "dex": "pumpswap",
+            "coingecko_coin_id": null,
+            "listed_on_coingecko": false,
+            "age_hours": 16.7,
+            "reserve_usd": 63169,
+            "volume_h24": 4070785,
+            "volume_h1": 0,
+            "vol_to_liq": 64.4,
+            "volume_pace": 0.0,
+            "price_change_h1": 0.0,
+            "price_change_h24": 235.11,
+            "buys_h24": 68239,
+            "sells_h24": 79277,
+            "buyers_h24": 602,
+            "sellers_h24": 555,
+            "fdv_usd": 84589,
+            "holders_count": 66,
+            "top10_pct": 97.1576,
+            "gt_score": 48.6,
+            "website": null,
+            "twitter": "variational_io",
+            "telegram": null,
+            "discord": null,
+            "has_contact": true,
+            "mint_open": false,
+            "freeze_open": false,
+            "authority_source": "solana_rpc",
+            "supply": 962263358.372032,
+            "token_program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+            "same_ticker_tokens": 0,
+            "recent_trades": 300,
+            "recent_buy_share": 53,
+            "largest_trade_usd": 1570,
+            "recent_traders": 103
+          },
+          "stops": [
+            "Top 10 holders own 97% of supply."
+          ]
+        },
+        {
+          "signals": {
+            "symbol": "Durant",
+            "name": "Durant and Nike",
+            "mint": "8BGsLidEGLF2Bu88412mAQ5cc9dnNc7bTALBM5mWPhK2",
+            "pool": "G59SC74MnnjZtsJB2xFCWvWhQgfUgGaVAWpyPjiQPwHd",
+            "dex": "pumpswap",
+            "coingecko_coin_id": null,
+            "listed_on_coingecko": false,
+            "age_hours": 5.8,
+            "reserve_usd": 132111,
+            "volume_h24": 2473315,
+            "volume_h1": 0,
+            "vol_to_liq": 18.7,
+            "volume_pace": 0.0,
+            "price_change_h1": 0.0,
+            "price_change_h24": 16464.03,
+            "buys_h24": 4889,
+            "sells_h24": 3029,
+            "buyers_h24": 1880,
+            "sellers_h24": 25,
+            "fdv_usd": 7245900,
+            "holders_count": 28,
+            "top10_pct": 99.249,
+            "gt_score": 47.4,
+            "website": null,
+            "twitter": "BleacherReport",
+            "telegram": null,
+            "discord": null,
+            "has_contact": true,
+            "mint_open": false,
+            "freeze_open": false,
+            "authority_source": "solana_rpc",
+            "supply": 999999999.997424,
+            "token_program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+            "same_ticker_tokens": 0,
+            "recent_trades": 300,
+            "recent_buy_share": 50,
+            "largest_trade_usd": 581,
+            "recent_traders": 23
+          },
+          "stops": [
+            "Top 10 holders own 99% of supply."
+          ]
+        },
+        {
+          "signals": {
+            "symbol": "善绵绵",
+            "name": "善绵绵",
+            "mint": "12Lk5fwJrvbr3fYAdJnHn7V6QMEvmwskow4zZjBhot7K",
+            "pool": "Bd4xuupnxCPripmPFPnaYv45JX8Duz8T5esSFvLomyyH",
+            "dex": "pumpswap",
+            "coingecko_coin_id": null,
+            "listed_on_coingecko": false,
+            "age_hours": 5.4,
+            "reserve_usd": 73921,
+            "volume_h24": 1367176,
+            "volume_h1": 0,
+            "vol_to_liq": 18.5,
+            "volume_pace": 0.0,
+            "price_change_h1": 0.0,
+            "price_change_h24": 1409002.64,
+            "buys_h24": 2725,
+            "sells_h24": 1577,
+            "buyers_h24": 1121,
+            "sellers_h24": 21,
+            "fdv_usd": 7637764,
+            "holders_count": 13,
+            "top10_pct": 99.9999,
+            "gt_score": 47.2,
+            "website": "https://ysxw.cctv.cn/article.html?toc_style_id=feeds_default&item_id=1501595895836981158&channelId=1119",
+            "twitter": "MGGA_BSC",
+            "telegram": null,
+            "discord": null,
+            "has_contact": true,
+            "mint_open": false,
+            "freeze_open": false,
+            "authority_source": "solana_rpc",
+            "supply": 17213509.046402,
+            "token_program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+            "same_ticker_tokens": 0,
+            "recent_trades": 300,
+            "recent_buy_share": 63,
+            "largest_trade_usd": 526,
+            "recent_traders": 88
+          },
+          "stops": [
+            "Top 10 holders own 100% of supply."
+          ]
+        },
+        {
+          "signals": {
+            "symbol": "JOSE",
+            "name": "jose",
+            "mint": "5pyLLiVDygFZWH4GvAqnufMeto8Dvd1RdQYG32UeBYZL",
+            "pool": "FRJ6xBD16asuDc3wH5EybEoFJy494dawPSxD7MEYtuNd",
+            "dex": "pumpswap",
+            "coingecko_coin_id": null,
+            "listed_on_coingecko": false,
+            "age_hours": 7.1,
+            "reserve_usd": 24695,
+            "volume_h24": 548982,
+            "volume_h1": 0,
+            "vol_to_liq": 22.2,
+            "volume_pace": 0.0,
+            "price_change_h1": 0.0,
+            "price_change_h24": 321.4,
+            "buys_h24": 2296,
+            "sells_h24": 3360,
+            "buyers_h24": 183,
+            "sellers_h24": 124,
+            "fdv_usd": 127021,
+            "holders_count": 184,
+            "top10_pct": 93.1654,
+            "gt_score": 44.3,
+            "website": "https://x.com/twaniimals/status/2134901743360028806",
+            "twitter": "Brockfres",
+            "telegram": null,
+            "discord": null,
+            "has_contact": true,
+            "mint_open": false,
+            "freeze_open": false,
+            "authority_source": "solana_rpc",
+            "supply": 999999815.185081,
+            "token_program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+            "same_ticker_tokens": 0,
+            "recent_trades": 300,
+            "recent_buy_share": 44,
+            "largest_trade_usd": 346,
+            "recent_traders": 113
+          },
+          "stops": [
+            "Top 10 holders own 93% of supply."
+          ]
+        }
+      ]
+    }
+  ]
+}
